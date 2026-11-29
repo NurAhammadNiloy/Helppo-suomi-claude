@@ -1,0 +1,272 @@
+[
+  {
+    "id": "il-k1-morning-cafe",
+    "file": "k1-morning-cafe.svg",
+    "alt": "A café in the morning. A wall clock shows eight o'clock and the sun is low in the window. Rahim and Laura stand at the counter with cups.",
+    "altNeutral": "A café; the clock shows 8 and the sun is low",
+    "concept": "café, morning greeting",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-evening-stairs",
+    "file": "k1-evening-stairs.svg",
+    "alt": "An apartment stairwell in the evening. The window is dark with a moon. Rahim and his neighbour Jussi meet on the stairs; Jussi waves.",
+    "altNeutral": "A stairwell; the window is dark with a moon",
+    "concept": "stairwell, evening greeting",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-service-desk-day",
+    "file": "k1-service-desk-day.svg",
+    "alt": "An office service desk in the middle of the day. The sun is high in the window and the clock shows twelve. A worker sits behind the desk and a customer stands in front.",
+    "altNeutral": "An office desk; the clock shows 12 and the sun is high",
+    "concept": "service desk, daytime greeting",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-wave-goodbye",
+    "file": "k1-wave-goodbye.svg",
+    "alt": "A person stands at an open door and waves to another person who is walking away.",
+    "altNeutral": "A person at an open door waves to another person who is walking away",
+    "concept": "saying goodbye",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-times-of-day",
+    "file": "k1-times-of-day.svg",
+    "alt": "Three small panels: a low sun at 8.00 (morning), a high sun at 12.00 (day) and a moon at 19.00 (evening).",
+    "altNeutral": "Three panels: a low sun at 8, a high sun at 12 and a moon at 19",
+    "concept": "times of day: morning, day, evening",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-handshake",
+    "file": "k1-handshake.svg",
+    "alt": "Two students shake hands in a classroom in front of a whiteboard.",
+    "altNeutral": "Two students shake hands in front of a whiteboard",
+    "concept": "meeting someone, Nice to meet you",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-name-tag",
+    "file": "k1-name-tag.svg",
+    "alt": "Close-up of a woman wearing a name tag on her sweater. The tag says Sara.",
+    "altNeutral": "Close-up of a woman wearing a name tag on her sweater",
+    "concept": "name tag (nimi)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-who-door",
+    "file": "k1-who-door.svg",
+    "alt": "A classroom. A teacher and a student stand on the left. On the right, a man is standing in the open doorway; he is highlighted with an orange outline.",
+    "altNeutral": "A classroom; a man stands in the open doorway while two people stand on the left",
+    "concept": "asking who someone is",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-phone-chat",
+    "file": "k1-phone-chat.svg",
+    "alt": "A hand holds a mobile phone. The screen shows a short chat with message bubbles from two people.",
+    "altNeutral": "A hand holds a phone that shows a short chat",
+    "concept": "text messages",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-home",
+    "file": "k1-home.svg",
+    "alt": "Inside a home: a person sits on a sofa and reads. There is a lamp, a window with curtains and a plant.",
+    "altNeutral": "A person reads on a sofa in a living room",
+    "concept": "at home (kotona)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-classroom",
+    "file": "k1-classroom.svg",
+    "alt": "A classroom with a whiteboard, two desks and a student sitting at a desk with a book.",
+    "altNeutral": "A classroom with a whiteboard, two desks and a student at a desk with a book",
+    "concept": "in the classroom (luokassa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-university",
+    "file": "k1-university.svg",
+    "alt": "A large university building with many windows and steps at the entrance. A student with a backpack walks towards the door.",
+    "altNeutral": "A large building with many windows and steps; a student with a backpack walks towards it",
+    "concept": "at the university (yliopistossa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-cafe",
+    "file": "k1-cafe.svg",
+    "alt": "A café: a counter with a coffee machine, and a small table where a person sits with a cup.",
+    "altNeutral": "A counter with a coffee machine, and a small table where a person sits with a cup",
+    "concept": "at the café (kahvilassa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-finland-map",
+    "file": "k1-finland-map.svg",
+    "alt": "A simple map of Finland surrounded by blue. An orange flag marks a place in the south. A small figure points at the map.",
+    "altNeutral": "A simple map of a country with a flag in the south and a small figure pointing at it",
+    "concept": "in Finland (Suomessa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-here",
+    "file": "k1-here.svg",
+    "alt": "A person stands on an orange circle on the floor and points down at it. An orange arrow points to the spot.",
+    "altNeutral": "A person stands on an orange circle on the floor and points down at it",
+    "concept": "here (täällä)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-number-cards",
+    "file": "k1-number-cards.svg",
+    "alt": "Eleven cards with the numbers 0 to 10, in two rows.",
+    "altNeutral": "Eleven cards with numbers, in two rows",
+    "concept": "numbers 0–10",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-phone-keypad",
+    "file": "k1-phone-keypad.svg",
+    "alt": "A phone keypad with the digits 1 to 9, then star, 0 and hash.",
+    "altNeutral": "A phone keypad with digits, a star and a hash",
+    "concept": "phone number digits",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-book-page",
+    "file": "k1-book-page.svg",
+    "alt": "An open textbook. The right-hand page has the page number 5 in the bottom corner, circled in orange.",
+    "altNeutral": "An open textbook with one page number circled",
+    "concept": "page (sivu)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-cups-2",
+    "file": "k1-cups-2.svg",
+    "alt": "Cups on a table.",
+    "altNeutral": "A picture of cups on a table. Count them.",
+    "concept": "counting cups",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-cups-4",
+    "file": "k1-cups-4.svg",
+    "alt": "Cups on a table.",
+    "altNeutral": "A picture of cups on a table. Count them.",
+    "concept": "counting cups",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-cups-8",
+    "file": "k1-cups-8.svg",
+    "alt": "Cups on a table and on a shelf.",
+    "altNeutral": "A picture of cups on a table. Count them.",
+    "concept": "counting cups",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-coffee-break",
+    "file": "k1-coffee-break.svg",
+    "alt": "Two students, Rahim and Sara, sit at a café table with coffee cups and talk. Empty speech bubbles are above them.",
+    "altNeutral": "Two students sit at a café table with coffee cups and talk",
+    "concept": "coffee break conversation",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-question-diagram",
+    "file": "k1-question-diagram.svg",
+    "alt": "Diagram. Top row: the tiles \"Sinä\" and \"olet\" (a statement). Bottom row: \"Olet\" moves to the front and a teal \"ko\" tile is added, then \"sinä?\". An orange arrow shows the verb moving to the front.",
+    "altNeutral": "A diagram with two rows of word tiles; one tile moves to the front",
+    "concept": "yes/no question with -ko",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-give-pen",
+    "file": "k1-give-pen.svg",
+    "alt": "One person hands a pen to another person, who reaches out to take it.",
+    "altNeutral": "One person hands a pen to another person",
+    "concept": "giving something (Ole hyvä)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-bump",
+    "file": "k1-bump.svg",
+    "alt": "Two people bump into each other in a corridor. Small lines show the bump, and a book falls to the floor.",
+    "altNeutral": "Two people bump into each other in a corridor; a book falls",
+    "concept": "bumping into someone (Anteeksi / Ei se mitään)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-offer-cup",
+    "file": "k1-offer-cup.svg",
+    "alt": "One person offers a cup of coffee to another person.",
+    "altNeutral": "One person offers a cup of coffee to another person",
+    "concept": "offering something (Kyllä, kiitos / Ei kiitos)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k1-negative-diagram",
+    "file": "k1-negative-diagram.svg",
+    "alt": "Diagram. Top: the word \"olen\" split into \"ole\" and an orange ending \"n\". Bottom: \"en\" in a purple box followed by \"ole\". An arrow shows the ending n moving to the no-word.",
+    "altNeutral": "A diagram: a word split into two parts, and a short word followed by another word",
+    "concept": "negative: olen → en ole",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  }
+]

@@ -1,0 +1,334 @@
+[
+  {
+    "id": "il-k0-greeting-door",
+    "file": "k0-greeting-door.svg",
+    "alt": "A teacher with long blond hair stands at a classroom door and waves. A young man with a backpack waves back.",
+    "altNeutral": "Two people at a classroom door",
+    "concept": "greeting (hei, moi)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-confused",
+    "file": "k0-confused.svg",
+    "alt": "A teacher talks fast; her speech bubble is full of zigzag lines. A student holds his head and looks unsure. An orange question mark is next to him.",
+    "altNeutral": "A teacher and a student in a classroom",
+    "concept": "not understanding (en ymmärrä)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-pen-thanks",
+    "file": "k0-pen-thanks.svg",
+    "alt": "A woman hands a pen across a table to a young man, who reaches out to take it.",
+    "altNeutral": "Two people at a table",
+    "concept": "thanking (kiitos)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-bump",
+    "file": "k0-bump.svg",
+    "alt": "Two people bump into each other in a corridor. Books fall to the floor. Short orange lines show the bump.",
+    "altNeutral": "Two people in a corridor",
+    "concept": "apologising (anteeksi)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-home-labels",
+    "file": "k0-home-labels.svg",
+    "alt": "At home, a young man points at a table. Yellow sticky notes are on things: one on the table says “pöytä”, one by the pen says “kynä”.",
+    "concept": "labelling things at home (pöytä, kynä)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-talo",
+    "file": "k0-talo.svg",
+    "alt": "A small red wooden house with white corners, a dark roof, a window, a door and a tree.",
+    "altNeutral": "Picture: a building",
+    "concept": "talo (house)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-muna",
+    "file": "k0-muna.svg",
+    "alt": "An egg standing in an orange egg cup, with a second egg lying beside it.",
+    "altNeutral": "Picture: food on a table",
+    "concept": "muna (egg)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-metsa",
+    "file": "k0-metsa.svg",
+    "alt": "Many tall green spruce trees close together.",
+    "altNeutral": "Picture: nature",
+    "concept": "metsä (forest)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-kyna",
+    "file": "k0-kyna.svg",
+    "alt": "A navy-blue pen with an orange end and a sharp tip.",
+    "altNeutral": "Picture: an object",
+    "concept": "kynä (pen)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-aiti",
+    "file": "k0-aiti.svg",
+    "alt": "A woman holds the hand of a small child. A soft orange heart floats above them.",
+    "altNeutral": "Picture: a woman and a child",
+    "concept": "äiti (mother)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-poyta",
+    "file": "k0-poyta.svg",
+    "alt": "A simple wooden table with four legs.",
+    "altNeutral": "Picture: furniture",
+    "concept": "pöytä (table)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-yo",
+    "file": "k0-yo.svg",
+    "alt": "A dark sky with a moon and stars over a small dark house with one lit window.",
+    "altNeutral": "Picture: a time of day",
+    "concept": "yö (night)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-vowels",
+    "file": "k0-vowels.svg",
+    "alt": "Side view of a head with an open mouth. One arrow from the front of the mouth points to the letters ä ö y (front of mouth). Another arrow from the back points to a o u (back of mouth). Below: a ↔ ä, o ↔ ö, u ↔ y.",
+    "concept": "front and back vowels (a/ä, o/ö, u/y)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-airport",
+    "file": "k0-airport.svg",
+    "alt": "An airport arrivals hall. Above a desk is a navy sign with the Finnish word “TULLI”. Two travellers stand nearby; one points at the sign. Suitcases stand by the desk.",
+    "concept": "tulli at the airport (customs)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-tuli",
+    "file": "k0-tuli.svg",
+    "alt": "A campfire with orange and yellow flames on crossed logs at night.",
+    "altNeutral": "Burning logs with flames at night",
+    "concept": "tuli (fire)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-tuuli",
+    "file": "k0-tuuli.svg",
+    "alt": "Trees bend to one side. White curved lines and flying leaves show strong moving air.",
+    "altNeutral": "Trees bending; leaves flying in moving air",
+    "concept": "tuuli (wind)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-tulli",
+    "file": "k0-tulli.svg",
+    "alt": "An officer in a uniform cap stands behind a desk and checks an orange suitcase.",
+    "altNeutral": "An officer in a cap checks a suitcase at a desk",
+    "concept": "tulli (customs)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-kisa",
+    "file": "k0-kisa.svg",
+    "alt": "Two runners on a red running track; one reaches the finish line with both arms up.",
+    "altNeutral": "Two runners on a track; one reaches the finish line with both arms up",
+    "concept": "kisa (competition, race)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-kissa",
+    "file": "k0-kissa.svg",
+    "alt": "A grey cat with yellow eyes sits on the floor; its tail curls up.",
+    "altNeutral": "A grey cat sits on a floor with its tail curled up",
+    "concept": "kissa (cat)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-mato",
+    "file": "k0-mato.svg",
+    "alt": "A long pink earthworm moving through brown soil under grass.",
+    "altNeutral": "A long pink worm moves through soil under grass",
+    "concept": "mato (worm)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-matto",
+    "file": "k0-matto.svg",
+    "alt": "A striped rug with fringes at both ends lying on a floor.",
+    "altNeutral": "A striped rug with fringes lies on a floor",
+    "concept": "matto (rug)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-length-bars",
+    "file": "k0-length-bars.svg",
+    "alt": "Three words written letter by letter: tuli, tuuli, tulli, with a bar under each letter. In tuuli the two u bars are orange; in tulli the two l bars are orange. English meanings on the right: fire, wind, customs. Caption: orange bar = the sound is held longer.",
+    "concept": "sound length bars (tuli / tuuli / tulli)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-mina",
+    "file": "k0-point-mina.svg",
+    "alt": "A man with a speech bubble above him points to his own chest. He is outlined with an orange dashed line. Another person stands in front of him.",
+    "altNeutral": "The speaker points to his own chest",
+    "concept": "pronoun minä (the speaker, I)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-sina",
+    "file": "k0-point-sina.svg",
+    "alt": "A man with a speech bubble points with an orange arrow at the one person in front of him, who is outlined in orange.",
+    "altNeutral": "The speaker points at the one person in front of him",
+    "concept": "pronoun sinä (the listener, you)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-han",
+    "file": "k0-point-han.svg",
+    "alt": "A man with a speech bubble talks to a listener but points, with a curved orange arrow, at one other person further away, who is outlined in orange.",
+    "altNeutral": "The speaker talks to a listener but points at one other person further away",
+    "concept": "pronoun hän (another person, he/she)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-me",
+    "file": "k0-point-me.svg",
+    "alt": "A man with a speech bubble stands next to a friend and points to himself. Both of them are outlined in orange. A listener stands apart.",
+    "altNeutral": "The speaker stands next to a friend and points to himself; both are outlined",
+    "concept": "pronoun me (the speaker and others, we)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-te",
+    "file": "k0-point-te.svg",
+    "alt": "A man with a speech bubble points with an orange arrow at two people in front of him. Both listeners are outlined in orange.",
+    "altNeutral": "The speaker points at the two people he is talking to",
+    "concept": "pronoun te (you, more than one)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-point-he",
+    "file": "k0-point-he.svg",
+    "alt": "A man with a speech bubble talks to a listener but points, with a curved orange arrow, at two other people further away. Both are outlined in orange.",
+    "altNeutral": "The speaker talks to a listener but points at two other people further away",
+    "concept": "pronoun he (other people, they)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-pronouns",
+    "file": "k0-pronouns.svg",
+    "alt": "A table of the six pronouns. Rows: the speaker, the listener, someone else. Columns: one person, more than one. Cells: minä / me, sinä / te, hän / he, each with small figures.",
+    "concept": "personal pronouns diagram",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-name-tags",
+    "file": "k0-name-tags.svg",
+    "alt": "Three adults with white name tags in a classroom. A teacher points to a woman, who waves.",
+    "concept": "introducing people in class",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-student-desk",
+    "file": "k0-student-desk.svg",
+    "alt": "A young man sits at a desk with an open book and a laptop. He is studying.",
+    "altNeutral": "A young man sits at a desk with an open book and a laptop",
+    "concept": "opiskelija (student), opiskella (to study)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-teacher-board",
+    "file": "k0-teacher-board.svg",
+    "alt": "An older woman with grey hair stands next to a whiteboard and points at lines on it. She is teaching.",
+    "altNeutral": "A woman stands next to a whiteboard and points at lines on it",
+    "concept": "opettaja (teacher)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-noun-verb",
+    "file": "k0-noun-verb.svg",
+    "alt": "Two boxes. Blue box marked N: “noun = who / what”, with a person and the word opiskelija. Orange box marked V: “verb = action”, with an open book, a movement arrow and the word opiskelen.",
+    "concept": "noun vs verb (opiskelija vs opiskelen)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k0-stem-ending",
+    "file": "k0-stem-ending.svg",
+    "alt": "A blue block “opiskele” (stem: the meaning, study) joined to an orange block “n” (ending). An arrow from the ending points to “minä”: -n = I. Below, a grey block shows the dictionary form “opiskella”.",
+    "concept": "stem + ending (opiskele + n)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  }
+]

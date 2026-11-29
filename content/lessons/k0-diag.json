@@ -1,0 +1,405 @@
+{
+  "id": "k0-diag",
+  "unitId": "k0",
+  "order": 1,
+  "kind": "review",
+  "titleFi": "Mitä jo osaan?",
+  "titleEn": "Optional check: what do I already know?",
+  "revision": 1,
+  "minutes": 5,
+  "prerequisiteIds": [],
+  "objectives": [
+    {
+      "id": "obj-k0-diag",
+      "canDo": "I can see which K0 lessons may be easy for me (optional, a suggestion only)."
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-diag-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-diag-b1",
+          "type": "heading",
+          "text": "Optional check — what do I already know?",
+          "level": 1
+        },
+        {
+          "id": "k0-diag-b2",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Optional. You can skip this.",
+          "text": "This is a short *diagnostic* (a quick check). It is not a test and it gives no grade. You can skip it and start lesson k0-l1 now. Unknown words are allowed here only, so guessing is fine.",
+          "helpIds": [
+            "h-k0-diag-about"
+          ]
+        },
+        {
+          "id": "k0-diag-b3",
+          "type": "paragraph",
+          "text": "Answer the 10 quick questions. At the end you will see a suggestion. You can always open any lesson you like."
+        },
+        {
+          "id": "k0-diag-b4",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-1"
+        },
+        {
+          "id": "k0-diag-b5",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-2"
+        },
+        {
+          "id": "k0-diag-b6",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-3"
+        },
+        {
+          "id": "k0-diag-b7",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-4"
+        }
+      ]
+    },
+    {
+      "id": "k0-diag-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1900,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-diag-b8",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-5"
+        },
+        {
+          "id": "k0-diag-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-6"
+        },
+        {
+          "id": "k0-diag-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-7"
+        },
+        {
+          "id": "k0-diag-b11",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-8"
+        }
+      ]
+    },
+    {
+      "id": "k0-diag-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-diag-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-9"
+        },
+        {
+          "id": "k0-diag-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-diag-10"
+        },
+        {
+          "id": "k0-diag-b14",
+          "type": "summary",
+          "title": "Your suggestion (not a grade)",
+          "items": [
+            "Questions 1–3 right → k0-l1 may be easy.",
+            "Questions 4–6 right → k0-l2 and k0-l3 may be easy.",
+            "Questions 7–8 right → k0-l4 may be easy.",
+            "Questions 9–10 right → k0-l5 may be easy.",
+            "Not sure? Start with k0-l1. Every lesson is short."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [],
+  "exercises": [
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-1",
+      "kind": "choice",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "What does “Kiitos” mean?",
+      "options": [
+        "Thank you",
+        "Hello",
+        "Sorry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kiitos = thank you. Taught in k0-l1.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-2",
+      "kind": "choice",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "What does “Hei” mean?",
+      "options": [
+        "Goodbye",
+        "Hi",
+        "Please"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hei = hi. Taught in k0-l1.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "What does “En ymmärrä” mean?",
+      "options": [
+        "I don't understand",
+        "I am a student",
+        "Once more"
+      ],
+      "correctIndex": 0,
+      "explanation": "En ymmärrä = I don't understand. Taught in k0-l1.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-vowel-letters"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "Listen. Which spelling do you hear?",
+      "options": [
+        "poyta",
+        "pöytä"
+      ],
+      "correctIndex": 1,
+      "explanation": "pöytä (table) has ö and ä. Taught in k0-l2.",
+      "audioFi": "pöytä",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "Listen. Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli"
+      ],
+      "correctIndex": 1,
+      "explanation": "tuuli (wind) has a long uu. Taught in k0-l3.",
+      "audioFi": "tuuli",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-6",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "Listen. Which word do you hear?",
+      "options": [
+        "kisa",
+        "kissa"
+      ],
+      "correctIndex": 1,
+      "explanation": "kissa (cat) has a long ss. Taught in k0-l3.",
+      "audioFi": "kissa",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-7",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "What does “minä” mean?",
+      "options": [
+        "you",
+        "I",
+        "they"
+      ],
+      "correctIndex": 1,
+      "explanation": "minä = I. Taught in k0-l4.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-8",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "What does “hän” mean?",
+      "options": [
+        "he or she",
+        "we",
+        "they"
+      ],
+      "correctIndex": 0,
+      "explanation": "hän = he or she. Taught in k0-l4.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-9",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "Which word is an action (a verb)?",
+      "options": [
+        "opiskelija",
+        "opiskelen"
+      ],
+      "correctIndex": 1,
+      "explanation": "opiskelen = I study (action). opiskelija = a student. Taught in k0-l5.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-diag",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": false,
+      "id": "ex-k0-diag-10",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sentence-frames"
+      ],
+      "prompt": "Diagnostic (optional): choose an answer. Guessing is fine.",
+      "question": "Which sentence means “I am a student”?",
+      "options": [
+        "Minä olen opiskelija.",
+        "Minä opiskelen."
+      ],
+      "correctIndex": 0,
+      "explanation": "Minä olen opiskelija = I am a student. Taught in k0-l5.",
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-diag",
+      "conceptIds": [
+        "c-diagnostic"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-diag-about",
+      "title": "About this optional check",
+      "meaning": "This is a short *diagnostic*: a quick check to see what you already know. It is optional and it does not give you a grade.",
+      "why": "If you already know some Finnish, it helps you choose where to start. If you are a complete beginner, you can skip it and go straight to lesson 1.",
+      "simpler": [
+        "Think of it as a quick look at the map before a trip. You can also just start walking: skip it and open k0-l1.",
+        "Guessing is fine. Wrong answers here do not count anywhere."
+      ],
+      "examples": [
+        {
+          "fi": "Kiitos.",
+          "en": "Thank you."
+        },
+        {
+          "fi": "tuli – tuuli",
+          "en": "fire – wind"
+        }
+      ],
+      "practice": {
+        "question": "Do you have to finish this check before lesson 1?",
+        "answer": "No. It is optional and never blocks you."
+      }
+    }
+  ],
+  "practiseNext": [
+    "Start with k0-l1 unless you got everything right. Even then, the lessons are short and useful for revision."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

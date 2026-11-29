@@ -1,0 +1,675 @@
+[
+  {
+    "exerciseId": "ex-k0-l1-1",
+    "answer": "Kiitos",
+    "expected": true,
+    "note": "No final punctuation: final . ! ? are optional."
+  },
+  {
+    "exerciseId": "ex-k0-l1-1",
+    "answer": "  kiitos!! ",
+    "expected": true,
+    "note": "Case, surrounding whitespace and repeated final punctuation ignored."
+  },
+  {
+    "exerciseId": "ex-k0-l1-1",
+    "answer": "kitos",
+    "expected": false,
+    "note": "Long-sound error: kiitos has a long ii."
+  },
+  {
+    "exerciseId": "ex-k0-l1-1",
+    "answer": "Kiitti",
+    "expected": false,
+    "note": "Spoken form kiitti is not accepted in a writing task (mistake feedback explains)."
+  },
+  {
+    "exerciseId": "ex-k0-l1-2",
+    "answer": "ymmärrä",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k0-l1-2",
+    "answer": "ymmarra",
+    "expected": false,
+    "note": "Diacritic error: ä→a is never accepted."
+  },
+  {
+    "exerciseId": "ex-k0-l1-2",
+    "answer": "ymmärä",
+    "expected": false,
+    "note": "Long-sound error: rr written as r."
+  },
+  {
+    "exerciseId": "ex-k0-l1-12",
+    "answer": "en ymmärrä",
+    "expected": true,
+    "note": "Lowercase, no punctuation."
+  },
+  {
+    "exerciseId": "ex-k0-l1-12",
+    "answer": "Minä en ymmärrä.",
+    "expected": true,
+    "note": "Pronoun kept: accepted alternative."
+  },
+  {
+    "exerciseId": "ex-k0-l1-12",
+    "answer": "En ymmarra.",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k0-l1-5",
+    "answer": "Vielä kerran kiitos",
+    "expected": true,
+    "note": "Comma omitted: commas are ignored."
+  },
+  {
+    "exerciseId": "ex-k0-l1-5",
+    "answer": "Viela kerran, kiitos.",
+    "expected": false,
+    "note": "Diacritic error in vielä."
+  },
+  {
+    "exerciseId": "ex-k0-l1-5",
+    "answer": "Kiitos, vielä kerran.",
+    "expected": false,
+    "note": "“Kiitos vielä kerran” = “Thanks once again”, a different fixed phrase; must not be accepted for “Once more, please”. Currently accepted.",
+    "knownDefect": "R-002"
+  },
+  {
+    "exerciseId": "ex-k0-l1-4",
+    "answer": "Excuse me!",
+    "expected": true,
+    "note": "Accepted English alternative; final ! ignored."
+  },
+  {
+    "exerciseId": "ex-k0-l1-4",
+    "answer": "Sorry or excuse me",
+    "expected": true,
+    "note": "Valid combined English answer currently missing from acceptedAnswers.",
+    "knownDefect": "R-004"
+  },
+  {
+    "exerciseId": "ex-k0-l2-13",
+    "answer": "Äiti",
+    "expected": true,
+    "note": "Capital letter allowed."
+  },
+  {
+    "exerciseId": "ex-k0-l2-13",
+    "answer": "aiti",
+    "expected": false,
+    "note": "Diacritic error: ä→a."
+  },
+  {
+    "exerciseId": "ex-k0-l2-11",
+    "answer": "pöytä",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k0-l2-11",
+    "answer": "poyta",
+    "expected": false,
+    "note": "Both dots missing."
+  },
+  {
+    "exerciseId": "ex-k0-l2-11",
+    "answer": "pöyta",
+    "expected": false,
+    "note": "Final ä written as a."
+  },
+  {
+    "exerciseId": "ex-k0-l3-12",
+    "answer": "tuuli",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k0-l3-12",
+    "answer": "tuli",
+    "expected": false,
+    "note": "Long-sound error: tuli (fire) ≠ tuuli (wind)."
+  },
+  {
+    "exerciseId": "ex-k0-l3-12",
+    "answer": "tulli",
+    "expected": false,
+    "note": "Long consonant instead of long vowel: tulli (customs)."
+  },
+  {
+    "exerciseId": "ex-k0-l3-13",
+    "answer": "Kissa.",
+    "expected": true,
+    "note": "Capital + full stop allowed."
+  },
+  {
+    "exerciseId": "ex-k0-l3-13",
+    "answer": "kisa",
+    "expected": false,
+    "note": "Long-sound error: kisa = race."
+  },
+  {
+    "exerciseId": "ex-k0-l3-14",
+    "answer": "a carpet",
+    "expected": true,
+    "note": "Accepted English alternative."
+  },
+  {
+    "exerciseId": "ex-k0-l3-14",
+    "answer": "worm",
+    "expected": false,
+    "note": "worm = mato (short t)."
+  },
+  {
+    "exerciseId": "ex-k0-l3-14",
+    "answer": "the rug",
+    "expected": true,
+    "note": "Finnish has no articles; “the rug” is equally valid but missing.",
+    "knownDefect": "R-005"
+  },
+  {
+    "exerciseId": "ex-k0-l4-1",
+    "answer": "Olen Rahim",
+    "expected": true,
+    "note": "Pronoun drop accepted."
+  },
+  {
+    "exerciseId": "ex-k0-l4-1",
+    "answer": "Minä on Rahim.",
+    "expected": false,
+    "note": "Wrong person form: on is for hän."
+  },
+  {
+    "exerciseId": "ex-k0-l4-1",
+    "answer": "Mä oon Rahim",
+    "expected": false,
+    "note": "Spoken form in a writing task: not scored correct."
+  },
+  {
+    "exerciseId": "ex-k0-l4-14",
+    "answer": "hän",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k0-l4-14",
+    "answer": "he",
+    "expected": false,
+    "note": "Finnish he = they."
+  },
+  {
+    "exerciseId": "ex-k0-l4-14",
+    "answer": "han",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k0-l4-7",
+    "answer": "Te",
+    "expected": true,
+    "note": "Capital allowed."
+  },
+  {
+    "exerciseId": "ex-k0-l4-7",
+    "answer": "sinä",
+    "expected": false,
+    "note": "sinä is singular; prompt says two people."
+  },
+  {
+    "exerciseId": "ex-k0-l5-3",
+    "answer": "opiskelija",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k0-l5-3",
+    "answer": "opiskelia",
+    "expected": false,
+    "note": "Spelling error: missing j (opiskelija)."
+  },
+  {
+    "exerciseId": "ex-k0-l5-3",
+    "answer": "opiskelen",
+    "expected": false,
+    "note": "Verb instead of noun after olen."
+  },
+  {
+    "exerciseId": "ex-k0-l5-8",
+    "answer": "Opiskelen suomea.",
+    "expected": true,
+    "note": "Pronoun drop accepted."
+  },
+  {
+    "exerciseId": "ex-k0-l5-8",
+    "answer": "minä opiskelen Suomea",
+    "expected": true,
+    "note": "Case-insensitive engine accepts capital S (language names are lowercase in Finnish; the engine cannot check this — see R-013). | Capitals never change the score (A3 R-013 recommendation); the grader adds a capital-letter reminder."
+  },
+  {
+    "exerciseId": "ex-k0-l5-8",
+    "answer": "Minä olen opiskelen suomea.",
+    "expected": false,
+    "note": "Two verbs (olen + opiskelen)."
+  },
+  {
+    "exerciseId": "ex-k0-l5-8",
+    "answer": "Minä opiskelija suomea",
+    "expected": false,
+    "note": "Noun instead of verb."
+  },
+  {
+    "exerciseId": "ex-k0-l5-14",
+    "answer": "a student",
+    "expected": true,
+    "note": "Accepted English alternative."
+  },
+  {
+    "exerciseId": "ex-k0-l5-14",
+    "answer": "I study",
+    "expected": false,
+    "note": "I study = opiskelen."
+  },
+  {
+    "exerciseId": "ex-k0-l5-14",
+    "answer": "the student",
+    "expected": true,
+    "note": "Valid (no articles in Finnish) but missing from acceptedAnswers.",
+    "knownDefect": "R-005"
+  },
+  {
+    "exerciseId": "ex-k0-rev-7",
+    "answer": "anteeksi en ymmärrä",
+    "expected": true,
+    "note": "No comma, no punctuation, lowercase."
+  },
+  {
+    "exerciseId": "ex-k0-rev-7",
+    "answer": "Anteeksi. En ymmärrä.",
+    "expected": true,
+    "note": "Two sentences instead of a comma: valid Finnish, but an internal full stop is not normalised by the engine.",
+    "knownDefect": "R-003"
+  },
+  {
+    "exerciseId": "ex-k0-rev-9",
+    "answer": "he",
+    "expected": true,
+    "note": "they = he."
+  },
+  {
+    "exerciseId": "ex-k0-rev-9",
+    "answer": "hän",
+    "expected": false,
+    "note": "hän is one person."
+  },
+  {
+    "exerciseId": "ex-k0-test-23",
+    "answer": "olen opiskelija",
+    "expected": true,
+    "note": "Pronoun drop, lowercase, no punctuation."
+  },
+  {
+    "exerciseId": "ex-k0-test-23",
+    "answer": "Minä olen opiskelen.",
+    "expected": false,
+    "note": "Verb instead of noun after olen."
+  },
+  {
+    "exerciseId": "ex-k1-l1-13",
+    "answer": "hyvää iltaa",
+    "expected": true,
+    "note": "Lowercase, no punctuation."
+  },
+  {
+    "exerciseId": "ex-k1-l1-13",
+    "answer": "Hyvä iltaa!",
+    "expected": false,
+    "note": "Long-sound error: hyvää."
+  },
+  {
+    "exerciseId": "ex-k1-l1-13",
+    "answer": "Hyvaa iltaa",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k1-l1-5",
+    "answer": "Mitä sinulle kuuluu?",
+    "expected": true,
+    "note": "Accepted alternative."
+  },
+  {
+    "exerciseId": "ex-k1-l1-5",
+    "answer": "Mita kuuluu",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k1-l1-6",
+    "answer": "What about you?",
+    "expected": true,
+    "note": "Accepted English alternative."
+  },
+  {
+    "exerciseId": "ex-k1-l2-1",
+    "answer": "Nimeni on Rahim",
+    "expected": true,
+    "note": "Possessive pronoun drop accepted."
+  },
+  {
+    "exerciseId": "ex-k1-l2-1",
+    "answer": "Minun nimi on Rahim.",
+    "expected": false,
+    "note": "Missing possessive suffix (-ni); colloquial/learner form, not standard written Finnish."
+  },
+  {
+    "exerciseId": "ex-k1-l2-6",
+    "answer": "kuka hän on",
+    "expected": true,
+    "note": "Lowercase, no question mark."
+  },
+  {
+    "exerciseId": "ex-k1-l2-6",
+    "answer": "Mikä hän on?",
+    "expected": false,
+    "note": "mikä = what; for a person use kuka."
+  },
+  {
+    "exerciseId": "ex-k1-l2-7",
+    "answer": "Mikä on sinun nimesi?",
+    "expected": true,
+    "note": "Alternative word order typed as text: accepted."
+  },
+  {
+    "exerciseId": "ex-k1-l2-7",
+    "answer": "Mikä on? sinun nimesi",
+    "expected": true,
+    "note": "What the learner produces when building the valid alternative order from the tiles (tile “on?” carries the ?). Should be correct; currently graded wrong.",
+    "knownDefect": "R-006"
+  },
+  {
+    "exerciseId": "ex-k1-l3-10",
+    "answer": "Olemme kotona.",
+    "expected": true,
+    "note": "Pronoun drop (me)."
+  },
+  {
+    "exerciseId": "ex-k1-l3-10",
+    "answer": "Me olen kotona.",
+    "expected": false,
+    "note": "Wrong person ending."
+  },
+  {
+    "exerciseId": "ex-k1-l3-10",
+    "answer": "Me ovat kotona",
+    "expected": false,
+    "note": "Wrong person form."
+  },
+  {
+    "exerciseId": "ex-k1-l3-11",
+    "answer": "Hän on Suomessa",
+    "expected": true,
+    "note": "No final punctuation."
+  },
+  {
+    "exerciseId": "ex-k1-l3-11",
+    "answer": "hän on suomessa",
+    "expected": true,
+    "note": "Case-insensitive engine: lowercase suomessa is accepted, so the authored capitalisation mistake never fires (see R-013). | Capitals never change the score (A3 R-013 recommendation); the grader adds a capital-letter reminder."
+  },
+  {
+    "exerciseId": "ex-k1-l3-11",
+    "answer": "On Suomessa.",
+    "expected": false,
+    "note": "hän cannot be dropped."
+  },
+  {
+    "exerciseId": "ex-k1-l3-17",
+    "answer": "Olette luokassa",
+    "expected": true,
+    "note": "Pronoun drop (te)."
+  },
+  {
+    "exerciseId": "ex-k1-l3-17",
+    "answer": "Te olet luokassa.",
+    "expected": false,
+    "note": "Wrong person ending."
+  },
+  {
+    "exerciseId": "ex-k1-l3-5",
+    "answer": "ovat",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k1-l3-5",
+    "answer": "olevat",
+    "expected": false,
+    "note": "Non-existent form for he."
+  },
+  {
+    "exerciseId": "ex-k1-l3-2",
+    "answer": "olet",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k1-l3-2",
+    "answer": "olen",
+    "expected": false,
+    "note": "Wrong person ending (minä)."
+  },
+  {
+    "exerciseId": "ex-k1-l3-18",
+    "answer": "Olemme kotona.",
+    "expected": false,
+    "note": "Dictation of “Me olemme kotona.”: omitting the heard pronoun is not a correct transcription. Currently accepted.",
+    "knownDefect": "R-012"
+  },
+  {
+    "exerciseId": "ex-k1-l5-5",
+    "answer": "Oletko opiskelija?",
+    "expected": true,
+    "note": "Pronoun drop in question."
+  },
+  {
+    "exerciseId": "ex-k1-l5-5",
+    "answer": "Oletkö sinä opiskelija?",
+    "expected": false,
+    "note": "Vowel-harmony error: olet has o → -ko."
+  },
+  {
+    "exerciseId": "ex-k1-l5-5",
+    "answer": "Sinä olet opiskelija?",
+    "expected": false,
+    "note": "Statement word order with a question mark is not the taught question form."
+  },
+  {
+    "exerciseId": "ex-k1-l5-9",
+    "answer": "Ovatko he kotona",
+    "expected": true,
+    "note": "No question mark."
+  },
+  {
+    "exerciseId": "ex-k1-l5-9",
+    "answer": "Ovatkö he kotona?",
+    "expected": false,
+    "note": "Vowel-harmony error."
+  },
+  {
+    "exerciseId": "ex-k1-l5-12",
+    "answer": "ymmärrätkö",
+    "expected": true,
+    "note": "Lowercase, no question mark."
+  },
+  {
+    "exerciseId": "ex-k1-l5-12",
+    "answer": "Ymmärrätko?",
+    "expected": false,
+    "note": "Vowel-harmony error: no a/o/u → -kö."
+  },
+  {
+    "exerciseId": "ex-k1-l5-4",
+    "answer": "Oletteko",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k1-l5-4",
+    "answer": "Olettekö",
+    "expected": false,
+    "note": "Vowel-harmony error."
+  },
+  {
+    "exerciseId": "ex-k1-l6-8",
+    "answer": "En ole kotona.",
+    "expected": true,
+    "note": "Pronoun drop in negative."
+  },
+  {
+    "exerciseId": "ex-k1-l6-8",
+    "answer": "En olen kotona.",
+    "expected": false,
+    "note": "“En olen” is never correct: after en use ole."
+  },
+  {
+    "exerciseId": "ex-k1-l6-8",
+    "answer": "Minä ei ole kotona",
+    "expected": false,
+    "note": "Wrong negative verb for minä."
+  },
+  {
+    "exerciseId": "ex-k1-l6-9",
+    "answer": "Emme ole kahvilassa",
+    "expected": true,
+    "note": "Pronoun drop."
+  },
+  {
+    "exerciseId": "ex-k1-l6-9",
+    "answer": "Me emme olemme kahvilassa.",
+    "expected": false,
+    "note": "Person ending on both verbs."
+  },
+  {
+    "exerciseId": "ex-k1-l6-9",
+    "answer": "Me ei ole kahvilassa.",
+    "expected": false,
+    "note": "Wrong negative verb for me."
+  },
+  {
+    "exerciseId": "ex-k1-l6-5",
+    "answer": "eivät ole",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k1-l6-5",
+    "answer": "eivat ole",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k1-l6-5",
+    "answer": "ei ole",
+    "expected": false,
+    "note": "Wrong person: ei is for hän."
+  },
+  {
+    "exerciseId": "ex-k1-l6-20",
+    "answer": "you're welcome",
+    "expected": true,
+    "note": "Straight apostrophe matches authored curly apostrophe."
+  },
+  {
+    "exerciseId": "ex-k1-l6-20",
+    "answer": "You are welcome!",
+    "expected": true,
+    "note": "Accepted alternative; final ! ignored."
+  },
+  {
+    "exerciseId": "ex-k1-l6-12",
+    "answer": "kyllä",
+    "expected": true,
+    "note": "Lowercase allowed."
+  },
+  {
+    "exerciseId": "ex-k1-l6-12",
+    "answer": "Joo",
+    "expected": false,
+    "note": "Spoken joo in a writing task: not scored correct."
+  },
+  {
+    "exerciseId": "ex-k1-l4-6",
+    "answer": "8",
+    "expected": true,
+    "note": "Digit allowed by the prompt."
+  },
+  {
+    "exerciseId": "ex-k1-l4-6",
+    "answer": "kaksi",
+    "expected": false,
+    "note": "kaksi = 2."
+  },
+  {
+    "exerciseId": "ex-k1-l4-16",
+    "answer": "seitsemän",
+    "expected": true,
+    "note": "Exact form."
+  },
+  {
+    "exerciseId": "ex-k1-l4-16",
+    "answer": "seittemän",
+    "expected": false,
+    "note": "Spoken form."
+  },
+  {
+    "exerciseId": "ex-k1-l4-16",
+    "answer": "seitseman",
+    "expected": false,
+    "note": "Diacritic error."
+  },
+  {
+    "exerciseId": "ex-k1-l4-10",
+    "answer": "0, 4, 0",
+    "expected": true,
+    "note": "Commas ignored → matches “0 4 0”."
+  },
+  {
+    "exerciseId": "ex-k1-test-14",
+    "answer": "En ole opettaja",
+    "expected": true,
+    "note": "Pronoun drop."
+  },
+  {
+    "exerciseId": "ex-k1-test-14",
+    "answer": "En olen opettaja.",
+    "expected": false,
+    "note": "“En olen” is never correct."
+  },
+  {
+    "exerciseId": "ex-k1-test-2",
+    "answer": "5 2 8 9 0.",
+    "expected": true,
+    "note": "Spaced digits with final full stop."
+  },
+  {
+    "exerciseId": "ex-k1-test-2",
+    "answer": "52980",
+    "expected": false,
+    "note": "Digits 8 and 9 swapped."
+  },
+  {
+    "exerciseId": "ex-k1-rev-11",
+    "answer": "Huomenta",
+    "expected": true,
+    "note": "Short everyday form accepted."
+  },
+  {
+    "exerciseId": "ex-k1-rev-18",
+    "answer": "En ymmärrän.",
+    "expected": false,
+    "note": "Ending after en is never correct."
+  }
+]

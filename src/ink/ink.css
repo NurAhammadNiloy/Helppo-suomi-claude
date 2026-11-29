@@ -1,0 +1,367 @@
+/* Ink engine styles. Uses app-wide variables (defined by the shell) with fallbacks. */
+
+.ink-doc {
+  position: relative;
+  overflow: auto;
+  height: 100%;
+  width: 100%;
+  background: var(--surface-2, #eceae4);
+  -webkit-overflow-scrolling: touch;
+  /* Native one-finger pan stays; native pinch is replaced by the custom pinch inside this view. */
+  touch-action: pan-x pan-y;
+  overscroll-behavior: contain;
+}
+.ink-doc--ink {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.ink-doc-content {
+  position: relative;
+  will-change: auto;
+}
+.ink-page {
+  position: absolute;
+  overflow: hidden;
+  border-radius: 2px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 0 0 1px rgba(0, 0, 0, 0.04);
+  background: #fff;
+  color: #1d1d1f;
+  color-scheme: light;
+}
+.ink-page-content {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+.ink-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.ink-revision-notice {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+  line-height: 1.35;
+  background: rgba(255, 248, 225, 0.96);
+  border: 1px solid #e3cf8f;
+  border-radius: 8px;
+  color: #5a4a14;
+  pointer-events: none;
+}
+
+/* ------------------------------------------------------------------ toolbar */
+.ink-toolbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  min-height: calc(var(--touch, 44px) + 8px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  background: var(--surface, #fbfaf7);
+  border-bottom: 1px solid var(--border, #dedad2);
+  color: var(--text, #1d1d1f);
+}
+.ink-toolbar::-webkit-scrollbar {
+  display: none;
+}
+.ink-toolbar-spacer {
+  flex: 1 1 auto;
+}
+.ink-group {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding-right: 6px;
+  margin-right: 2px;
+  border-right: 1px solid var(--border, #dedad2);
+  flex: 0 0 auto;
+}
+.ink-group--dim .ink-btn {
+  opacity: 0.75;
+}
+.ink-btn {
+  min-width: var(--touch, 44px);
+  min-height: var(--touch, 44px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 0 6px;
+  border: 1px solid transparent;
+  border-radius: var(--radius, 10px);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.ink-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.ink-btn--active {
+  background: var(--accent, #1f3a5f);
+  color: var(--accent-contrast, #fff);
+}
+.ink-btn--text {
+  padding: 0 10px;
+}
+.ink-btn--danger {
+  color: var(--danger, #b3261e);
+}
+.ink-btn:focus-visible,
+.ink-seg:focus-visible,
+.ink-color:focus-visible,
+.ink-width:focus-visible,
+.ink-chip:focus-visible {
+  outline: 2px solid var(--accent, #1f3a5f);
+  outline-offset: 2px;
+}
+.ink-btn-label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.ink-segment {
+  display: flex;
+  flex: 0 0 auto;
+  border: 1px solid var(--border, #dedad2);
+  border-radius: var(--radius, 10px);
+  overflow: hidden;
+  margin-right: 4px;
+}
+.ink-seg {
+  min-height: var(--touch, 44px);
+  min-width: 72px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+}
+.ink-seg--on {
+  background: var(--accent, #1f3a5f);
+  color: var(--accent-contrast, #fff);
+}
+.ink-swatch {
+  display: block;
+  width: 22px;
+  border-radius: 4px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+}
+.ink-fav-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.18);
+}
+.ink-fav-dot--highlighter {
+  border-radius: 4px;
+  width: 22px;
+  height: 12px;
+  opacity: 0.8;
+}
+.ink-sel-count {
+  font-size: 13px;
+  color: var(--text-muted, #5f5b53);
+  padding: 0 4px;
+  white-space: nowrap;
+}
+.ink-popover {
+  position: fixed;
+  z-index: 50;
+  top: auto;
+  margin-top: 4px;
+  min-width: 260px;
+  max-width: min(92vw, 360px);
+  padding: 12px;
+  background: var(--surface, #fbfaf7);
+  color: var(--text, #1d1d1f);
+  border: 1px solid var(--border, #dedad2);
+  border-radius: calc(var(--radius, 10px) + 2px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ink-pop-title {
+  font-weight: 600;
+  font-size: 15px;
+}
+.ink-pop-sub {
+  font-size: 13px;
+  color: var(--text-muted, #5f5b53);
+}
+.ink-pop-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.ink-color {
+  width: var(--touch, 44px);
+  height: var(--touch, 44px);
+  border-radius: 50%;
+  border: 3px solid var(--surface, #fbfaf7);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+}
+.ink-color--on {
+  box-shadow: 0 0 0 3px var(--accent, #1f3a5f);
+}
+.ink-width {
+  width: var(--touch, 44px);
+  height: var(--touch, 44px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius, 10px);
+  border: 1px solid var(--border, #dedad2);
+  background: #fff;
+}
+.ink-width span {
+  display: block;
+  border-radius: 50%;
+}
+.ink-width--on {
+  border-color: var(--accent, #1f3a5f);
+  box-shadow: 0 0 0 2px var(--accent, #1f3a5f);
+}
+.ink-eraser-dot {
+  display: block;
+  border-radius: 50%;
+  border: 1.5px solid #555;
+  background: #fff;
+}
+.ink-chip {
+  min-height: var(--touch, 44px);
+  padding: 0 14px;
+  border-radius: var(--radius, 10px);
+  border: 1px solid var(--border, #dedad2);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 14px;
+}
+.ink-chip--on {
+  background: var(--accent, #1f3a5f);
+  color: var(--accent-contrast, #fff);
+  border-color: var(--accent, #1f3a5f);
+}
+
+/* ------------------------------------------------------------------ save status */
+.ink-save {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: var(--touch, 44px);
+  font-size: 13px;
+  color: var(--text-muted, #5f5b53);
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.ink-save--saved .ink-save-text::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok, #2e7d32);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+.ink-save--error {
+  color: var(--danger, #b3261e);
+  white-space: normal;
+}
+
+/* ------------------------------------------------------------------ calibration */
+.ink-calibration {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+.ink-calibration-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+@media (max-width: 900px) {
+  .ink-calibration-body {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+}
+.ink-calibration-readout {
+  padding: 12px 14px;
+  overflow: auto;
+  border-left: 1px solid var(--border, #dedad2);
+  background: var(--surface, #fbfaf7);
+  color: var(--text, #1d1d1f);
+  font-size: 14px;
+}
+.ink-calibration-readout dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 10px;
+  margin: 8px 0;
+}
+.ink-calibration-readout dt {
+  color: var(--text-muted, #5f5b53);
+}
+.ink-calibration-readout dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.ink-cal-page {
+  position: relative;
+  width: 768px;
+  height: 1024px;
+  font-family: -apple-system, system-ui, sans-serif;
+  color: #3a3a3a;
+  background: #fdfcf8;
+}
+.ink-cal-box {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  border: 1px dashed #b9c3cf;
+  border-radius: 8px;
+}
+.ink-cal-label {
+  position: absolute;
+  left: 48px;
+  font-size: 15px;
+  color: #56606b;
+}
+.ink-cal-target {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  border: 1px solid #9fb0c2;
+}
+.ink-cal-ramp {
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  height: 18px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #eef1f5, #8a9bb0);
+}

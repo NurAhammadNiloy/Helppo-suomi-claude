@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" role="img">
+<rect width="540" height="400" fill="#eef3f7"/>
+<path d="M330 60 Q330 20 270 20 Q200 20 190 70 L176 96 L190 102 L186 120 Q190 132 204 130 L200 150 Q210 170 240 166 L260 220 L340 220 Q350 150 330 60Z" fill="#e0b48c"/>
+<path d="M196 112 Q240 92 292 116 Q250 124 200 120Z" fill="#8a3b3b"/>
+<rect x="40" y="250" width="200" height="80" rx="14" fill="#e0893a" opacity="0.18"/>
+<rect x="300" y="250" width="200" height="80" rx="14" fill="#1f3a5f" opacity="0.14"/>
+<text x="140" y="280" font-family="Verdana, Arial, sans-serif" font-size="30" fill="#2b2b33" text-anchor="middle" >ä   ö   y</text>
+<text x="140" y="316" font-family="Verdana, Arial, sans-serif" font-size="15" fill="#2b2b33" text-anchor="middle" >front of mouth</text>
+<text x="400" y="280" font-family="Verdana, Arial, sans-serif" font-size="30" fill="#2b2b33" text-anchor="middle" >a   o   u</text>
+<text x="400" y="316" font-family="Verdana, Arial, sans-serif" font-size="15" fill="#2b2b33" text-anchor="middle" >back of mouth</text>
+<polyline points="205,140 150,240" fill="none" stroke="#e0893a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="285,140 380,240" fill="none" stroke="#1f3a5f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="205" cy="132" r="7" fill="#e0893a" />
+<circle cx="285" cy="128" r="7" fill="#1f3a5f" />
+<text x="270" y="370" font-family="Verdana, Arial, sans-serif" font-size="22" fill="#1f3a5f" text-anchor="middle" >a ↔ ä     o ↔ ö     u ↔ y</text>
+</svg>

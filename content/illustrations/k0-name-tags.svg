@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+<rect width="400" height="260" fill="#eef3f7"/>
+<rect x="0" y="222" width="400" height="38" fill="#dfe5ea" />
+<rect x="120" y="20" width="160" height="50" fill="#ffffff" stroke="#8c9aa8" stroke-width="2"/>
+<polyline points="71,164 70,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="89,164 90,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M58 158 L102 158 L108 192 L52 192Z" fill="#e0893a" />
+<polyline points="61,112 55,138 53,160" fill="none" stroke="#e0893a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="53" cy="160" r="5.5" fill="#f1c7a1" />
+<polyline points="99,112 114,110 142,106" fill="none" stroke="#e0893a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="142" cy="106" r="5.5" fill="#f1c7a1" />
+<rect x="58" y="104" width="44" height="64" rx="14" fill="#e0893a"/>
+<rect x="70" y="118" width="20" height="12" fill="#ffffff" rx="2"/>
+<rect x="75" y="98" width="10" height="8" fill="#f1c7a1" />
+<path d="M61 80 Q80 50 99 80 L101 110 L59 110Z" fill="#d9b26a" />
+<circle cx="80" cy="84" r="17" fill="#f1c7a1" />
+<path d="M63 82 Q80 54 97 82 Q84 72 63 82Z" fill="#d9b26a" />
+<circle cx="77" cy="82" r="1.8" fill="#2b2b33" />
+<circle cx="89" cy="82" r="1.8" fill="#2b2b33" />
+<polyline points="77,91 83,94 89,91" fill="none" stroke="#2b2b33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="191,164 190,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="209,164 210,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="181,112 175,138 173,160" fill="none" stroke="#1f3a5f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="173" cy="160" r="5.5" fill="#8d5a3b" />
+<polyline points="219,112 225,138 227,160" fill="none" stroke="#1f3a5f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="227" cy="160" r="5.5" fill="#8d5a3b" />
+<rect x="178" y="104" width="44" height="64" rx="14" fill="#1f3a5f"/>
+<rect x="190" y="118" width="20" height="12" fill="#ffffff" rx="2"/>
+<rect x="195" y="98" width="10" height="8" fill="#8d5a3b" />
+<circle cx="200" cy="84" r="17" fill="#8d5a3b" />
+<path d="M183 82 Q200 54 217 82 Q204 72 183 82Z" fill="#2b2420" />
+<circle cx="197" cy="82" r="1.8" fill="#2b2b33" />
+<circle cx="209" cy="82" r="1.8" fill="#2b2b33" />
+<polyline points="197,91 203,94 209,91" fill="none" stroke="#2b2b33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="301,164 300,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="319,164 320,220" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="291,112 285,138 283,160" fill="none" stroke="#5f8f6e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="283" cy="160" r="5.5" fill="#f1c7a1" />
+<polyline points="329,112 346,102 350,64" fill="none" stroke="#5f8f6e" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="350" cy="64" r="5.5" fill="#f1c7a1" />
+<rect x="288" y="104" width="44" height="64" rx="14" fill="#5f8f6e"/>
+<rect x="300" y="118" width="20" height="12" fill="#ffffff" rx="2"/>
+<rect x="305" y="98" width="10" height="8" fill="#f1c7a1" />
+<circle cx="310" cy="84" r="17" fill="#f1c7a1" />
+<path d="M293 82 Q310 54 327 82 Q310 72 293 82Z" fill="#6b4a2e" />
+<circle cx="310" cy="62" r="8" fill="#6b4a2e" />
+<circle cx="301" cy="82" r="1.8" fill="#2b2b33" />
+<circle cx="313" cy="82" r="1.8" fill="#2b2b33" />
+<polyline points="301,91 307,94 313,91" fill="none" stroke="#2b2b33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

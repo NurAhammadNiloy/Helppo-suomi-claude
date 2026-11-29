@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "title": "Helppo Suomi",
+  "units": [
+    {
+      "id": "k0",
+      "order": 0,
+      "titleFi": "Aloitetaan!",
+      "titleEn": "Start from zero",
+      "status": "available",
+      "summary": "Sounds, greetings, pronouns and the parts of a sentence.",
+      "lessonIds": [
+        "k0-diag",
+        "k0-l1",
+        "k0-l2",
+        "k0-l3",
+        "k0-l4",
+        "k0-l5",
+        "k0-rev",
+        "k0-test"
+      ],
+      "test": {
+        "id": "test-k0",
+        "title": "K0 chapter test",
+        "exerciseIds": [
+          "ex-k0-test-1",
+          "ex-k0-test-2",
+          "ex-k0-test-3",
+          "ex-k0-test-4",
+          "ex-k0-test-5",
+          "ex-k0-test-6",
+          "ex-k0-test-7",
+          "ex-k0-test-8",
+          "ex-k0-test-9",
+          "ex-k0-test-10",
+          "ex-k0-test-11",
+          "ex-k0-test-12",
+          "ex-k0-test-13",
+          "ex-k0-test-14",
+          "ex-k0-test-15",
+          "ex-k0-test-16",
+          "ex-k0-test-17",
+          "ex-k0-test-18",
+          "ex-k0-test-19",
+          "ex-k0-test-20",
+          "ex-k0-test-21",
+          "ex-k0-test-22",
+          "ex-k0-test-23",
+          "ex-k0-test-24",
+          "ex-k0-test-25",
+          "ex-k0-test-26",
+          "ex-k0-test-27",
+          "ex-k0-test-28"
+        ]
+      }
+    },
+    {
+      "id": "k1",
+      "order": 1,
+      "titleFi": "Hei, minä olen…",
+      "titleEn": "Introductions",
+      "status": "available",
+      "summary": "Introduce yourself, ask names, the verb olla, numbers, yes/no questions.",
+      "lessonIds": [
+        "k1-l1",
+        "k1-l2",
+        "k1-l3",
+        "k1-l4",
+        "k1-l5",
+        "k1-l6",
+        "k1-rev",
+        "k1-test"
+      ],
+      "test": {
+        "id": "test-k1",
+        "title": "K1 chapter test",
+        "exerciseIds": [
+          "ex-k1-test-1",
+          "ex-k1-test-2",
+          "ex-k1-test-3",
+          "ex-k1-test-4",
+          "ex-k1-test-5",
+          "ex-k1-test-6",
+          "ex-k1-test-7",
+          "ex-k1-test-8",
+          "ex-k1-test-9",
+          "ex-k1-test-10",
+          "ex-k1-test-11",
+          "ex-k1-test-12",
+          "ex-k1-test-13",
+          "ex-k1-test-14",
+          "ex-k1-test-15",
+          "ex-k1-test-16",
+          "ex-k1-test-17",
+          "ex-k1-test-18",
+          "ex-k1-test-19",
+          "ex-k1-test-20",
+          "ex-k1-test-21",
+          "ex-k1-test-22",
+          "ex-k1-test-23",
+          "ex-k1-test-24",
+          "ex-k1-test-25"
+        ]
+      }
+    },
+    {
+      "id": "k2",
+      "order": 2,
+      "titleFi": "Mistä sinä olet?",
+      "titleEn": "Identity and languages",
+      "status": "planned",
+      "summary": "Where you are from and live, languages, verb endings, questions and negatives.",
+      "lessonIds": []
+    },
+    {
+      "id": "k3",
+      "order": 3,
+      "titleFi": "Minun tietoni",
+      "titleEn": "Personal information",
+      "status": "planned",
+      "summary": "Age, contact details, weather, seasons, dates; a short interview.",
+      "lessonIds": []
+    },
+    {
+      "id": "k4",
+      "order": 4,
+      "titleFi": "Perhe",
+      "titleEn": "Family and description",
+      "status": "planned",
+      "summary": "Family, appearance, adjectives, colours and possession.",
+      "lessonIds": []
+    },
+    {
+      "id": "k5",
+      "order": 5,
+      "titleFi": "Minun päiväni",
+      "titleEn": "Daily routines",
+      "status": "planned",
+      "summary": "Time, weekdays, routine actions.",
+      "lessonIds": []
+    },
+    {
+      "id": "k6",
+      "order": 6,
+      "titleFi": "Koti",
+      "titleEn": "Home and places",
+      "status": "planned",
+      "summary": "Rooms, objects, location and direction.",
+      "lessonIds": []
+    },
+    {
+      "id": "k7",
+      "order": 7,
+      "titleFi": "Liikenne",
+      "titleEn": "Transport",
+      "status": "planned",
+      "summary": "Routes, tickets, directions, asking for help.",
+      "lessonIds": []
+    },
+    {
+      "id": "k8",
+      "order": 8,
+      "titleFi": "Ruoka ja kauppa",
+      "titleEn": "Food and shopping",
+      "status": "planned",
+      "summary": "Quantities, prices, requests, menus.",
+      "lessonIds": []
+    },
+    {
+      "id": "k9",
+      "order": 9,
+      "titleFi": "Työ ja opiskelu",
+      "titleEn": "Work and studies",
+      "status": "planned",
+      "summary": "Professions, schedules, job and university interactions.",
+      "lessonIds": []
+    }
+  ]
+}

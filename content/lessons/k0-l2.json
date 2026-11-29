@@ -1,0 +1,1161 @@
+{
+  "id": "k0-l2",
+  "unitId": "k0",
+  "order": 3,
+  "kind": "lesson",
+  "titleFi": "Kirjaimet ja äänteet",
+  "titleEn": "Letters and sounds",
+  "revision": 1,
+  "minutes": 18,
+  "prerequisiteIds": [
+    "k0-l1"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-letters",
+      "canDo": "I can link the vowel letters a e i o u y ä ö to their sounds in familiar words, and I can write ä and ö.",
+      "cefr": "A1 (aligned): phonological and orthographic control"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-l2-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b1",
+          "type": "heading",
+          "text": "Kirjaimet ja äänteet — Letters and sounds",
+          "level": 1
+        },
+        {
+          "id": "k0-l2-b2",
+          "type": "goals",
+          "items": [
+            "You can hear and say the Finnish vowels, especially ä, ö and y.",
+            "You can write ä and ö."
+          ]
+        },
+        {
+          "id": "k0-l2-b3",
+          "type": "warmup",
+          "prompt": "Warm-up from lesson 1: say each phrase out loud. What does it mean? Tap to check.",
+          "items": [
+            {
+              "fi": "Kiitos.",
+              "en": "Thank you."
+            },
+            {
+              "fi": "Anteeksi.",
+              "en": "Sorry. / Excuse me."
+            },
+            {
+              "fi": "En ymmärrä.",
+              "en": "I don't understand."
+            }
+          ]
+        },
+        {
+          "id": "k0-l2-b4",
+          "type": "dialogue",
+          "title": "Labels at home",
+          "helpIds": [
+            "h-k0-l2-dialogue"
+          ],
+          "illustrationId": "il-k0-home-labels",
+          "situation": "Rahim has put Finnish word notes on things at home. His neighbour Jussi visits.",
+          "lines": [
+            {
+              "speaker": "Jussi",
+              "fi": "Hei, Rahim!",
+              "en": "Hi, Rahim!"
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Moi, Jussi! Anteeksi… pöytä?",
+              "en": "Hi, Jussi! Excuse me… table?",
+              "note": "Rahim points at the note on the table."
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Pöytä. Pöy-tä.",
+              "en": "Table.",
+              "note": "Jussi says it slowly, beat by beat."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Pöytä. Kiitos!",
+              "en": "Table. Thanks!"
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Ja tämä on kynä.",
+              "en": "And this is a pen."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Kynä. Kiitos, Jussi!",
+              "en": "Pen. Thank you, Jussi!"
+            }
+          ]
+        },
+        {
+          "id": "k0-l2-b5",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k0-l2-breakdown"
+          ],
+          "sentence": {
+            "fi": "Ja tämä on kynä.",
+            "en": "And this is a pen."
+          },
+          "parts": [
+            {
+              "fi": "Ja",
+              "en": "and"
+            },
+            {
+              "fi": "tämä",
+              "en": "this"
+            },
+            {
+              "fi": "on",
+              "en": "is"
+            },
+            {
+              "fi": "kynä",
+              "en": "(a) pen",
+              "role": "noun"
+            }
+          ],
+          "explanation": "Finnish has no word for “a” or “the”, so four Finnish words = five English words. You will learn *tämä* and *on* properly later; today, listen for *kynä*."
+        }
+      ]
+    },
+    {
+      "id": "k0-l2-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k0-l2-b7",
+          "type": "vocab",
+          "title": "Seven words to hear the vowels",
+          "vocabIds": [
+            "v-k0-talo",
+            "v-k0-muna",
+            "v-k0-metsa",
+            "v-k0-kyna",
+            "v-k0-aiti",
+            "v-k0-poyta",
+            "v-k0-yo"
+          ]
+        },
+        {
+          "id": "k0-l2-b8",
+          "type": "rule",
+          "title": "One letter = one sound. ä ≠ a, ö ≠ o, y ≠ u.",
+          "helpIds": [
+            "h-k0-l2-vowels"
+          ],
+          "conceptIds": [
+            "c-vowels"
+          ],
+          "explanation": "In Finnish you say every letter, and each letter (almost always) keeps its own sound. *a, o, u* are made at the back of the mouth. Their partners *ä, ö, y* are made at the front. The two dots make a different letter, so a missing dot is a spelling mistake.",
+          "table": {
+            "headers": [
+              "Back",
+              "Front partner",
+              "Sounds a bit like"
+            ],
+            "rows": [
+              [
+                "*a* — t*a*lo",
+                "*ä* — mets*ä*",
+                "a: “cup” · ä: “cat”"
+              ],
+              [
+                "*o* — tal*o*",
+                "*ö* — p*ö*ytä",
+                "o: like “o” in British “hot” · ö: “e” with round lips"
+              ],
+              [
+                "*u* — m*u*na",
+                "*y* — k*y*nä",
+                "u: like “oo” in “food”, but short · y: “ee” with round lips"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "muna",
+              "en": "egg",
+              "note": "u = back"
+            },
+            {
+              "fi": "kynä",
+              "en": "pen",
+              "note": "y and ä = front"
+            },
+            {
+              "fi": "talo",
+              "en": "house",
+              "note": "a and o = back"
+            },
+            {
+              "fi": "pöytä",
+              "en": "table",
+              "note": "ö, y and ä = front"
+            }
+          ]
+        },
+        {
+          "id": "k0-l2-b9",
+          "type": "image",
+          "illustrationId": "il-k0-vowels",
+          "caption": "Back vowels a o u and their front partners ä ö y.",
+          "width": 520,
+          "helpIds": [
+            "h-k0-l2-vowels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k0-l2-p3",
+      "revision": 2,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b10",
+          "type": "soundPairs",
+          "title": "Listen: the dots change the word",
+          "helpIds": [
+            "h-k0-l2-pairs"
+          ],
+          "explanation": "Listen only. You do not need to learn these words. Hear how one vowel changes the meaning.",
+          "pairs": [
+            [
+              {
+                "fi": "suu",
+                "en": "mouth"
+              },
+              {
+                "fi": "syy",
+                "en": "reason"
+              }
+            ],
+            [
+              {
+                "fi": "vaara",
+                "en": "danger"
+              },
+              {
+                "fi": "väärä",
+                "en": "wrong"
+              }
+            ],
+            [
+              {
+                "fi": "tuo",
+                "en": "that"
+              },
+              {
+                "fi": "työ",
+                "en": "work"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "k0-l2-b11",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Other letters",
+          "text": "*b, c, f, g, q, w, x, z* and *å* appear mainly in names and words from other languages, like *Bangladesh*. (g is also found in ng, as in Helsingissä.)",
+          "helpIds": [
+            "h-k0-l2-other-letters"
+          ]
+        },
+        {
+          "id": "k0-l2-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k0-l2-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-1"
+        },
+        {
+          "id": "k0-l2-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-2"
+        },
+        {
+          "id": "k0-l2-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-3"
+        },
+        {
+          "id": "k0-l2-b16",
+          "type": "heading",
+          "text": "On your own",
+          "level": 2
+        },
+        {
+          "id": "k0-l2-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-4"
+        }
+      ]
+    },
+    {
+      "id": "k0-l2-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-5"
+        },
+        {
+          "id": "k0-l2-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-6"
+        },
+        {
+          "id": "k0-l2-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-7"
+        }
+      ]
+    },
+    {
+      "id": "k0-l2-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 1850,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b21",
+          "type": "heading",
+          "text": "Listen and speak",
+          "level": 2
+        },
+        {
+          "id": "k0-l2-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-8"
+        },
+        {
+          "id": "k0-l2-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-9"
+        },
+        {
+          "id": "k0-l2-b24",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k0-l2-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-10"
+        }
+      ]
+    },
+    {
+      "id": "k0-l2-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1550,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l2-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-11"
+        },
+        {
+          "id": "k0-l2-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-12"
+        },
+        {
+          "id": "k0-l2-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l2-13"
+        },
+        {
+          "id": "k0-l2-b29",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "Finnish has 8 vowels: a e i o u y ä ö.",
+            "*ä* ≠ *a*, *ö* ≠ *o*, *y* ≠ *u*. The dots make a different letter.",
+            "Words: *talo, muna, metsä, kynä, äiti, pöytä, yö*.",
+            "Finnish has no “a” or “the”."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-talo",
+      "fi": "talo",
+      "en": "house",
+      "pos": "noun",
+      "syllables": "ta-lo",
+      "illustrationId": "il-k0-talo",
+      "example": {
+        "fi": "Talo ja metsä.",
+        "en": "A house and a forest.",
+        "note": "ja = and"
+      },
+      "bn": "বাড়ি"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-muna",
+      "fi": "muna",
+      "en": "egg",
+      "pos": "noun",
+      "syllables": "mu-na",
+      "illustrationId": "il-k0-muna",
+      "example": {
+        "fi": "Muna, kiitos.",
+        "en": "An egg, please."
+      },
+      "bn": "ডিম"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-metsa",
+      "fi": "metsä",
+      "en": "forest",
+      "pos": "noun",
+      "syllables": "met-sä",
+      "illustrationId": "il-k0-metsa",
+      "example": {
+        "fi": "Metsä ja talo.",
+        "en": "A forest and a house.",
+        "note": "ja = and"
+      },
+      "bn": "বন"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-kyna",
+      "fi": "kynä",
+      "en": "pen",
+      "pos": "noun",
+      "syllables": "ky-nä",
+      "illustrationId": "il-k0-kyna",
+      "example": {
+        "fi": "Kynä, kiitos.",
+        "en": "A pen, please."
+      },
+      "bn": "কলম"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-aiti",
+      "fi": "äiti",
+      "en": "mother, mum",
+      "pos": "noun",
+      "syllables": "äi-ti",
+      "illustrationId": "il-k0-aiti",
+      "example": {
+        "fi": "Kiitos, äiti!",
+        "en": "Thank you, Mum!"
+      },
+      "bn": "মা"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-poyta",
+      "fi": "pöytä",
+      "en": "table",
+      "pos": "noun",
+      "syllables": "pöy-tä",
+      "illustrationId": "il-k0-poyta",
+      "example": {
+        "fi": "Pöytä ja kynä.",
+        "en": "A table and a pen.",
+        "note": "ja = and"
+      },
+      "bn": "টেবিল"
+    },
+    {
+      "lessonId": "k0-l2",
+      "id": "v-k0-yo",
+      "fi": "yö",
+      "en": "night",
+      "pos": "noun",
+      "syllables": "yö",
+      "illustrationId": "il-k0-yo",
+      "example": {
+        "fi": "Yö ja metsä.",
+        "en": "Night and a forest.",
+        "note": "ja = and. yö is one syllable."
+      },
+      "bn": "রাত"
+    }
+  ],
+  "exercises": [
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "pöy-tä: first ö, then y.",
+        "öy"
+      ],
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l2-1",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-vowel-letters"
+      ],
+      "sentence": "p___tä",
+      "translation": "table",
+      "prompt": "Worked example: the missing letters are öy. Read it, say pöytä, then type the missing letters.",
+      "acceptedAnswers": [
+        "öy"
+      ],
+      "explanation": "pöytä = table: p-ö-y-t-ä. It has three front vowels: ö, y, ä.",
+      "mistakes": [
+        {
+          "match": "oy",
+          "feedback": "Good order. Now add the dots: ö, not o. pöytä."
+        },
+        {
+          "match": "öu",
+          "feedback": "After ö comes y, not u: pöytä."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "It is a round-lipped “ee” sound.",
+        "Not u. The other one.",
+        "y"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l2-2",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-vowel-letters"
+      ],
+      "sentence": "k___nä",
+      "translation": "pen",
+      "prompt": "Write the missing letter.",
+      "acceptedAnswers": [
+        "y"
+      ],
+      "explanation": "kynä = pen. y is the front partner of u.",
+      "mistakes": [
+        {
+          "match": "u",
+          "feedback": "u sounds like “oo”. kynä has y: say “ee” with round lips."
+        },
+        {
+          "match": "i",
+          "feedback": "Close: y is like i (ee) but with round lips. kynä."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "Listen to the last sound. Is it the “cat” sound?"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l2-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-vowel-letters",
+        "sk-listening"
+      ],
+      "audioFi": "metsä",
+      "prompt": "Listen. Which spelling matches what you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "metsa",
+        "metsä"
+      ],
+      "correctIndex": 1,
+      "explanation": "metsä (forest) ends in ä, like the a in “cat”.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-vowel-letters",
+        "sk-listening"
+      ],
+      "audioFi": "muna",
+      "prompt": "Listen. Which spelling matches what you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "myna",
+        "muna"
+      ],
+      "correctIndex": 1,
+      "explanation": "muna (egg) has u, like “oo” in “food”, but short.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-vowel-letters",
+        "sk-listening"
+      ],
+      "audioFi": "pöytä",
+      "prompt": "Listen. Which spelling matches what you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "poyta",
+        "pöyta",
+        "pöytä"
+      ],
+      "correctIndex": 2,
+      "explanation": "pöytä has ö and ä: both front vowels.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "Words: talo, muna, metsä, äiti, yö."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-6",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-vocab-k0-l2",
+        "sk-vowel-letters"
+      ],
+      "prompt": "Write the Finnish word for each picture. Remember the dots.",
+      "items": [
+        {
+          "illustrationId": "il-k0-talo",
+          "answer": "talo"
+        },
+        {
+          "illustrationId": "il-k0-muna",
+          "answer": "muna"
+        },
+        {
+          "illustrationId": "il-k0-metsa",
+          "answer": "metsä"
+        },
+        {
+          "illustrationId": "il-k0-aiti",
+          "answer": "äiti"
+        },
+        {
+          "illustrationId": "il-k0-yo",
+          "answer": "yö"
+        }
+      ],
+      "explanation": "house = talo, egg = muna, forest = metsä, mother = äiti, night = yö.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l2-7",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-vowel-letters"
+      ],
+      "height": 220,
+      "prompt": "Copy with your Pencil. First the letters, then the words: ä ö y — äiti, pöytä, yö, kynä.",
+      "modelAnswer": "ä ö y\näiti  pöytä  yö  kynä",
+      "rubric": [
+        "The dots on ä and ö are clear and above the letter.",
+        "My y has a tail and does not look like u.",
+        "I copied all four words."
+      ],
+      "explanation": "Two dots, side by side, above the letter. Compare with the model.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "muna = egg, kynä = pen"
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-8",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-vocab-k0-l2"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Rahim",
+          "fi": "Muna, kiitos.",
+          "en": "An egg, please."
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Kynä? Kiitos!",
+          "en": "A pen? Thanks!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Rahim ask for?",
+          "options": [
+            "an egg",
+            "a pen",
+            "a table"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does Sara get?",
+          "options": [
+            "a house",
+            "a pen",
+            "an egg"
+          ],
+          "correctIndex": 1
+        }
+      ],
+      "explanation": "Rahim: “Muna, kiitos.” = An egg, please. Sara: “Kynä? Kiitos!” = A pen? Thanks!",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l2-9",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-vowel-letters"
+      ],
+      "prompt": "Listen and repeat each word. Then record yourself saying the three words without the audio, and compare.",
+      "questionFi": "äiti – pöytä – yö",
+      "questionEn": "mother – table – night",
+      "modelAnswers": [
+        "äiti, pöytä, yö"
+      ],
+      "rubric": [
+        "Understandable.",
+        "My ä sounded like the a in “cat”, not like “father”.",
+        "My ö and y had round lips."
+      ],
+      "explanation": "Self-check only. The app does not score pronunciation.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-10",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "kynä",
+      "translation": "pen",
+      "prompt": "Check: listen and write the word.",
+      "acceptedAnswers": [
+        "kynä"
+      ],
+      "explanation": "kynä: k-y-n-ä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-11",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "pöytä",
+      "translation": "table",
+      "prompt": "Check: listen and write the word.",
+      "acceptedAnswers": [
+        "pöytä"
+      ],
+      "explanation": "pöytä: p-ö-y-t-ä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-12",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "metsä",
+      "translation": "forest",
+      "prompt": "Check: listen and write the word.",
+      "acceptedAnswers": [
+        "metsä"
+      ],
+      "explanation": "metsä: m-e-t-s-ä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l2",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l2-13",
+      "kind": "translate",
+      "skillIds": [
+        "sk-vocab-k0-l2",
+        "sk-vowel-letters"
+      ],
+      "direction": "en-fi",
+      "source": "mother",
+      "prompt": "Check: write it in Finnish.",
+      "acceptedAnswers": [
+        "äiti"
+      ],
+      "explanation": "äiti starts with ä.",
+      "mistakes": [
+        {
+          "match": "aiti",
+          "feedback": "Good word. Add the two dots: äiti."
+        }
+      ],
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-l2",
+      "conceptIds": [
+        "c-vowels"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l2-dialogue",
+      "title": "Labels at home",
+      "meaning": "Rahim has put sticky notes with Finnish words on things at home. His neighbour Jussi helps him say *pöytä* (table) and *kynä* (pen).",
+      "why": "Rahim says *Anteeksi* to get attention and *Kiitos* to thank Jussi. You know these from lesson 1. The new words have the letters *ö*, *y* and *ä*.",
+      "wordByWord": [
+        {
+          "fi": "Ja",
+          "en": "and"
+        },
+        {
+          "fi": "tämä",
+          "en": "this"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        },
+        {
+          "fi": "kynä",
+          "en": "pen",
+          "note": "Finnish has no word for “a”."
+        }
+      ],
+      "simpler": [
+        "Jussi is a friendly neighbour who acts like a teacher: he says each word slowly so Rahim can copy it.",
+        "Rahim points and asks “table?” in Finnish. Jussi says it slowly. Rahim repeats and says thanks. That is a great way to learn words!"
+      ],
+      "examples": [
+        {
+          "fi": "Pöytä.",
+          "en": "Table."
+        },
+        {
+          "fi": "Ja tämä on kynä.",
+          "en": "And this is a pen."
+        }
+      ],
+      "compare": "Jussi says *pöytä* slowly: *pöy-tä*. Splitting a word into beats (syllables) helps you hear every sound.",
+      "practice": {
+        "question": "What does Rahim say to thank Jussi?",
+        "answer": "Kiitos!"
+      }
+    },
+    {
+      "lessonId": "k0-l2",
+      "conceptIds": [
+        "c-no-article"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l2-breakdown",
+      "title": "Ja tämä on kynä",
+      "meaning": "“And this is a pen.”",
+      "why": "Finnish has no words for “a” or “the”. *kynä* can mean “pen”, “a pen” or “the pen”. The context tells you which.",
+      "wordByWord": [
+        {
+          "fi": "Ja",
+          "en": "and"
+        },
+        {
+          "fi": "tämä",
+          "en": "this"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        },
+        {
+          "fi": "kynä",
+          "en": "(a) pen"
+        }
+      ],
+      "simpler": [
+        "Four Finnish words, five English words. The missing one is “a”. Finnish simply does not use it.",
+        "Imagine every Finnish noun already has “a” or “the” inside it. You never add it."
+      ],
+      "examples": [
+        {
+          "fi": "Tämä on kynä.",
+          "en": "This is a pen."
+        },
+        {
+          "fi": "Tämä on pöytä.",
+          "en": "This is a table."
+        }
+      ],
+      "compare": "English: *a pen / the pen*. Finnish: *kynä* for both.",
+      "practice": {
+        "question": "How many words for “a” or “the” are in “Tämä on pöytä”?",
+        "answer": "None. Finnish has no “a” or “the”."
+      }
+    },
+    {
+      "lessonId": "k0-l2",
+      "conceptIds": [
+        "c-vowels"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l2-vowels",
+      "title": "ä is not a, ö is not o, y is not u",
+      "meaning": "Finnish has 8 vowel letters: a e i o u y ä ö. *ä*, *ö* and *y* are separate letters with their own sounds. The two dots are not decoration.",
+      "why": "If you change the letter, you can change the word. Finnish spelling is very regular: one letter = (almost always) one sound, and you say every letter.",
+      "simpler": [
+        "Back and front: a, o, u are made at the *back* of the mouth. ä, ö, y are their partners made at the *front*. Same family, different place.",
+        "Use English: *ä* is like the *a* in “cat”. *a* is like the *u* in “cup” or the start of “father”. Say “cat” then “cup” and you hear the difference.",
+        "For *y*: say “ee” and, without moving your tongue, make your lips round like a kiss. For *ö*: say “e” (as in “bed”) and make your lips round."
+      ],
+      "examples": [
+        {
+          "fi": "äiti",
+          "en": "mother"
+        },
+        {
+          "fi": "pöytä",
+          "en": "table"
+        },
+        {
+          "fi": "kynä",
+          "en": "pen"
+        },
+        {
+          "fi": "talo",
+          "en": "house"
+        }
+      ],
+      "compare": "*muna* (egg) has *u* (like “oo” in “food”, but short). *kynä* (pen) has *y* (round-lipped “ee”). *u* and *y* are different sounds and different letters.",
+      "practice": {
+        "question": "Which letter is in “kynä”: u or y?",
+        "answer": "y (ky-nä)"
+      }
+    },
+    {
+      "lessonId": "k0-l2",
+      "conceptIds": [
+        "c-vowels"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l2-pairs",
+      "title": "Listen: one letter changes the word",
+      "meaning": "In each pair the back vowels (a, o, u) change to front vowels (ä, ö, y). They are different words with different meanings.",
+      "why": "This shows why the dots matter. You do not need to learn these words now. Just listen and hear the difference.",
+      "simpler": [
+        "Like English “ship” and “sheep”: one small sound changes the meaning.",
+        "Listen to the pair three times. Then close your eyes, play one word, and guess: front (dots) or back (no dots)?"
+      ],
+      "examples": [
+        {
+          "fi": "suu",
+          "en": "mouth"
+        },
+        {
+          "fi": "syy",
+          "en": "reason"
+        },
+        {
+          "fi": "vaara",
+          "en": "danger"
+        },
+        {
+          "fi": "väärä",
+          "en": "wrong"
+        }
+      ],
+      "compare": "*tuo* (that) vs *työ* (work): u→y and o→ö together.",
+      "practice": {
+        "question": "Which word means “wrong”: vaara or väärä?",
+        "answer": "väärä"
+      }
+    },
+    {
+      "lessonId": "k0-l2",
+      "conceptIds": [
+        "c-vowels"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l2-other-letters",
+      "title": "b, c, f, g, q, w, x, z, å",
+      "meaning": "These letters appear mainly in names and borrowed words. For example, *Bangladesh* has b and g.",
+      "why": "Most everyday Finnish words use only the other letters. So you can focus on the 8 vowels first.",
+      "simpler": [
+        "If you see b, c, f, g, q, w, x, z or å, it is probably a name or a word from another language.",
+        "Finnish words are built mostly from a small set of letters: that makes reading easier."
+      ],
+      "examples": [
+        {
+          "fi": "Bangladesh",
+          "en": "Bangladesh"
+        },
+        {
+          "fi": "banaani",
+          "en": "banana",
+          "note": "A borrowed word, so it has b."
+        }
+      ],
+      "practice": {
+        "question": "Is “w” common in everyday Finnish words?",
+        "answer": "No, mainly in names and loanwords."
+      }
+    }
+  ],
+  "practiseNext": [
+    "Say äiti, pöytä and yö out loud. Feel your tongue move to the front of your mouth.",
+    "Next lesson: short and long sounds (k0-l3)."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

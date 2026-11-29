@@ -1,0 +1,1265 @@
+{
+  "id": "k1-rev",
+  "unitId": "k1",
+  "order": 7,
+  "titleFi": "Kertaus",
+  "titleEn": "Review K0 + K1",
+  "revision": 1,
+  "minutes": 15,
+  "prerequisiteIds": [
+    "k1-l6"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-rev-fluency",
+      "canDo": "I can answer known K0–K1 questions at normal speed without a model.",
+      "cefr": "A1 (aligned): Overall spoken interaction"
+    },
+    {
+      "id": "obj-k1-rev-mixed",
+      "canDo": "I can use greetings, names, olla (yes, question, not) and numbers 0–10 in mixed tasks."
+    }
+  ],
+  "pages": [
+    {
+      "id": "k1-rev-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b1",
+          "type": "heading",
+          "text": "Kertaus — Review K0 + K1",
+          "level": 1
+        },
+        {
+          "id": "k1-rev-b2",
+          "type": "goals",
+          "items": [
+            "Answer known questions at normal speed.",
+            "Mix K0 and K1: greetings, names, olla, numbers, questions, not."
+          ]
+        },
+        {
+          "id": "k1-rev-b3",
+          "type": "paragraph",
+          "text": "First a fast fluency round. Then mixed practice, listening, dictation, speaking and writing. Try every item before you look at any help."
+        },
+        {
+          "id": "k1-rev-b4",
+          "type": "warmup",
+          "prompt": "Warm-up both ways: say the Finnish for the English, then the English for the Finnish.",
+          "items": [
+            {
+              "fi": "Kiitos.",
+              "en": "Thank you."
+            },
+            {
+              "fi": "Hitaasti, kiitos.",
+              "en": "Slowly, please."
+            },
+            {
+              "fi": "Minä opiskelen suomea.",
+              "en": "I study Finnish."
+            }
+          ],
+          "helpIds": [
+            "h-k1-rev-overview"
+          ]
+        },
+        {
+          "id": "k1-rev-b5",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Fluency round",
+          "text": "Say your answer in your head before you tap. Go fast; these are all questions you know."
+        },
+        {
+          "id": "k1-rev-b6",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-1"
+        },
+        {
+          "id": "k1-rev-b7",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-2"
+        },
+        {
+          "id": "k1-rev-b8",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-3"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p2",
+      "revision": 2,
+      "width": 768,
+      "height": 2350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-4"
+        },
+        {
+          "id": "k1-rev-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-5"
+        },
+        {
+          "id": "k1-rev-b11",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-6"
+        },
+        {
+          "id": "k1-rev-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-7"
+        },
+        {
+          "id": "k1-rev-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-8"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-9"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1850,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-10"
+        },
+        {
+          "id": "k1-rev-b16",
+          "type": "heading",
+          "text": "Mixed practice",
+          "level": 2
+        },
+        {
+          "id": "k1-rev-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-11"
+        },
+        {
+          "id": "k1-rev-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-12"
+        },
+        {
+          "id": "k1-rev-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-13"
+        },
+        {
+          "id": "k1-rev-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-14"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-15"
+        },
+        {
+          "id": "k1-rev-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-16"
+        },
+        {
+          "id": "k1-rev-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-17"
+        },
+        {
+          "id": "k1-rev-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-18"
+        },
+        {
+          "id": "k1-rev-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-19"
+        },
+        {
+          "id": "k1-rev-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-20"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b27",
+          "type": "heading",
+          "text": "Listening and dictation",
+          "level": 2
+        },
+        {
+          "id": "k1-rev-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-21"
+        },
+        {
+          "id": "k1-rev-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-22"
+        },
+        {
+          "id": "k1-rev-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-23"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b31",
+          "type": "heading",
+          "text": "Speaking (no model first)",
+          "level": 2
+        },
+        {
+          "id": "k1-rev-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-24"
+        },
+        {
+          "id": "k1-rev-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-25"
+        },
+        {
+          "id": "k1-rev-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-26"
+        },
+        {
+          "id": "k1-rev-b35",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-27"
+        }
+      ]
+    },
+    {
+      "id": "k1-rev-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-rev-b36",
+          "type": "heading",
+          "text": "Personal writing",
+          "level": 2
+        },
+        {
+          "id": "k1-rev-b37",
+          "type": "exercise",
+          "exerciseId": "ex-k1-rev-28"
+        },
+        {
+          "id": "k1-rev-b38",
+          "type": "summary",
+          "title": "Before the test",
+          "items": [
+            "Greetings by time of day; Mitä kuuluu? – Kiitos, hyvää.",
+            "Minun nimeni on … · Kuka hän on? – Hän on …",
+            "olla: {ole|n} {ole|t} on {ole|mme} {ole|tte} ovat · {!en} ole … {!eivät} ole · {Ole|t}{?ko}? On{?ko}?",
+            "Numbers 0–10"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [],
+  "exercises": [
+    {
+      "id": "ex-k1-rev-1",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mitä kuuluu? (How are you?) – Kiitos, hyvää. Entä sinulle?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mitä kuuluu?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Kiitos, hyvää. Entä sinulle?",
+        "Minun nimeni on Sara.",
+        "Ei kestä."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-2",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "What is your name? – Minun nimeni on …",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mikä sinun nimesi on?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Hauska tutustua.",
+        "Minun nimeni on Rahim.",
+        "On."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-rev-3",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Oletko …? is about you → answer Olen.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Oletko sinä opiskelija?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Olen.",
+        "On.",
+        "Olet."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-4",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Onko …? is about hän → answer On.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Onko Laura opettaja?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Olen.",
+        "On.",
+        "Ovat."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-rev-5",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Kuka hän on? (Who is he?) – Hän on Jussi.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Kuka hän on?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Hän on Jussi.",
+        "Kiitos paljon.",
+        "Hyvää iltaa."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-6",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Ymmärrätkö? – Ymmärrän. (I understand.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Ymmärrätkö?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Ymmärrän.",
+        "Ymmärrät.",
+        "Ole hyvä."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-7",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "After thanks: Ei kestä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Kiitos paljon!",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Ei kestä.",
+        "Näkemiin.",
+        "Ei se mitään."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-8",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "After sorry: Ei se mitään.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Anteeksi!",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Ei se mitään.",
+        "Ole hyvä.",
+        "Hyvää huomenta."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-9",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-spoken-recognition"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Ootsä …? is spoken for Oletko sinä …? → Olen.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Ootsä kotona?",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Olen.",
+        "On.",
+        "Ovat."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-10",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Answer a greeting with the same greeting.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Hyvää iltaa!",
+      "question": "Choose the best answer to what you hear.",
+      "options": [
+        "Hyvää iltaa!",
+        "Hyvää huomenta!",
+        "Ei kiitos."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-11",
+      "lessonId": "k1-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "Good morning = Hyvää huomenta! (short: Huomenta!)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Hyvä huomenta",
+          "feedback": "Hyvää has a long ää: Hyvää huomenta!"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Good morning!",
+      "acceptedAnswers": [
+        "Hyvää huomenta!",
+        "Huomenta!"
+      ]
+    },
+    {
+      "id": "ex-k1-rev-12",
+      "lessonId": "k1-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "Hauska tutustua = Nice to meet you.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Hauska tutustua!",
+      "acceptedAnswers": [
+        "Nice to meet you!",
+        "Nice to meet you",
+        "Pleased to meet you!",
+        "Nice to meet you too",
+        "Glad to meet you",
+        "Good to meet you",
+        "Pleased to meet you"
+      ]
+    },
+    {
+      "id": "ex-k1-rev-13",
+      "lessonId": "k1-rev",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb olla.",
+      "hints": [],
+      "explanation": "te → olette.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "olet",
+          "feedback": "olet is for sinä. For te: olette."
+        }
+      ],
+      "base": "olla",
+      "cue": "te",
+      "sentence": "Te ___ kahvilassa.",
+      "acceptedAnswers": [
+        "olette"
+      ]
+    },
+    {
+      "id": "ex-k1-rev-14",
+      "lessonId": "k1-rev",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Write the missing no-word.",
+      "hints": [],
+      "explanation": "minä → en: Minä en ole opettaja.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "ei",
+          "feedback": "ei is for hän. With minä: en."
+        }
+      ],
+      "sentence": "Minä ___ ole opettaja.",
+      "translation": "I am not a teacher.",
+      "acceptedAnswers": [
+        "en"
+      ]
+    },
+    {
+      "id": "ex-k1-rev-15",
+      "lessonId": "k1-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "on + -ko, verb first: Onko hän kotona?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Onkö hän kotona?",
+          "feedback": "on has o → -ko: Onko."
+        },
+        {
+          "match": "Hän on kotona?",
+          "feedback": "For a question, put the verb first and add -ko: Onko hän kotona?"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Is she at home?",
+      "acceptedAnswers": [
+        "Onko hän kotona?"
+      ]
+    },
+    {
+      "id": "ex-k1-rev-16",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Noun or verb? Choose the word that fits.",
+      "hints": [],
+      "explanation": "After olen you need a person-word (noun): opiskelija. opiskelen = I study (verb).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Minä olen ___. (I am a student.)",
+      "options": [
+        "opiskelija",
+        "opiskelen"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-17",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Noun or verb? Choose the word that fits.",
+      "hints": [],
+      "explanation": "You need an action-word (verb): opiskelen = I study.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Minä ___ suomea. (I study Finnish.)",
+      "options": [
+        "opiskelija",
+        "opiskelen"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-rev-18",
+      "lessonId": "k1-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "I don’t understand = En ymmärrä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "En ymmärrän.",
+          "feedback": "After en, the verb has no ending: En ymmärrä."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "I don’t understand.",
+      "acceptedAnswers": [
+        "En ymmärrä.",
+        "Minä en ymmärrä."
+      ]
+    },
+    {
+      "id": "ex-k1-rev-19",
+      "lessonId": "k1-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-dictation"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Listen and write the number (word or digit).",
+      "hints": [],
+      "explanation": "kuusi = 6 (long uu).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "viisi",
+          "feedback": "viisi is 5. You heard kuu-: kuusi (6)."
+        },
+        {
+          "match": "5",
+          "feedback": "5 is viisi. You heard kuu-: kuusi (6)."
+        }
+      ],
+      "audioFi": "kuusi",
+      "acceptedAnswers": [
+        "kuusi",
+        "6"
+      ],
+      "translation": "six"
+    },
+    {
+      "id": "ex-k1-rev-20",
+      "lessonId": "k1-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Spoken number. Listen. Which digit?",
+      "hints": [],
+      "explanation": "yks is spoken for yksi (1).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "yks",
+      "question": "Which number do you hear (spoken form)?",
+      "options": [
+        "1",
+        "6",
+        "9"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-rev-21",
+      "lessonId": "k1-rev",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Listen to the conversation. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Hyvää päivää = polite. Olen. Minä opiskelen suomea. Ei ole. Hän on kotona.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hyvää päivää! Minun nimeni on Jussi.",
+          "en": "Good day! My name is Jussi.",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Hyvää päivää! Minä olen Sara. Hauska tutustua!",
+          "en": "Good day! I am Sara. Nice to meet you!",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Oletko sinä opiskelija?",
+          "en": "Are you a student?",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Olen. Minä opiskelen suomea.",
+          "en": "Yes, I am. I study Finnish.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Onko Rahim täällä?",
+          "en": "Is Rahim here?",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Ei ole. Hän on kotona.",
+          "en": "No, he isn’t. He is at home.",
+          "speaker": "Sara"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Are the greetings polite or everyday?",
+          "options": [
+            "Polite",
+            "Everyday"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Is Sara a student?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does Sara study?",
+          "options": [
+            "Finnish",
+            "English",
+            "Swedish"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Where is Rahim?",
+          "options": [
+            "Here",
+            "At home",
+            "At the café"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-rev-22",
+      "lessonId": "k1-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Dictation: listen and write the question.",
+      "hints": [],
+      "explanation": "Mikä sinun nimesi on? Check ä in Mikä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mikä sinun nimesi on?",
+      "acceptedAnswers": [
+        "Mikä sinun nimesi on?"
+      ],
+      "translation": "What is your name?"
+    },
+    {
+      "id": "ex-k1-rev-23",
+      "lessonId": "k1-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Dictation: listen and write the sentence.",
+      "hints": [],
+      "explanation": "me → emme ole. Double m in emme.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me emme ole kotona.",
+      "acceptedAnswers": [
+        "Me emme ole kotona."
+      ],
+      "translation": "We are not at home.",
+      "mistakes": [
+        {
+          "match": "Emme ole kotona.",
+          "feedback": "Correct Finnish, but the speaker says Me first: Me emme ole kotona."
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-rev-24",
+      "lessonId": "k1-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Use your own name.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mikä sinun nimesi on?",
+      "questionEn": "What is your name?",
+      "modelAnswers": [
+        "Minun nimeni on Rahim.",
+        "Minä olen Rahim."
+      ],
+      "rubric": [
+        "I answered in a full sentence.",
+        "I did not look at a model first."
+      ]
+    },
+    {
+      "id": "ex-k1-rev-25",
+      "lessonId": "k1-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Greet, answer, ask back.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Hyvää huomenta! Mitä kuuluu?",
+      "questionEn": "Good morning! How are you?",
+      "modelAnswers": [
+        "Hyvää huomenta! Kiitos, hyvää. Entä sinulle?"
+      ],
+      "rubric": [
+        "I greeted back.",
+        "I answered and asked back."
+      ]
+    },
+    {
+      "id": "ex-k1-rev-26",
+      "lessonId": "k1-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Answer with the verb.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Oletko sinä opiskelija?",
+      "questionEn": "Are you a student?",
+      "modelAnswers": [
+        "Olen.",
+        "Olen. Olen opiskelija.",
+        "En ole."
+      ],
+      "rubric": [
+        "I answered with Olen or En ole.",
+        "I answered quickly."
+      ]
+    },
+    {
+      "id": "ex-k1-rev-27",
+      "lessonId": "k1-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Olen / En ole + place.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Oletko sinä kotona?",
+      "questionEn": "Are you at home?",
+      "modelAnswers": [
+        "Olen. Olen kotona.",
+        "En ole. Minä olen yliopistossa."
+      ],
+      "rubric": [
+        "I answered with Olen or En ole.",
+        "If no, I said where I am."
+      ]
+    },
+    {
+      "id": "ex-k1-rev-28",
+      "lessonId": "k1-rev",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k0-l5"
+      ],
+      "prompt": "Personal writing: write 4–5 sentences about you. Greet, say your name, say if you are a student, say where you are now, and write one sentence with en ole.",
+      "hints": [],
+      "explanation": "Compare with the model. Your sentences should be about you.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Hei! Minun nimeni on Rahim.\nMinä olen opiskelija.\nMinä olen Suomessa. Olen kotona.\nMinä en ole luokassa.",
+      "rubric": [
+        "I wrote 4–5 sentences.",
+        "I used olen and en ole correctly.",
+        "My sentences are true for me."
+      ],
+      "height": 280
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-rev-overview",
+      "lessonId": "k1-rev",
+      "conceptIds": [
+        "c-olla",
+        "c-ko-question",
+        "c-olla-negative"
+      ],
+      "title": "K1 in one page",
+      "meaning": "K1 has three forms of *olla*: {ole|n} (I am), {ole|t}{?ko}? (are you?), {!en} ole (I am not).",
+      "why": "Most K1 sentences use these three. If you know them for all persons, you can introduce yourself and answer simple questions.",
+      "simpler": [
+        "Yes: olen. Question: oletko? No: en ole.",
+        "Look at the verb: ending = person, -ko = question, en/et/ei = not."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {ole|n} opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "{Ole|t}{?ko} sinä opiskelija?",
+          "en": "Are you a student?"
+        },
+        {
+          "fi": "Minä {!en} ole opettaja.",
+          "en": "I am not a teacher."
+        }
+      ],
+      "compare": "*olen / oletko / en ole* — three different jobs, the same stem *ole-*.",
+      "practice": {
+        "question": "Ask Sara if she is at home, and answer NO for her.",
+        "answer": "Oletko sinä kotona? – En ole."
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Redo the items you missed tomorrow. Then take the K1 test."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "review"
+}

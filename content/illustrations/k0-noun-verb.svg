@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" role="img">
+<rect width="680" height="310" fill="#eef3f7"/>
+<rect x="20" y="30" width="300" height="260" fill="#e8eef6" rx="16" stroke="#1f3a5f" stroke-width="3"/>
+<rect x="360" y="30" width="300" height="260" fill="#fbeee0" rx="16" stroke="#e0893a" stroke-width="3"/>
+<circle cx="60" cy="66" r="20" fill="#1f3a5f" />
+<text x="60" y="73" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="400" cy="66" r="20" fill="#e0893a" />
+<text x="400" y="73" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">V</text>
+<text x="190" y="74" font-family="Verdana, Arial, sans-serif" font-size="18" fill="#2b2b33" text-anchor="middle" >noun = who / what</text>
+<text x="530" y="74" font-family="Verdana, Arial, sans-serif" font-size="18" fill="#2b2b33" text-anchor="middle" >verb = action</text>
+<polyline points="163,187 163,229" fill="none" stroke="#3a4150" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="177,187 178,229" fill="none" stroke="#3a4150" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="156,148 151,167 150,184" fill="none" stroke="#1f3a5f" stroke-width="8.25" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="150" cy="184" r="4.125" fill="#8d5a3b" />
+<polyline points="184,148 189,167 190,184" fill="none" stroke="#1f3a5f" stroke-width="8.25" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="190" cy="184" r="4.125" fill="#8d5a3b" />
+<rect x="154" y="142" width="33" height="48" rx="11" fill="#1f3a5f"/>
+<rect x="166" y="137" width="8" height="6" fill="#8d5a3b" />
+<circle cx="170" cy="127" r="12.75" fill="#8d5a3b" />
+<path d="M157 125 Q170 104 183 125 Q173 118 157 125Z" fill="#2b2420" />
+<circle cx="166" cy="125" r="1.35" fill="#2b2b33" />
+<circle cx="175" cy="125" r="1.35" fill="#2b2b33" />
+<polyline points="166,132 170,134 175,132" fill="none" stroke="#2b2b33" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+<text x="170" y="270" font-family="Verdana, Arial, sans-serif" font-size="24" fill="#1f3a5f" text-anchor="middle" font-weight="bold">opiskelija</text>
+<path d="M450 200 l60 -16 l60 16 l-60 6z" fill="#ffffff" stroke="#8c9aa8" stroke-width="2"/>
+<polyline points="510,184 510,206" fill="none" stroke="#8c9aa8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M470 150 q40 -40 80 0" fill="none" stroke="#e0893a" stroke-width="4" stroke-linecap="round"/>
+<path d="M548 140 l6 12 l-13 0z" fill="#e0893a" />
+<text x="510" y="270" font-family="Verdana, Arial, sans-serif" font-size="24" fill="#e0893a" text-anchor="middle" font-weight="bold">opiskelen</text>
+</svg>

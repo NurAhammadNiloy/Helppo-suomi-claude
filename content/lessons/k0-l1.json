@@ -1,0 +1,1104 @@
+{
+  "id": "k0-l1",
+  "unitId": "k0",
+  "order": 2,
+  "kind": "lesson",
+  "titleFi": "Hei! Ensimmäiset sanat",
+  "titleEn": "Hi! First words",
+  "revision": 1,
+  "minutes": 15,
+  "prerequisiteIds": [],
+  "objectives": [
+    {
+      "id": "obj-k0-greet",
+      "canDo": "I can greet someone and say thank you with one everyday word.",
+      "cefr": "Pre-A1 (aligned): sociolinguistic appropriateness"
+    },
+    {
+      "id": "obj-k0-survival",
+      "canDo": "I can say that I do not understand, and ask someone to say it again or more slowly.",
+      "cefr": "A1 (aligned): asking for clarification"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-l1-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1800,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l1-b1",
+          "type": "heading",
+          "text": "Hei! Ensimmäiset sanat — Hi! First words",
+          "level": 1
+        },
+        {
+          "id": "k0-l1-b2",
+          "type": "goals",
+          "items": [
+            "You can say hello and thank you.",
+            "You can say “I don't understand” and ask someone to repeat or slow down."
+          ]
+        },
+        {
+          "id": "k0-l1-b3",
+          "type": "dialogue",
+          "title": "First day of the Finnish course",
+          "helpIds": [
+            "h-k0-l1-dialogue"
+          ],
+          "illustrationId": "il-k0-greeting-door",
+          "situation": "Laura is the teacher. Rahim arrives at the classroom door on the first day.",
+          "lines": [
+            {
+              "speaker": "Laura",
+              "fi": "Hei!",
+              "en": "Hi!"
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Moi!",
+              "en": "Hi!"
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Tervetuloa kurssille!",
+              "en": "Welcome to the course!",
+              "note": "You do not need to learn this sentence yet."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Anteeksi, en ymmärrä. Hitaasti, kiitos.",
+              "en": "Sorry, I don't understand. Slowly, please."
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Tervetuloa kurssille.",
+              "en": "Welcome to the course.",
+              "note": "Laura says it again, slowly."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Kiitos!",
+              "en": "Thank you!"
+            }
+          ]
+        },
+        {
+          "id": "k0-l1-b4",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Survival phrases",
+          "text": "Rahim does not understand everything, and that is normal. He uses short *survival phrases*. They work in class, in a shop and at an office."
+        },
+        {
+          "id": "k0-l1-b5",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken Finnish",
+          "text": "*Moi* is relaxed and friendly. *kiitti* is a relaxed spoken form of *kiitos*. Both are common in everyday speech; usage varies by region. In writing, use *Kiitos*."
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l1-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k0-l1-b7",
+          "type": "vocab",
+          "title": "Seven useful phrases",
+          "helpIds": [
+            "h-k0-l1-greetings",
+            "h-k0-l1-kiitos"
+          ],
+          "vocabIds": [
+            "v-k0-hei",
+            "v-k0-moi",
+            "v-k0-kiitos",
+            "v-k0-anteeksi",
+            "v-k0-en-ymmarra",
+            "v-k0-viela-kerran",
+            "v-k0-hitaasti"
+          ]
+        },
+        {
+          "id": "k0-l1-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k0-l1-en-ymmarra"
+          ],
+          "sentence": {
+            "fi": "Anteeksi, en ymmärrä.",
+            "en": "Sorry, I don't understand."
+          },
+          "parts": [
+            {
+              "fi": "Anteeksi",
+              "en": "sorry / excuse me",
+              "role": "polite word"
+            },
+            {
+              "fi": "en",
+              "en": "I + not",
+              "role": "one short word for “I do not”"
+            },
+            {
+              "fi": "ymmärrä",
+              "en": "understand",
+              "role": "action word"
+            }
+          ],
+          "explanation": "English needs four words (I do not understand). Finnish needs two: *en* already carries “I” and “not”. The words do not match one to one, so learn *En ymmärrä* as one piece."
+        },
+        {
+          "id": "k0-l1-b9",
+          "type": "rule",
+          "title": "Learn whole phrases. Stress the first syllable.",
+          "helpIds": [
+            "h-k0-l1-stress"
+          ],
+          "conceptIds": [
+            "c-word-stress"
+          ],
+          "explanation": "A *syllable* is one beat of a word: kii-tos has two beats. In Finnish the *first* syllable is always the strongest. Learn each phrase as one piece and say the first beat clearly.",
+          "table": {
+            "headers": [
+              "Phrase",
+              "Beats",
+              "Say it"
+            ],
+            "rows": [
+              [
+                "Kiitos.",
+                "kii-tos",
+                "*KII*-tos"
+              ],
+              [
+                "Anteeksi.",
+                "an-teek-si",
+                "*AN*-teek-si"
+              ],
+              [
+                "Hitaasti.",
+                "hi-taas-ti",
+                "*HI*-taas-ti"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Anteeksi.",
+              "en": "Sorry.",
+              "note": "Right: AN-teek-si. Not: an-TEEK-si."
+            },
+            {
+              "fi": "Hitaasti, kiitos.",
+              "en": "Slowly, please.",
+              "note": "Two strong beats: HI-taas-ti, KII-tos."
+            }
+          ]
+        },
+        {
+          "id": "k0-l1-b10",
+          "type": "example",
+          "title": "Two more situations",
+          "helpIds": [
+            "h-k0-l1-greetings"
+          ],
+          "items": [
+            {
+              "fi": "Anteeksi!",
+              "en": "Sorry!",
+              "note": "Rahim bumps into Sara in the corridor."
+            },
+            {
+              "fi": "Vielä kerran, kiitos.",
+              "en": "Once more, please.",
+              "note": "Rahim did not hear the room number. He asks again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l1-b11",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k0-l1-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-1"
+        },
+        {
+          "id": "k0-l1-b13",
+          "type": "writing",
+          "prompt": "Write it with your Pencil: Kiitos.",
+          "height": 100,
+          "modelAnswer": "Kiitos."
+        },
+        {
+          "id": "k0-l1-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-2"
+        },
+        {
+          "id": "k0-l1-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-3"
+        },
+        {
+          "id": "k0-l1-b16",
+          "type": "heading",
+          "text": "On your own",
+          "level": 2
+        },
+        {
+          "id": "k0-l1-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-4"
+        },
+        {
+          "id": "k0-l1-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-5"
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l1-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-6"
+        },
+        {
+          "id": "k0-l1-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-7"
+        },
+        {
+          "id": "k0-l1-b21",
+          "type": "heading",
+          "text": "Listen and speak",
+          "level": 2
+        },
+        {
+          "id": "k0-l1-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-8"
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l1-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-9"
+        },
+        {
+          "id": "k0-l1-b24",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k0-l1-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-10"
+        },
+        {
+          "id": "k0-l1-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-11"
+        },
+        {
+          "id": "k0-l1-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l1-12"
+        },
+        {
+          "id": "k0-l1-b28",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "*Hei!* / *Moi!* = Hi!",
+            "*Kiitos.* = Thank you. (and “please” at the end of a request)",
+            "*Anteeksi.* = Sorry. / Excuse me.",
+            "*En ymmärrä.* *Vielä kerran, kiitos.* *Hitaasti, kiitos.*",
+            "Stress the first syllable: *KII*-tos."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-hei",
+      "fi": "Hei!",
+      "en": "Hi! / Hello!",
+      "pos": "phrase",
+      "syllables": "hei",
+      "illustrationId": "il-k0-greeting-door",
+      "example": {
+        "fi": "Hei, Laura!",
+        "en": "Hi, Laura!"
+      },
+      "note": "You can say Hei to everyone: a teacher, a shop worker, a friend."
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-moi",
+      "fi": "Moi!",
+      "en": "Hi! (everyday, friendly)",
+      "pos": "phrase",
+      "syllables": "moi",
+      "example": {
+        "fi": "Moi, Sara!",
+        "en": "Hi, Sara!"
+      },
+      "note": "Very common between friends, classmates and young people. Hei is always safe too."
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-kiitos",
+      "fi": "Kiitos.",
+      "en": "Thank you. (also: please, at the end of a request)",
+      "pos": "phrase",
+      "syllables": "kii-tos",
+      "illustrationId": "il-k0-pen-thanks",
+      "spoken": "kiitti",
+      "bn": "ধন্যবাদ",
+      "example": {
+        "fi": "Kiitos, Sara!",
+        "en": "Thank you, Sara!"
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-anteeksi",
+      "fi": "Anteeksi.",
+      "en": "Sorry. / Excuse me.",
+      "pos": "phrase",
+      "syllables": "an-teek-si",
+      "illustrationId": "il-k0-bump",
+      "bn": "দুঃখিত",
+      "example": {
+        "fi": "Anteeksi, Laura!",
+        "en": "Excuse me, Laura! / Sorry, Laura!"
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-en-ymmarra",
+      "fi": "En ymmärrä.",
+      "en": "I don't understand.",
+      "pos": "phrase",
+      "syllables": "en ym-mär-rä",
+      "illustrationId": "il-k0-confused",
+      "bn": "আমি বুঝতে পারছি না।",
+      "example": {
+        "fi": "Anteeksi, en ymmärrä.",
+        "en": "Sorry, I don't understand."
+      },
+      "note": "Learn this as one piece for now."
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-viela-kerran",
+      "fi": "Vielä kerran, kiitos.",
+      "en": "Once more, please.",
+      "pos": "phrase",
+      "syllables": "vie-lä ker-ran, kii-tos",
+      "example": {
+        "fi": "Anteeksi, vielä kerran, kiitos.",
+        "en": "Sorry, once more, please."
+      },
+      "note": "Learn this as one piece for now."
+    },
+    {
+      "lessonId": "k0-l1",
+      "id": "v-k0-hitaasti",
+      "fi": "Hitaasti, kiitos.",
+      "en": "Slowly, please.",
+      "pos": "phrase",
+      "syllables": "hi-taas-ti, kii-tos",
+      "example": {
+        "fi": "En ymmärrä. Hitaasti, kiitos.",
+        "en": "I don't understand. Slowly, please."
+      },
+      "note": "Learn this as one piece for now. You will also hear Hitaammin, kiitos (more slowly, please). Both are fine."
+    }
+  ],
+  "exercises": [
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "It starts with a long ii: kii-…",
+        "Kii-tos.",
+        "Kiitos. (KII-tos: thank you)"
+      ],
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-1",
+      "kind": "translate",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "direction": "en-fi",
+      "source": "Thank you.",
+      "prompt": "Worked example: read the answer, say it out loud, then type it.",
+      "acceptedAnswers": [
+        "Kiitos.",
+        "Kiitos!"
+      ],
+      "explanation": "Kiitos = thank you. Stress the first syllable: KII-tos. Two letters ii = a long i sound.",
+      "mistakes": [
+        {
+          "match": "kitos",
+          "feedback": "Good start. The i is long: write two letters, kii-tos."
+        },
+        {
+          "match": "kiitti",
+          "feedback": "Kiitti is a relaxed spoken form. It is fine in speech. For writing, use Kiitos."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "The missing word means “understand”.",
+        "ym-mär-… (two m, two r, and ä)",
+        "ymmärrä"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-2",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "sentence": "Anteeksi, en ___.",
+      "translation": "Sorry, I don't understand.",
+      "prompt": "Write the missing word.",
+      "acceptedAnswers": [
+        "ymmärrä"
+      ],
+      "explanation": "En ymmärrä = I don't understand. It has double mm, double rr and the letter ä.",
+      "mistakes": [
+        {
+          "match": "ymarra",
+          "feedback": "Close. Use ä (with two dots) and double letters: ymmärrä."
+        },
+        {
+          "match": "ymmärä",
+          "feedback": "Good: you used ä. The r is long: two r letters, ymmärrä."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "Which phrase has the word for “slowly”?",
+        "hi-taas-ti = slowly"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "prompt": "Choose the best phrase.",
+      "question": "The teacher speaks very fast. You want her to speak slowly. What do you say?",
+      "options": [
+        "Hitaasti, kiitos.",
+        "Moi!",
+        "Kiitos."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hitaasti, kiitos = Slowly, please.",
+      "mistakes": [
+        {
+          "match": "Moi!",
+          "feedback": "Moi is hello. Here you need “slowly, please”: Hitaasti, kiitos."
+        },
+        {
+          "match": "Kiitos.",
+          "feedback": "Kiitos alone is thank you. Add the word for slowly: Hitaasti, kiitos."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "You say it when you bump into someone."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-4",
+      "kind": "translate",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "direction": "fi-en",
+      "source": "Anteeksi.",
+      "prompt": "What does it mean? Write it in English.",
+      "acceptedAnswers": [
+        "Sorry",
+        "Excuse me",
+        "I'm sorry",
+        "I am sorry",
+        "Sorry / excuse me",
+        "Excuse me / sorry",
+        "Pardon",
+        "Pardon me",
+        "Sorry or excuse me",
+        "Excuse me or sorry",
+        "Sorry, excuse me",
+        "I apologise",
+        "I apologize",
+        "Apologies"
+      ],
+      "explanation": "Anteeksi = sorry, or excuse me (to get attention).",
+      "mistakes": [
+        {
+          "match": "thank you",
+          "feedback": "Thank you is Kiitos. Anteeksi is sorry / excuse me."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "Once more = vielä kerran.",
+        "please = kiitos (at the end)"
+      ],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-5",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "en-fi",
+      "source": "Once more, please.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Vielä kerran, kiitos.",
+        "Anteeksi, vielä kerran, kiitos."
+      ],
+      "explanation": "Vielä kerran, kiitos. “Please” at the end of a request is kiitos.",
+      "mistakes": [
+        {
+          "match": "Vielä kerran",
+          "feedback": "Good: Vielä kerran is right. Add “please” at the end: Vielä kerran, kiitos."
+        },
+        {
+          "match": "Hitaasti, kiitos",
+          "feedback": "Hitaasti = slowly. “Once more” is Vielä kerran: Vielä kerran, kiitos."
+        },
+        {
+          "match": "Kiitos, vielä kerran",
+          "feedback": "Kiitos vielä kerran means “Thanks again”. To ask for something, put kiitos at the end: Vielä kerran, kiitos."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "Picture 1: someone gives you a pen. Picture 2: two people bump. Picture 3: the student says he does not understand."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-6",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-greetings",
+        "sk-survival-phrases"
+      ],
+      "prompt": "Look at each picture. What do you say? (Picture 3: say that you do not understand.)",
+      "items": [
+        {
+          "illustrationId": "il-k0-pen-thanks",
+          "answer": "kiitos"
+        },
+        {
+          "illustrationId": "il-k0-bump",
+          "answer": "anteeksi"
+        },
+        {
+          "illustrationId": "il-k0-confused",
+          "answer": "en ymmärrä",
+          "alsoAccept": [
+            "anteeksi, en ymmärrä",
+            "minä en ymmärrä"
+          ]
+        }
+      ],
+      "explanation": "Getting a pen → Kiitos. Bumping into someone → Anteeksi. Not understanding → En ymmärrä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-7",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-survival-phrases"
+      ],
+      "height": 220,
+      "prompt": "Write the three survival phrases with your Pencil. Say each one out loud while you write.",
+      "modelAnswer": "En ymmärrä.\nVielä kerran, kiitos.\nHitaasti, kiitos.",
+      "rubric": [
+        "I wrote all three phrases.",
+        "I wrote ä with two dots.",
+        "I wrote the double letters: mm, rr, ii, aa."
+      ],
+      "explanation": "Compare your writing with the model. Check the dots on ä and every double letter.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [
+        "Listen for “en ymmärrä” and “hitaasti”."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-8",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-survival-phrases"
+      ],
+      "prompt": "Listen to the conversation first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Laura",
+          "fi": "Hei, Sara!",
+          "en": "Hi, Sara!"
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Moi!",
+          "en": "Hi!"
+        },
+        {
+          "speaker": "Laura",
+          "fi": "Tervetuloa kurssille!",
+          "en": "Welcome to the course!"
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Anteeksi, en ymmärrä. Hitaasti, kiitos.",
+          "en": "Sorry, I don't understand. Slowly, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who says “Moi”?",
+          "options": [
+            "Laura",
+            "Sara"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Does Sara understand Laura at first?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "What does Sara ask for?",
+          "options": [
+            "Slower speech",
+            "A pen",
+            "Her name"
+          ],
+          "correctIndex": 0
+        }
+      ],
+      "explanation": "Sara says Moi, then “Anteeksi, en ymmärrä. Hitaasti, kiitos.” = Sorry, I don't understand. Slowly, please.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l1-9",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-survival-phrases"
+      ],
+      "prompt": "Listen to the teacher. She speaks fast. Answer out loud with a survival phrase. Record yourself and listen back.",
+      "questionFi": "Tervetuloa kurssille!",
+      "questionEn": "The teacher says something fast. You do not understand it.",
+      "modelAnswers": [
+        "Anteeksi, en ymmärrä.",
+        "Hitaasti, kiitos.",
+        "Vielä kerran, kiitos."
+      ],
+      "rubric": [
+        "Understandable: someone could understand me.",
+        "I used a correct survival phrase.",
+        "I stressed the first syllable (AN-teek-si)."
+      ],
+      "explanation": "Any of the three survival phrases is a good answer here.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-10",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-greetings"
+      ],
+      "audioFi": "Kiitos.",
+      "translation": "Thank you.",
+      "prompt": "Check: listen and write what you hear.",
+      "acceptedAnswers": [
+        "Kiitos."
+      ],
+      "explanation": "Kiitos: long ii, then tos.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-11",
+      "kind": "choice",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prompt": "Check: choose the right meaning.",
+      "question": "What does “Moi!” mean?",
+      "options": [
+        "Hi!",
+        "Sorry!",
+        "Slowly!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moi = hi (everyday, friendly).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l1",
+      "prerequisiteIds": [],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l1-12",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "en-fi",
+      "source": "I don't understand.",
+      "prompt": "Check: write it in Finnish.",
+      "acceptedAnswers": [
+        "En ymmärrä.",
+        "Anteeksi, en ymmärrä.",
+        "Minä en ymmärrä."
+      ],
+      "explanation": "En ymmärrä. “en” already includes “I”.",
+      "mistakes": [],
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-l1",
+      "conceptIds": [
+        "c-survival-phrases",
+        "c-greetings"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l1-dialogue",
+      "title": "The first-day dialogue",
+      "meaning": "Laura says hello and welcomes Rahim to the course. Rahim does not understand the welcome, so he says sorry, says he does not understand, and asks her to speak slowly. Then he thanks her.",
+      "why": "Rahim uses *survival phrases*. They are short pieces you can use in any class, shop or office when Finnish is too fast. You will use them every day.",
+      "wordByWord": [
+        {
+          "fi": "Anteeksi",
+          "en": "sorry / excuse me"
+        },
+        {
+          "fi": "en ymmärrä",
+          "en": "I don't understand",
+          "note": "Learn it as one piece now."
+        },
+        {
+          "fi": "hitaasti",
+          "en": "slowly"
+        },
+        {
+          "fi": "kiitos",
+          "en": "thank you / please"
+        }
+      ],
+      "simpler": [
+        "Rahim is lost, so he uses three emergency phrases: *Anteeksi* (sorry), *En ymmärrä* (I do not understand), *Hitaasti, kiitos* (slowly, please). Then *Kiitos* (thanks).",
+        "Think of a remote control for a video: *Vielä kerran* is the replay button and *Hitaasti* is the slow-motion button. You can press them when people talk to you."
+      ],
+      "examples": [
+        {
+          "fi": "Anteeksi, en ymmärrä.",
+          "en": "Sorry, I don't understand."
+        },
+        {
+          "fi": "Vielä kerran, kiitos.",
+          "en": "Once more, please."
+        },
+        {
+          "fi": "Hitaasti, kiitos.",
+          "en": "Slowly, please."
+        }
+      ],
+      "compare": "*Vielä kerran, kiitos* = say it again (same speed). *Hitaasti, kiitos* = say it slower.",
+      "practice": {
+        "question": "The teacher speaks very fast. Which phrase asks her to slow down?",
+        "answer": "Hitaasti, kiitos."
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "conceptIds": [
+        "c-survival-phrases"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l1-en-ymmarra",
+      "title": "En ymmärrä",
+      "meaning": "*En ymmärrä* means “I don't understand”.",
+      "why": "In Finnish, the small word *en* already means “I + not”. So you do not need a separate word for “I”. For now, learn *En ymmärrä* as one fixed piece.",
+      "wordByWord": [
+        {
+          "fi": "En",
+          "en": "I not",
+          "note": "One short word carries both “I” and “not”."
+        },
+        {
+          "fi": "ymmärrä",
+          "en": "understand"
+        }
+      ],
+      "simpler": [
+        "Two words in Finnish, four words in English: *En ymmärrä* = I do not understand.",
+        "Do not translate it piece by piece. Just remember the sound: EN YM-mär-rä. It is your “stop, please help” sentence."
+      ],
+      "examples": [
+        {
+          "fi": "En ymmärrä.",
+          "en": "I don't understand."
+        },
+        {
+          "fi": "Anteeksi, en ymmärrä.",
+          "en": "Sorry, I don't understand."
+        }
+      ],
+      "compare": "Notice the double letters: y*mm*ä*rr*ä. Both *mm* and *rr* are held a little longer. You will practise this in lesson k0-l3.",
+      "bengali": "En ymmärrä = আমি বুঝতে পারছি না।",
+      "practice": {
+        "question": "Write “I don't understand” in Finnish.",
+        "answer": "En ymmärrä."
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "conceptIds": [
+        "c-word-stress"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l1-stress",
+      "title": "Stress the first syllable",
+      "meaning": "In Finnish the first part (syllable) of a word is always a little stronger: *KII*-tos, *AN*-teek-si, *HI*-taas-ti.",
+      "why": "This is a fixed rule of Finnish. If you stress the first syllable, people understand you more easily, even when other sounds are not perfect.",
+      "simpler": [
+        "Hit the start of the word a bit harder, like knocking on a door once: KII-tos.",
+        "Clap once on the first part, then say the rest softly: AN (clap) teek-si."
+      ],
+      "examples": [
+        {
+          "fi": "Kiitos.",
+          "en": "Thank you.",
+          "note": "KII-tos"
+        },
+        {
+          "fi": "Anteeksi.",
+          "en": "Sorry.",
+          "note": "AN-teek-si"
+        },
+        {
+          "fi": "Hitaasti.",
+          "en": "Slowly.",
+          "note": "HI-taas-ti"
+        }
+      ],
+      "compare": "English stress moves around: to-MOR-row, PHO-to, ba-NA-na. Finnish does not: always the first syllable.",
+      "practice": {
+        "question": "Which part of “anteeksi” is stressed?",
+        "answer": "The first syllable: AN."
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "conceptIds": [
+        "c-greetings"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l1-kiitos",
+      "title": "Kiitos = thank you and please",
+      "meaning": "*Kiitos* means “thank you”. At the end of a request it works like “please”.",
+      "why": "Finnish does not use a separate everyday word for “please” here. You add *kiitos* to the request.",
+      "simpler": [
+        "Someone gives you something? Say *Kiitos*. Asking for something? Put *kiitos* at the end.",
+        "One word, two jobs: after you get help = thank you; at the end of a request = please."
+      ],
+      "examples": [
+        {
+          "fi": "Kiitos!",
+          "en": "Thank you!"
+        },
+        {
+          "fi": "Vielä kerran, kiitos.",
+          "en": "Once more, please."
+        },
+        {
+          "fi": "Hitaasti, kiitos.",
+          "en": "Slowly, please."
+        }
+      ],
+      "compare": "*kiitti* is a common spoken, relaxed form of *kiitos*. It is common in everyday speech; varies by region. Write *kiitos*.",
+      "bengali": "Kiitos = ধন্যবাদ",
+      "practice": {
+        "question": "How do you say “Once more, please”?",
+        "answer": "Vielä kerran, kiitos."
+      }
+    },
+    {
+      "lessonId": "k0-l1",
+      "conceptIds": [
+        "c-greetings"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l1-greetings",
+      "title": "Hei, moi, kiitos, anteeksi",
+      "meaning": "*Hei* and *Moi* = hi. *Kiitos* = thank you. *Anteeksi* = sorry or excuse me.",
+      "why": "*Hei* fits almost everywhere. *Moi* is more relaxed: friends, classmates. *Anteeksi* is used both to say sorry and to get someone's attention.",
+      "simpler": [
+        "If you are not sure, say *Hei*. It is never wrong.",
+        "Moi is like “hey”, Hei is like “hi”. Both are friendly."
+      ],
+      "examples": [
+        {
+          "fi": "Hei, Laura!",
+          "en": "Hi, Laura!"
+        },
+        {
+          "fi": "Moi, Sara!",
+          "en": "Hi, Sara!"
+        },
+        {
+          "fi": "Anteeksi!",
+          "en": "Sorry! / Excuse me!"
+        }
+      ],
+      "compare": "*Anteeksi* (sorry / excuse me) vs *Kiitos* (thank you): you bump into someone → Anteeksi. Someone helps you → Kiitos.",
+      "practice": {
+        "question": "You bump into someone in the corridor. What do you say?",
+        "answer": "Anteeksi!"
+      }
+    }
+  ],
+  "practiseNext": [
+    "Say the three survival phrases out loud today: En ymmärrä. Vielä kerran, kiitos. Hitaasti, kiitos.",
+    "Next lesson: the Finnish letters and sounds (k0-l2)."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

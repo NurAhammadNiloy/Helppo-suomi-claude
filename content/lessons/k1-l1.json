@@ -1,0 +1,1267 @@
+{
+  "id": "k1-l1",
+  "unitId": "k1",
+  "order": 1,
+  "titleFi": "Hyvää päivää!",
+  "titleEn": "Good day! Greetings and “How are you?”",
+  "revision": 1,
+  "minutes": 15,
+  "prerequisiteIds": [
+    "k0-l1"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-greet",
+      "canDo": "I can greet people in a way that fits the time of day and the situation, and say goodbye.",
+      "cefr": "A1 (aligned): Sociolinguistic appropriateness"
+    },
+    {
+      "id": "obj-k1-howareyou",
+      "canDo": "I can ask how someone is and answer simply.",
+      "cefr": "A1 (aligned): Conversation"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k1-l1-p1",
+      "revision": 2,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b1",
+          "type": "heading",
+          "text": "Hyvää päivää! — Good day!",
+          "level": 1
+        },
+        {
+          "id": "k1-l1-b2",
+          "type": "goals",
+          "items": [
+            "Greet people in the morning, in the day and in the evening, and say goodbye.",
+            "Ask “How are you?” and answer it."
+          ]
+        },
+        {
+          "id": "k1-l1-b3",
+          "type": "warmup",
+          "prompt": "Warm-up (1 minute): say each Finnish word out loud. Then check the English.",
+          "items": [
+            {
+              "fi": "Hei!",
+              "en": "Hi!"
+            },
+            {
+              "fi": "Kiitos.",
+              "en": "Thank you."
+            },
+            {
+              "fi": "Anteeksi.",
+              "en": "Sorry. / Excuse me."
+            }
+          ]
+        },
+        {
+          "id": "k1-l1-b4",
+          "type": "dialogue",
+          "title": "Morning at the university café",
+          "situation": "It is 8 o’clock in the morning. Rahim is buying coffee. His teacher Laura is in the queue.",
+          "illustrationId": "il-k1-morning-cafe",
+          "helpIds": [
+            "h-k1-l1-time-greetings",
+            "h-k1-l1-mita-kuuluu"
+          ],
+          "lines": [
+            {
+              "fi": "Hyvää huomenta!",
+              "en": "Good morning!",
+              "speaker": "Rahim",
+              "gloss": [
+                {
+                  "fi": "Hyvää",
+                  "en": "good"
+                },
+                {
+                  "fi": "huomenta",
+                  "en": "morning"
+                }
+              ]
+            },
+            {
+              "fi": "Huomenta, Rahim! Mitä kuuluu?",
+              "en": "Morning, Rahim! How are you?",
+              "speaker": "Laura",
+              "note": "Huomenta! is a short, everyday form of Hyvää huomenta!"
+            },
+            {
+              "fi": "Kiitos, hyvää. Entä sinulle?",
+              "en": "Fine, thanks. And you?",
+              "speaker": "Rahim",
+              "spoken": "Kiitos, hyvää. Entä sulle?"
+            },
+            {
+              "fi": "Kiitos, hyvää.",
+              "en": "Fine, thanks.",
+              "speaker": "Laura"
+            }
+          ]
+        },
+        {
+          "id": "k1-l1-b5",
+          "type": "dialogue",
+          "title": "Evening on the stairs at home",
+          "situation": "It is 7 o’clock in the evening. Rahim comes home. His neighbour Jussi is on the stairs. Jussi is also a teacher at the university.",
+          "illustrationId": "il-k1-evening-stairs",
+          "helpIds": [
+            "h-k1-l1-polite-everyday"
+          ],
+          "lines": [
+            {
+              "fi": "Hyvää iltaa!",
+              "en": "Good evening!",
+              "speaker": "Jussi"
+            },
+            {
+              "fi": "Hyvää iltaa! Mitä kuuluu?",
+              "en": "Good evening! How are you?",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Kiitos, hyvää. Hei hei!",
+              "en": "Fine, thanks. Bye!",
+              "speaker": "Jussi",
+              "spoken": "Kiitos, hyvää. Moi moi!"
+            },
+            {
+              "fi": "Hei hei!",
+              "en": "Bye!",
+              "speaker": "Rahim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k1-l1-b7",
+          "type": "vocab",
+          "title": "Greetings and “How are you?” (8)",
+          "vocabIds": [
+            "v-k1-hyvaa-huomenta",
+            "v-k1-hyvaa-paivaa",
+            "v-k1-hyvaa-iltaa",
+            "v-k1-nakemiin",
+            "v-k1-hei-hei",
+            "v-k1-mita-kuuluu",
+            "v-k1-kiitos-hyvaa",
+            "v-k1-enta-sinulle"
+          ]
+        },
+        {
+          "id": "k1-l1-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l1-hyvaa-breakdown",
+            "h-k1-l1-time-greetings"
+          ],
+          "sentence": {
+            "fi": "Hyvää huomenta!",
+            "en": "Good morning!"
+          },
+          "parts": [
+            {
+              "fi": "Hyvää",
+              "en": "good",
+              "role": "the same in every greeting"
+            },
+            {
+              "fi": "huomenta",
+              "en": "morning",
+              "role": "the time of day"
+            }
+          ],
+          "explanation": "This part matches English well: good + morning. The words have extra endings (hyvä → hyvää). Learn the greeting as one piece for now."
+        },
+        {
+          "id": "k1-l1-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l1-mita-kuuluu"
+          ],
+          "sentence": {
+            "fi": "Mitä kuuluu?",
+            "en": "How are you?"
+          },
+          "parts": [
+            {
+              "fi": "Mitä",
+              "en": "what",
+              "role": "question word"
+            },
+            {
+              "fi": "kuuluu",
+              "en": "is heard",
+              "role": "verb"
+            }
+          ],
+          "explanation": "This does NOT match English one to one. Word by word it is “What is heard?”, but it means “How are you?”."
+        },
+        {
+          "id": "k1-l1-b10",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken Finnish",
+          "text": "In everyday speech you will often hear *Moi moi!* for “Bye!” and *Entä sulle?* for “And you?”. These are common in everyday speech; usage varies by region. Understand them. In this book, write *Hei hei!* and *Entä sinulle?*"
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b11",
+          "type": "rule",
+          "title": "Polite or everyday?",
+          "helpIds": [
+            "h-k1-l1-polite-everyday",
+            "h-k1-l1-time-greetings"
+          ],
+          "conceptIds": [
+            "c-register",
+            "c-greetings-time"
+          ],
+          "explanation": "Finnish has *polite* greetings and *everyday* greetings. Polite: *Hyvää* + the time of day, and *Näkemiin* for goodbye. Use them at an office, a shop, or with people you don’t know. Everyday: *Hei*, *Moi*, *Hei hei*. Use them with friends and classmates.",
+          "table": {
+            "headers": [
+              "",
+              "Polite",
+              "Everyday"
+            ],
+            "rows": [
+              [
+                "Hello (morning)",
+                "Hyvää huomenta!",
+                "Huomenta! / Hei!"
+              ],
+              [
+                "Hello (day)",
+                "Hyvää päivää!",
+                "Hei! / Moi!"
+              ],
+              [
+                "Hello (evening)",
+                "Hyvää iltaa!",
+                "Hei! / Moi!"
+              ],
+              [
+                "Goodbye",
+                "Näkemiin!",
+                "Hei hei!"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Hyvää päivää!",
+              "en": "Hello! (polite, at a service desk)"
+            },
+            {
+              "fi": "Moi!",
+              "en": "Hi! (everyday, to a friend)"
+            },
+            {
+              "fi": "Näkemiin!",
+              "en": "Goodbye! (polite)"
+            },
+            {
+              "fi": "Hei hei!",
+              "en": "Bye! (everyday)"
+            }
+          ]
+        },
+        {
+          "id": "k1-l1-b12",
+          "type": "image",
+          "illustrationId": "il-k1-times-of-day",
+          "caption": "Morning, day, evening: Hyvää huomenta! · Hyvää päivää! · Hyvää iltaa!",
+          "width": 440,
+          "helpIds": [
+            "h-k1-l1-time-greetings"
+          ]
+        },
+        {
+          "id": "k1-l1-b13",
+          "type": "callout",
+          "variant": "culture",
+          "title": "In Finland",
+          "text": "People often answer *Mitä kuuluu?* with a short answer: *Kiitos, hyvää.* Then they ask back: *Entä sinulle?*"
+        },
+        {
+          "id": "k1-l1-b14",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l1-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-1"
+        },
+        {
+          "id": "k1-l1-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-2"
+        },
+        {
+          "id": "k1-l1-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-3"
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-4"
+        },
+        {
+          "id": "k1-l1-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-5"
+        },
+        {
+          "id": "k1-l1-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-6"
+        },
+        {
+          "id": "k1-l1-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-7"
+        },
+        {
+          "id": "k1-l1-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-8"
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b23",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l1-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-9"
+        },
+        {
+          "id": "k1-l1-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-10"
+        },
+        {
+          "id": "k1-l1-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-11"
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l1-b27",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l1-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-12"
+        },
+        {
+          "id": "k1-l1-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-13"
+        },
+        {
+          "id": "k1-l1-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l1-14"
+        },
+        {
+          "id": "k1-l1-b31",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "*Hyvää* + time of day: Hyvää huomenta! · Hyvää päivää! · Hyvää iltaa!",
+            "Goodbye: Näkemiin! (polite) · Hei hei! (everyday)",
+            "Mitä kuuluu? – Kiitos, hyvää. Entä sinulle?"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-hyvaa-huomenta",
+      "fi": "Hyvää huomenta!",
+      "en": "Good morning!",
+      "pos": "phrase",
+      "syllables": "hy-vää huo-men-ta",
+      "illustrationId": "il-k1-morning-cafe",
+      "example": {
+        "fi": "Hyvää huomenta, Laura!",
+        "en": "Good morning, Laura!"
+      },
+      "bn": "সুপ্রভাত",
+      "note": "Use it until about 10–11 in the morning. Short everyday form: Huomenta!",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-hyvaa-paivaa",
+      "fi": "Hyvää päivää!",
+      "en": "Good day! / Hello! (polite)",
+      "pos": "phrase",
+      "syllables": "hy-vää päi-vää",
+      "illustrationId": "il-k1-service-desk-day",
+      "example": {
+        "fi": "Hyvää päivää! Minä olen Rahim.",
+        "en": "Hello! I am Rahim."
+      },
+      "note": "Polite. Good at an office, a shop or with people you don’t know.",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-hyvaa-iltaa",
+      "fi": "Hyvää iltaa!",
+      "en": "Good evening!",
+      "pos": "phrase",
+      "syllables": "hy-vää il-taa",
+      "illustrationId": "il-k1-evening-stairs",
+      "example": {
+        "fi": "Hyvää iltaa, Jussi!",
+        "en": "Good evening, Jussi!"
+      },
+      "bn": "শুভ সন্ধ্যা",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-nakemiin",
+      "fi": "Näkemiin!",
+      "en": "Goodbye! (polite)",
+      "pos": "phrase",
+      "syllables": "nä-ke-miin",
+      "illustrationId": "il-k1-wave-goodbye",
+      "example": {
+        "fi": "Kiitos! Näkemiin!",
+        "en": "Thank you! Goodbye!"
+      },
+      "note": "Polite goodbye, for example when you leave a shop or an office.",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-hei-hei",
+      "fi": "Hei hei!",
+      "en": "Bye! (everyday)",
+      "pos": "phrase",
+      "syllables": "hei hei",
+      "example": {
+        "fi": "Hei hei, Sara!",
+        "en": "Bye, Sara!"
+      },
+      "spoken": "Moi moi!",
+      "note": "Everyday goodbye with friends and classmates.",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-mita-kuuluu",
+      "fi": "Mitä kuuluu?",
+      "en": "How are you?",
+      "pos": "phrase",
+      "syllables": "mi-tä kuu-luu",
+      "example": {
+        "fi": "Hei Rahim! Mitä kuuluu?",
+        "en": "Hi Rahim! How are you?"
+      },
+      "note": "Learn this as one piece for now. Literally “What is heard?”",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-kiitos-hyvaa",
+      "fi": "Kiitos, hyvää.",
+      "en": "Fine, thanks.",
+      "pos": "phrase",
+      "syllables": "kii-tos hy-vää",
+      "example": {
+        "fi": "Mitä kuuluu? – Kiitos, hyvää.",
+        "en": "How are you? – Fine, thanks."
+      },
+      "note": "You can also say it the other way round: Hyvää, kiitos.",
+      "lessonId": "k1-l1"
+    },
+    {
+      "id": "v-k1-enta-sinulle",
+      "fi": "Entä sinulle?",
+      "en": "And you? (How are you?)",
+      "pos": "phrase",
+      "syllables": "en-tä si-nul-le",
+      "example": {
+        "fi": "Kiitos, hyvää. Entä sinulle?",
+        "en": "Fine, thanks. And you?"
+      },
+      "spoken": "Entä sulle?",
+      "note": "Learn this as one piece for now. It answers back to Mitä kuuluu?",
+      "lessonId": "k1-l1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l1-1",
+      "lessonId": "k1-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Worked example. Read the question and the answer.",
+      "hints": [
+        "Morning = huomenta."
+      ],
+      "explanation": "Step 1: it is morning. Step 2: morning = huomenta. Step 3: Hyvää + huomenta → Hyvää huomenta!",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "question": "It is 8 o’clock in the morning. You meet your teacher at the café. What do you say?",
+      "options": [
+        "Hyvää huomenta!",
+        "Hyvää iltaa!",
+        "Näkemiin!"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l1-2",
+      "lessonId": "k1-l1",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Write the missing word.",
+      "hints": [
+        "Which word means evening in the greeting?",
+        "i _ _ _ a (it ends in a double aa)",
+        "iltaa → Hyvää iltaa!"
+      ],
+      "explanation": "Evening greeting: Hyvää iltaa! The word iltaa ends with a long aa.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "ilta",
+          "feedback": "Very close. In the greeting the word has a long aa at the end: Hyvää iltaa!"
+        },
+        {
+          "match": "huomenta",
+          "feedback": "huomenta is for the morning. In the evening say: Hyvää iltaa!"
+        },
+        {
+          "match": "päivää",
+          "feedback": "päivää is for the daytime. In the evening say: Hyvää iltaa!"
+        }
+      ],
+      "sentence": "Hyvää ___!",
+      "translation": "Good evening!",
+      "acceptedAnswers": [
+        "iltaa"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-3",
+      "lessonId": "k1-l1",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Complete the answer.",
+      "hints": [
+        "The answer word sounds like the start of Hyvää huomenta.",
+        "hy _ _ _ (long ää at the end)"
+      ],
+      "explanation": "Kiitos, hyvää. = Fine, thanks. Write hyvää with two dots on both ä letters.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "hyvä",
+          "feedback": "Almost: the answer has a long ää at the end: Kiitos, hyvää."
+        },
+        {
+          "match": "kiitos",
+          "feedback": "Kiitos is already there. Add the word for “fine”: hyvää."
+        }
+      ],
+      "sentence": "Mitä kuuluu? – Kiitos, ___.",
+      "translation": "How are you? – Fine, thanks.",
+      "acceptedAnswers": [
+        "hyvää"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-4",
+      "lessonId": "k1-l1",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Look at the sun and the clock. Write the polite greeting for each picture.",
+      "hints": [
+        "Low sun = morning. High sun = day. Moon = evening.",
+        "Hyvää + huomenta / päivää / iltaa"
+      ],
+      "explanation": "Morning: Hyvää huomenta. Daytime: Hyvää päivää. Evening: Hyvää iltaa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "items": [
+        {
+          "illustrationId": "il-k1-morning-cafe",
+          "answer": "Hyvää huomenta"
+        },
+        {
+          "illustrationId": "il-k1-service-desk-day",
+          "answer": "Hyvää päivää"
+        },
+        {
+          "illustrationId": "il-k1-evening-stairs",
+          "answer": "Hyvää iltaa"
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l1-5",
+      "lessonId": "k1-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [
+        "Two words. The first one is Mitä.",
+        "Mitä k _ _ l _ _?"
+      ],
+      "explanation": "How are you? = Mitä kuuluu? Learn it as one piece.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Mita kuuluu",
+          "feedback": "Check the dots: Mitä has ä at the end."
+        },
+        {
+          "match": "Mitä kuulu",
+          "feedback": "kuuluu has two long sounds: kuu-luu."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "How are you?",
+      "acceptedAnswers": [
+        "Mitä kuuluu?",
+        "Mitä sinulle kuuluu?",
+        "Kuinka voit?",
+        "Miten voit?"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-6",
+      "lessonId": "k1-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "What does it mean? Write it in English.",
+      "hints": [
+        "You say it after Kiitos, hyvää.",
+        "It asks the other person back."
+      ],
+      "explanation": "Entä sinulle? = And you? You ask the same question back.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Entä sinulle?",
+      "acceptedAnswers": [
+        "And you?",
+        "And you",
+        "What about you?",
+        "How about you?",
+        "And how are you?",
+        "And to you?",
+        "And yourself?",
+        "How about yourself?",
+        "What about yourself?",
+        "And for you?",
+        "How are you?"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-7",
+      "lessonId": "k1-l1",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Put the words in order to make the answer.",
+      "hints": [
+        "First answer, then ask back."
+      ],
+      "explanation": "First you answer (Kiitos, hyvää.), then you ask back (Entä sinulle?).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Kiitos,",
+        "hyvää.",
+        "Entä",
+        "sinulle?"
+      ],
+      "translation": "Fine, thanks. And you?",
+      "acceptedAnswers": [
+        "Kiitos, hyvää. Entä sinulle?"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-8",
+      "lessonId": "k1-l1",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Write a short evening conversation with your Pencil: greet your neighbour, ask how they are, answer, and say bye.",
+      "hints": [],
+      "explanation": "Compare your writing with the model. Check the dots on ä and the double letters.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Hyvää iltaa! Mitä kuuluu?\n– Kiitos, hyvää. Entä sinulle?\n– Kiitos, hyvää. Hei hei!",
+      "rubric": [
+        "I used an evening greeting (Hyvää iltaa).",
+        "I asked Mitä kuuluu? and answered it.",
+        "I wrote ä with two dots and the long vowels (kuuluu, hyvää)."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k1-l1-9",
+      "lessonId": "k1-l1",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Hyvää päivää = Good day (daytime, polite). Näkemiin = Goodbye (polite).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hyvää päivää!",
+          "en": "Good day!",
+          "speaker": "Woman at the desk"
+        },
+        {
+          "fi": "Hyvää päivää!",
+          "en": "Good day!",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Kiitos! Näkemiin!",
+          "en": "Thank you! Goodbye!",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Näkemiin!",
+          "en": "Goodbye!",
+          "speaker": "Woman at the desk"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Morning",
+            "Daytime",
+            "Evening"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Are the greetings polite or everyday?",
+          "options": [
+            "Polite",
+            "Everyday"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "How do they say goodbye?",
+          "options": [
+            "Hei hei!",
+            "Näkemiin!",
+            "Moi!"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l1-10",
+      "lessonId": "k1-l1",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-spoken-recognition"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Listen to everyday spoken Finnish. Then answer.",
+      "hints": [],
+      "explanation": "Moi moi! = Bye! (spoken, everyday). Jussi says Hyvää = fine.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Moi! Mitä kuuluu?",
+          "en": "Hi! How are you?",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Kiitos, hyvää. Entä sulle?",
+          "en": "Fine, thanks. And you?",
+          "speaker": "Rahim",
+          "note": "sulle = spoken form of sinulle"
+        },
+        {
+          "fi": "Hyvää. Moi moi!",
+          "en": "Fine. Bye!",
+          "speaker": "Jussi"
+        }
+      ],
+      "questions": [
+        {
+          "q": "At the end Jussi says “Moi moi!”. What does it mean?",
+          "options": [
+            "Hi!",
+            "Bye!",
+            "Thanks!"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "How is Jussi?",
+          "options": [
+            "Fine",
+            "Not well",
+            "We don’t know"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l1-11",
+      "lessonId": "k1-l1",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Listen to the question. Answer out loud. Then ask back.",
+      "hints": [],
+      "explanation": "Greet, answer and ask back: three small steps.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Hyvää huomenta! Mitä kuuluu?",
+      "questionEn": "Good morning! How are you?",
+      "modelAnswers": [
+        "Hyvää huomenta! Kiitos, hyvää. Entä sinulle?",
+        "Huomenta! Kiitos, hyvää. Entä sinulle?"
+      ],
+      "rubric": [
+        "I greeted back.",
+        "I answered Kiitos, hyvää.",
+        "I asked back: Entä sinulle?"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-12",
+      "lessonId": "k1-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Check: choose the best answer.",
+      "hints": [],
+      "explanation": "Näkemiin is a polite goodbye. Answer with the same word.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "You leave a shop. The seller says: Näkemiin! What do you answer?",
+      "options": [
+        "Näkemiin!",
+        "Hyvää huomenta!",
+        "Mitä kuuluu?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l1-13",
+      "lessonId": "k1-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "Good evening = Hyvää iltaa. Both words end with a long vowel.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Hyvä iltaa",
+          "feedback": "Hyvää has a long ää at the end: Hyvää iltaa!"
+        },
+        {
+          "match": "Hyvää ilta",
+          "feedback": "iltaa has a long aa at the end: Hyvää iltaa!"
+        },
+        {
+          "match": "Hyvää huomenta",
+          "feedback": "That is good morning. Evening = iltaa: Hyvää iltaa!"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Good evening!",
+      "acceptedAnswers": [
+        "Hyvää iltaa!"
+      ]
+    },
+    {
+      "id": "ex-k1-l1-14",
+      "lessonId": "k1-l1",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-greetings"
+      ],
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "prompt": "Check: listen and write what you hear.",
+      "hints": [],
+      "explanation": "Hyvää päivää: both words end with a long ää.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Hyvä päivä",
+          "feedback": "Listen to the ends: both words have a long ää. Hyvää päivää!"
+        }
+      ],
+      "audioFi": "Hyvää päivää!",
+      "acceptedAnswers": [
+        "Hyvää päivää!"
+      ],
+      "translation": "Good day!"
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l1-time-greetings",
+      "lessonId": "k1-l1",
+      "conceptIds": [
+        "c-greetings-time"
+      ],
+      "title": "Hyvää huomenta / päivää / iltaa",
+      "meaning": "*Hyvää huomenta* = good morning. *Hyvää päivää* = good day (hello in the daytime). *Hyvää iltaa* = good evening.",
+      "why": "Finnish greetings follow one frame: *Hyvää* + the time of day. You only change the last word.",
+      "wordByWord": [
+        {
+          "fi": "Hyvää",
+          "en": "good",
+          "note": "the same first word in all three greetings"
+        },
+        {
+          "fi": "huomenta",
+          "en": "morning"
+        },
+        {
+          "fi": "päivää",
+          "en": "day"
+        },
+        {
+          "fi": "iltaa",
+          "en": "evening"
+        }
+      ],
+      "simpler": [
+        "Look at the sun. Low sun in the morning: *huomenta*. High sun: *päivää*. Dark sky: *iltaa*.",
+        "Think of a sandwich: *Hyvää* is the bread, and you put the time of day on it.",
+        "If you are not sure, say *Hei!* It works at any time of day."
+      ],
+      "examples": [
+        {
+          "fi": "Hyvää huomenta, Laura!",
+          "en": "Good morning, Laura!"
+        },
+        {
+          "fi": "Hyvää iltaa, Jussi!",
+          "en": "Good evening, Jussi!"
+        },
+        {
+          "fi": "Hyvää päivää!",
+          "en": "Good day! (polite hello)"
+        }
+      ],
+      "compare": "*Hyvää päivää* (polite, daytime) vs *Hei!* (everyday, any time). Both mean hello.",
+      "practice": {
+        "question": "It is 7 in the evening. You see your neighbour. What do you say?",
+        "answer": "Hyvää iltaa!"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l1-mita-kuuluu",
+      "lessonId": "k1-l1",
+      "conceptIds": [
+        "c-how-are-you"
+      ],
+      "title": "Mitä kuuluu?",
+      "meaning": "*Mitä kuuluu?* = How are you? Answer: *Kiitos, hyvää.* (Fine, thanks.) Then ask back: *Entä sinulle?* (And you?)",
+      "why": "This is a fixed question. Word by word it does not match English, so learn it as one piece.",
+      "wordByWord": [
+        {
+          "fi": "Mitä",
+          "en": "what"
+        },
+        {
+          "fi": "kuuluu",
+          "en": "is heard / belongs",
+          "note": "literally “What is heard?” — like asking “What’s the news?”"
+        }
+      ],
+      "simpler": [
+        "Mitä kuuluu? = How are you? Kiitos, hyvää. = Fine, thanks. Just learn the pair.",
+        "Think of it as a ping-pong ball: question → answer → *Entä sinulle?* sends the ball back."
+      ],
+      "examples": [
+        {
+          "fi": "Hei Rahim! Mitä kuuluu?",
+          "en": "Hi Rahim! How are you?"
+        },
+        {
+          "fi": "Kiitos, hyvää. Entä sinulle?",
+          "en": "Fine, thanks. And you?"
+        }
+      ],
+      "compare": "*Kiitos, hyvää.* and *Hyvää, kiitos.* mean the same. In speech you may hear *Entä sulle?* (spoken) for *Entä sinulle?*",
+      "practice": {
+        "question": "Laura asks: Mitä kuuluu? Answer and ask back.",
+        "answer": "Kiitos, hyvää. Entä sinulle?"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l1-polite-everyday",
+      "lessonId": "k1-l1",
+      "conceptIds": [
+        "c-register"
+      ],
+      "title": "Polite or everyday?",
+      "meaning": "Polite: *Hyvää päivää!* (hello) and *Näkemiin!* (goodbye). Everyday: *Hei! Moi!* (hi) and *Hei hei!* (bye).",
+      "why": "Use polite forms with people you don’t know, at an office or shop, or with older people. Use everyday forms with friends and classmates.",
+      "wordByWord": [
+        {
+          "fi": "Näkemiin",
+          "en": "goodbye",
+          "note": "polite; you can say it to anyone"
+        },
+        {
+          "fi": "Hei hei",
+          "en": "bye",
+          "note": "everyday"
+        }
+      ],
+      "simpler": [
+        "Shop or office → *Hyvää päivää* and *Näkemiin*. Friends → *Hei* and *Hei hei*.",
+        "Polite words are longer. Everyday words are short: *hei*, *moi*."
+      ],
+      "examples": [
+        {
+          "fi": "Hyvää päivää! … Kiitos! Näkemiin!",
+          "en": "Hello! … Thank you! Goodbye! (at an office)"
+        },
+        {
+          "fi": "Moi Sara! … Hei hei!",
+          "en": "Hi Sara! … Bye! (with a friend)"
+        }
+      ],
+      "compare": "*Näkemiin* vs *Hei hei*: both mean goodbye. *Näkemiin* is polite; *Hei hei* is everyday. *Moi moi* (bye) is spoken and very casual.",
+      "practice": {
+        "question": "You leave a doctor’s office. How do you say goodbye?",
+        "answer": "Näkemiin!"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l1-hyvaa-breakdown",
+      "lessonId": "k1-l1",
+      "conceptIds": [
+        "c-greetings-time"
+      ],
+      "title": "Why “hyvää” and not “hyvä”?",
+      "meaning": "*hyvä* means good. In greetings it has an extra ending: *hyvää*.",
+      "why": "In greetings, and in the answer Kiitos, hyvää, Finnish uses hyvää: hyvä (good) + an extra ending. You will learn this ending later. For now, learn each phrase as one piece.",
+      "simpler": [
+        "Just remember: in greetings it is always *Hyvää* with long ää.",
+        "Say it slowly: hy-VÄÄ. Hold the last sound a little longer."
+      ],
+      "examples": [
+        {
+          "fi": "Hyvää huomenta!",
+          "en": "Good morning!"
+        },
+        {
+          "fi": "Kiitos, hyvää.",
+          "en": "Fine, thanks."
+        }
+      ],
+      "compare": "*hyvä* (good) vs *hyvää* (in greetings and in *Kiitos, hyvää*). Long sounds matter, like *tuli* and *tuuli*.",
+      "practice": {
+        "question": "Write “Good day!” in Finnish.",
+        "answer": "Hyvää päivää!"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Tomorrow morning, say Hyvää huomenta! to someone (or to yourself). In the evening, say Hyvää iltaa!"
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

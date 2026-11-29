@@ -1,0 +1,1275 @@
+{
+  "id": "k0-l5",
+  "unitId": "k0",
+  "order": 6,
+  "kind": "lesson",
+  "titleFi": "Sana, lause, pääte",
+  "titleEn": "Word, sentence, ending",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k0-l4"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-wordparts",
+      "canDo": "I can tell a person-word (noun) from an action-word (verb), and find the stem and the ending in opiskelen.",
+      "cefr": "A1 (aligned): vocabulary control"
+    },
+    {
+      "id": "obj-k0-sentence",
+      "canDo": "I can understand and copy two sentence frames: Minä olen [noun]. and Minä [verb with -n] suomea.",
+      "cefr": "A1 (aligned): grammatical accuracy"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-l5-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b1",
+          "type": "heading",
+          "text": "Sana, lause, pääte — Word, sentence, ending",
+          "level": 1
+        },
+        {
+          "id": "k0-l5-b2",
+          "type": "goals",
+          "items": [
+            "You can tell a person-word (noun) from an action-word (verb).",
+            "You can say “Minä olen opiskelija.” and “Minä opiskelen suomea.”"
+          ]
+        },
+        {
+          "id": "k0-l5-b3",
+          "type": "warmup",
+          "prompt": "Warm-up from lesson 4: say it out loud, then check the meaning.",
+          "items": [
+            {
+              "fi": "Minä olen Rahim.",
+              "en": "I am Rahim."
+            },
+            {
+              "fi": "sinä",
+              "en": "you (one person)"
+            },
+            {
+              "fi": "hän",
+              "en": "he / she"
+            }
+          ]
+        },
+        {
+          "id": "k0-l5-b4",
+          "type": "dialogue",
+          "title": "A video for the course website",
+          "helpIds": [
+            "h-k0-l5-dialogue"
+          ],
+          "illustrationId": "il-k0-greeting-door",
+          "situation": "Laura makes a short welcome video for new students. She and Rahim each say who they are.",
+          "lines": [
+            {
+              "speaker": "Laura",
+              "fi": "Hei! Minä olen Laura. Minä olen opettaja.",
+              "en": "Hi! I am Laura. I am a teacher."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Hei! Minä olen Rahim. Minä olen opiskelija.",
+              "en": "Hi! I am Rahim. I am a student."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Minä opiskelen suomea.",
+              "en": "I study Finnish."
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Hienoa!",
+              "en": "Great!",
+              "note": "You do not need to learn this word yet."
+            }
+          ]
+        },
+        {
+          "id": "k0-l5-b5",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k0-l5-breakdown"
+          ],
+          "sentence": {
+            "fi": "Minä {opiskele|n} suomea.",
+            "en": "I study Finnish."
+          },
+          "parts": [
+            {
+              "fi": "Minä",
+              "en": "I",
+              "role": "P · pronoun"
+            },
+            {
+              "fi": "{opiskele|n}",
+              "en": "study + I-ending",
+              "role": "V · verb: stem + ending"
+            },
+            {
+              "fi": "suomea",
+              "en": "Finnish",
+              "role": "learn as one piece for now"
+            }
+          ],
+          "explanation": "The ending *-n* already means “I”, so *Opiskelen suomea.* is also correct. *suomea* is the form of “Finnish” used after “study”; it is explained in unit K2."
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k0-l5-b7",
+          "type": "vocab",
+          "title": "Five words from one family (and one more person)",
+          "helpIds": [
+            "h-k0-l5-ja"
+          ],
+          "vocabIds": [
+            "v-k0-opiskelija",
+            "v-k0-opettaja",
+            "v-k0-opiskella",
+            "v-k0-opiskelen",
+            "v-k0-suomea"
+          ]
+        },
+        {
+          "id": "k0-l5-b8",
+          "type": "rule",
+          "title": "Noun or verb? What I am vs what I do",
+          "helpIds": [
+            "h-k0-l5-rule",
+            "h-k0-l5-stem"
+          ],
+          "conceptIds": [
+            "c-noun-verb",
+            "c-stem-ending"
+          ],
+          "explanation": "A *noun* (N) names a person or thing: *opiskelija*. A *verb* (V) names an action: *opiskelen*. A *stem* is the main part of a word; an *ending* is added to it. For “I”, take the stem {opiskele|} and add the ending {|n}. Use *Minä olen* + noun for what you are, and *Minä* + verb with *-n* for what you do.",
+          "table": {
+            "headers": [
+              "Word",
+              "Type",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "opiskelija",
+                "N (person)",
+                "student"
+              ],
+              [
+                "opiskella",
+                "V (dictionary form)",
+                "to study"
+              ],
+              [
+                "{opiskele|n}",
+                "V (stem + ending)",
+                "I study"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {ole|n} opiskelija.",
+              "en": "I am a student.",
+              "note": "what I am: olen + noun"
+            },
+            {
+              "fi": "Minä {opiskele|n} suomea.",
+              "en": "I study Finnish.",
+              "note": "what I do: verb with -n"
+            }
+          ]
+        },
+        {
+          "id": "k0-l5-b9",
+          "type": "image",
+          "illustrationId": "il-k0-noun-verb",
+          "caption": "N = a person or thing (opiskelija). V = an action (opiskelen).",
+          "width": 560,
+          "helpIds": [
+            "h-k0-l5-rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b10",
+          "type": "image",
+          "illustrationId": "il-k0-stem-ending",
+          "caption": "Stem opiskele + ending -n = opiskelen (I study).",
+          "width": 520,
+          "helpIds": [
+            "h-k0-l5-stem"
+          ]
+        },
+        {
+          "id": "k0-l5-b11",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Common mistakes",
+          "text": "Not *Minä olen opiskelen* (two verbs). Not *Minä opiskelija suomea* (no verb). Right: *Minä olen opiskelija.* · *Minä opiskelen suomea.*",
+          "helpIds": [
+            "h-k0-l5-rule"
+          ]
+        },
+        {
+          "id": "k0-l5-b12",
+          "type": "callout",
+          "variant": "tip",
+          "title": "-ja = a person",
+          "text": "*opiskelija* (a person who studies), *opettaja* (a person who teaches). Like English -er in teach*er*.",
+          "helpIds": [
+            "h-k0-l5-ja"
+          ]
+        },
+        {
+          "id": "k0-l5-b13",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k0-l5-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-1"
+        },
+        {
+          "id": "k0-l5-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-2"
+        },
+        {
+          "id": "k0-l5-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-3"
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1900,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b17",
+          "type": "heading",
+          "text": "On your own",
+          "level": 2
+        },
+        {
+          "id": "k0-l5-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-4"
+        },
+        {
+          "id": "k0-l5-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-5"
+        },
+        {
+          "id": "k0-l5-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-6"
+        },
+        {
+          "id": "k0-l5-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-7"
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 1500,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-8"
+        },
+        {
+          "id": "k0-l5-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-9"
+        },
+        {
+          "id": "k0-l5-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-10"
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-11"
+        },
+        {
+          "id": "k0-l5-b26",
+          "type": "heading",
+          "text": "Listen and speak",
+          "level": 2
+        },
+        {
+          "id": "k0-l5-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-12"
+        },
+        {
+          "id": "k0-l5-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-13"
+        }
+      ]
+    },
+    {
+      "id": "k0-l5-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1700,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l5-b29",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k0-l5-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-14"
+        },
+        {
+          "id": "k0-l5-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-15"
+        },
+        {
+          "id": "k0-l5-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l5-16"
+        },
+        {
+          "id": "k0-l5-b33",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "Noun (N) = person or thing: *opiskelija, opettaja*.",
+            "Verb (V) = action: *opiskella* (dictionary form), {opiskele|n} (I study).",
+            "Stem + ending: {opiskele|n} — the ending *-n* = I.",
+            "*Minä olen opiskelija.* (what I am) · *Minä opiskelen suomea.* (what I do)"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "lessonId": "k0-l5",
+      "id": "v-k0-opiskelija",
+      "fi": "opiskelija",
+      "en": "student",
+      "pos": "noun",
+      "syllables": "o-pis-ke-li-ja",
+      "illustrationId": "il-k0-student-desk",
+      "bn": "শিক্ষার্থী",
+      "example": {
+        "fi": "Minä olen opiskelija.",
+        "en": "I am a student."
+      },
+      "note": "N: a person. The ending -ja often means “a person who does it”."
+    },
+    {
+      "lessonId": "k0-l5",
+      "id": "v-k0-opettaja",
+      "fi": "opettaja",
+      "en": "teacher",
+      "pos": "noun",
+      "syllables": "o-pet-ta-ja",
+      "illustrationId": "il-k0-teacher-board",
+      "bn": "শিক্ষক",
+      "example": {
+        "fi": "Laura on opettaja.",
+        "en": "Laura is a teacher.",
+        "note": "on = is"
+      },
+      "note": "N: a person. Double tt: o-pet-ta-ja."
+    },
+    {
+      "lessonId": "k0-l5",
+      "id": "v-k0-opiskella",
+      "fi": "opiskella",
+      "en": "to study",
+      "pos": "verb",
+      "syllables": "o-pis-kel-la",
+      "illustrationId": "il-k0-student-desk",
+      "bn": "পড়াশোনা করা",
+      "example": {
+        "fi": "opiskella → minä opiskelen",
+        "en": "to study → I study"
+      },
+      "note": "V: the dictionary form. This is the form you find in a dictionary."
+    },
+    {
+      "lessonId": "k0-l5",
+      "id": "v-k0-opiskelen",
+      "fi": "opiskelen",
+      "en": "I study",
+      "pos": "verb",
+      "syllables": "o-pis-ke-len",
+      "illustrationId": "il-k0-stem-ending",
+      "bn": "আমি পড়াশোনা করি",
+      "example": {
+        "fi": "Minä opiskelen suomea.",
+        "en": "I study Finnish."
+      },
+      "note": "V: opiskele + n. The ending -n means “I”."
+    },
+    {
+      "lessonId": "k0-l5",
+      "id": "v-k0-suomea",
+      "fi": "suomea",
+      "en": "Finnish (the language, after “study”)",
+      "pos": "phrase",
+      "syllables": "suo-me-a",
+      "example": {
+        "fi": "Opiskelen suomea.",
+        "en": "I study Finnish."
+      },
+      "note": "Learn “opiskelen suomea” as one piece for now. The form suomea is explained in unit K2."
+    }
+  ],
+  "exercises": [
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "“olen” = am. After “am” comes what you are."
+      ],
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l5-1",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb",
+        "sk-sentence-frames"
+      ],
+      "prompt": "Worked example: read the steps, then choose.",
+      "question": "Minä olen ___. (I am a student.) Step 1: after “olen” we need a person-word (noun). Step 2: opiskelija is a person. Which word fits?",
+      "options": [
+        "opiskelija",
+        "opiskelen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Minä olen opiskelija. olen (am) + a noun (opiskelija).",
+      "mistakes": [
+        {
+          "match": "opiskelen",
+          "feedback": "opiskelen is an action (I study). After olen you need a person: opiskelija."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "The stem is opiskele-.",
+        "Add the I-ending: opiskele + n",
+        "opiskelen"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l5-2",
+      "kind": "ending",
+      "skillIds": [
+        "sk-stem-ending",
+        "sk-sentence-frames"
+      ],
+      "base": "opiskella",
+      "cue": "minä",
+      "sentence": "Minä ___ suomea.",
+      "prompt": "Write the verb for “minä”: stem opiskele- + the I-ending.",
+      "acceptedAnswers": [
+        "opiskelen"
+      ],
+      "explanation": "opiskele + n = opiskelen (I study).",
+      "mistakes": [
+        {
+          "match": "opiskelija",
+          "feedback": "opiskelija is a person (student). “I study” is the action: opiskelen."
+        },
+        {
+          "match": "opiskella",
+          "feedback": "opiskella is the dictionary form. For minä use opiskele + n: opiskelen."
+        },
+        {
+          "match": "opiskele",
+          "feedback": "Good stem! Now add the I-ending -n: opiskelen."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "After olen comes a person-word.",
+        "It ends in -ja.",
+        "opiskelija"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l5-3",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-noun-verb",
+        "sk-sentence-frames"
+      ],
+      "sentence": "Minä olen ___.",
+      "translation": "I am a student.",
+      "prompt": "Write the missing word.",
+      "acceptedAnswers": [
+        "opiskelija"
+      ],
+      "explanation": "Minä olen opiskelija: olen + noun.",
+      "mistakes": [
+        {
+          "match": "opiskelen",
+          "feedback": "opiskelen = I study (action). After olen you need the person: opiskelija."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Choose the right word.",
+      "question": "Which word is a verb (an action)?",
+      "options": [
+        "opiskelija",
+        "opettaja",
+        "opiskelen"
+      ],
+      "correctIndex": 2,
+      "explanation": "opiskelen = I study (action, verb). opiskelija and opettaja are people (nouns).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Choose the right word.",
+      "question": "Which word is a noun (a person)?",
+      "options": [
+        "opiskella",
+        "opettaja",
+        "opiskelen"
+      ],
+      "correctIndex": 1,
+      "explanation": "opettaja = teacher (a person). opiskella and opiskelen are actions.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-6",
+      "kind": "choice",
+      "skillIds": [
+        "sk-stem-ending"
+      ],
+      "prompt": "Find the ending.",
+      "question": "In “opiskelen”, which part is the ending that means “I”?",
+      "options": [
+        "opiskele-",
+        "-n",
+        "-len"
+      ],
+      "correctIndex": 1,
+      "explanation": "opiskele (stem) + n (ending). -n = I.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-7",
+      "kind": "translate",
+      "skillIds": [
+        "sk-sentence-frames",
+        "sk-noun-verb"
+      ],
+      "direction": "en-fi",
+      "source": "I am a teacher.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Minä olen opettaja.",
+        "Olen opettaja."
+      ],
+      "explanation": "Minä olen opettaja. Finnish has no word for “a”.",
+      "mistakes": [
+        {
+          "match": "Minä opettaja",
+          "feedback": "Good noun! Add the verb olen (am): Minä olen opettaja."
+        },
+        {
+          "match": "Minä olen opiskelija",
+          "feedback": "opiskelija = student. Teacher is opettaja."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "I study = opiskelen."
+      ],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-8",
+      "kind": "translate",
+      "skillIds": [
+        "sk-sentence-frames",
+        "sk-stem-ending"
+      ],
+      "direction": "en-fi",
+      "source": "I study Finnish.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Minä opiskelen suomea.",
+        "Opiskelen suomea."
+      ],
+      "explanation": "Minä opiskelen suomea. You can drop minä: the -n already says “I”.",
+      "mistakes": [
+        {
+          "match": "Minä olen opiskelen suomea",
+          "feedback": "Good: opiskelen is right. Remove olen: opiskelen is already the verb. Minä opiskelen suomea."
+        },
+        {
+          "match": "Minä opiskelija suomea",
+          "feedback": "opiskelija is a person. You need the action “I study”: Minä opiskelen suomea."
+        },
+        {
+          "match": "Minä opiskella suomea",
+          "feedback": "opiskella is the dictionary form. For minä: opiskelen. Minä opiskelen suomea."
+        },
+        {
+          "match": "Minä opiskelen suomi",
+          "feedback": "Good verb! After opiskelen use suomea (learn it as one piece): Minä opiskelen suomea."
+        },
+        {
+          "match": "Opiskelen suomi",
+          "feedback": "Good verb! After opiskelen use suomea: Opiskelen suomea."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "Person first, then the action."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-9",
+      "kind": "word-order",
+      "skillIds": [
+        "sk-sentence-frames"
+      ],
+      "prompt": "Put the words in order.",
+      "words": [
+        "Minä",
+        "opiskelen",
+        "suomea."
+      ],
+      "acceptedAnswers": [
+        "Minä opiskelen suomea."
+      ],
+      "translation": "I study Finnish.",
+      "explanation": "Minä (I) + opiskelen (study) + suomea (Finnish).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [
+        "Both words end in -ja."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-10",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Write the Finnish person-word (noun) for each picture.",
+      "items": [
+        {
+          "illustrationId": "il-k0-student-desk",
+          "answer": "opiskelija"
+        },
+        {
+          "illustrationId": "il-k0-teacher-board",
+          "answer": "opettaja"
+        }
+      ],
+      "explanation": "Picture 1: opiskelija (student). Picture 2: opettaja (teacher).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l5-11",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-sentence-frames"
+      ],
+      "height": 200,
+      "prompt": "Write two true sentences about yourself with your Pencil: one with “Minä olen …” and one with “Minä opiskelen …”. Circle the ending -n in opiskelen.",
+      "modelAnswer": "Minä olen opiskelija.\nMinä opiskelen suomea.",
+      "rubric": [
+        "Sentence 1: Minä olen + a noun.",
+        "Sentence 2: Minä opiskelen suomea (verb with -n).",
+        "I circled the ending -n."
+      ],
+      "explanation": "Check: olen + person word; opiskelen + suomea. No “olen” before opiskelen.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-12",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-sentence-frames"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Sara",
+          "fi": "Hei! Minä olen Sara.",
+          "en": "Hi! I am Sara."
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Minä olen opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Minä opiskelen suomea.",
+          "en": "I study Finnish."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Is Sara a student or a teacher?",
+          "options": [
+            "a student",
+            "a teacher"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does Sara study?",
+          "options": [
+            "Finnish",
+            "English",
+            "Swedish"
+          ],
+          "correctIndex": 0
+        }
+      ],
+      "explanation": "Minä olen opiskelija = I am a student. Minä opiskelen suomea = I study Finnish.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l5-13",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-sentence-frames"
+      ],
+      "prompt": "Laura introduces herself. Answer out loud: say your name, that you are a student, and that you study Finnish. Record and listen back.",
+      "questionFi": "Hei! Minä olen Laura. Minä olen opettaja.",
+      "questionEn": "Hi! I am Laura. I am a teacher.",
+      "modelAnswers": [
+        "Hei! Minä olen Rahim. Minä olen opiskelija. Minä opiskelen suomea.",
+        "Hei! Olen Rahim. Olen opiskelija. Opiskelen suomea."
+      ],
+      "rubric": [
+        "Understandable.",
+        "I used olen + opiskelija, and opiskelen (without olen).",
+        "I said three full sentences."
+      ],
+      "explanation": "Use your own name. Keep the two frames apart: olen + person; opiskelen + suomea.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-14",
+      "kind": "translate",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "direction": "fi-en",
+      "source": "opiskelija",
+      "prompt": "Check: what does it mean? Write it in English.",
+      "acceptedAnswers": [
+        "student",
+        "a student",
+        "the student",
+        "a university student"
+      ],
+      "explanation": "opiskelija = student (a person).",
+      "mistakes": [
+        {
+          "match": "I study",
+          "feedback": "I study is opiskelen. opiskelija is a person: a student."
+        },
+        {
+          "match": "to study",
+          "feedback": "to study is opiskella. opiskelija is a person: a student."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-15",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-stem-ending",
+        "sk-sentence-frames"
+      ],
+      "sentence": "Minä ___ suomea.",
+      "translation": "I study Finnish.",
+      "prompt": "Check: write the missing word.",
+      "acceptedAnswers": [
+        "opiskelen"
+      ],
+      "explanation": "Minä opiskelen suomea.",
+      "mistakes": [
+        {
+          "match": "opiskelija",
+          "feedback": "opiskelija is a person. Here you need the action: opiskelen."
+        },
+        {
+          "match": "olen",
+          "feedback": "Minä olen suomea does not mean “I study Finnish”. Use opiskelen."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l5",
+      "prerequisiteIds": [
+        "k0-l4"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l5-16",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb",
+        "sk-stem-ending"
+      ],
+      "prompt": "Check: choose the right meaning.",
+      "question": "What is “opiskella”?",
+      "options": [
+        "the dictionary form: to study",
+        "I study",
+        "a student"
+      ],
+      "correctIndex": 0,
+      "explanation": "opiskella = to study (dictionary form). opiskelen = I study. opiskelija = a student.",
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-l5",
+      "conceptIds": [
+        "c-noun-verb"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l5-dialogue",
+      "title": "What I am, what I do",
+      "meaning": "Laura says she is a teacher. Rahim says he is a student and he studies Finnish.",
+      "why": "Rahim uses two kinds of sentence. *Minä olen opiskelija* tells *what he is* (a person-word). *Minä opiskelen suomea* tells *what he does* (an action-word).",
+      "wordByWord": [
+        {
+          "fi": "Minä",
+          "en": "I"
+        },
+        {
+          "fi": "olen",
+          "en": "am"
+        },
+        {
+          "fi": "opiskelija",
+          "en": "student"
+        },
+        {
+          "fi": "opiskelen",
+          "en": "study (I)"
+        },
+        {
+          "fi": "suomea",
+          "en": "Finnish"
+        }
+      ],
+      "simpler": [
+        "Two sentences, two jobs: “I am a student” (what I am) and “I study Finnish” (what I do).",
+        "Picture Rahim: in one photo he is just standing there — he *is* a student (opiskelija). In the next photo he is reading a book — he *studies* (opiskelen)."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "Minä opiskelen suomea.",
+          "en": "I study Finnish."
+        }
+      ],
+      "compare": "*opiskelija* (a student, N) · *opiskella* (to study, V) · *opiskelen* (I study, V).",
+      "practice": {
+        "question": "Which sentence tells what Rahim does: “Minä olen opiskelija” or “Minä opiskelen suomea”?",
+        "answer": "Minä opiskelen suomea."
+      }
+    },
+    {
+      "lessonId": "k0-l5",
+      "conceptIds": [
+        "c-stem-ending",
+        "c-noun-verb"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l5-breakdown",
+      "title": "Minä opiskelen suomea",
+      "meaning": "“I study Finnish.”",
+      "why": "*opiskelen* = *opiskele* (study) + *-n* (I). The ending already tells you the person is “I”, so you can also say just *Opiskelen suomea.*",
+      "wordByWord": [
+        {
+          "fi": "Minä",
+          "en": "I"
+        },
+        {
+          "fi": "{opiskele|n}",
+          "en": "study + I-ending",
+          "note": "stem + ending"
+        },
+        {
+          "fi": "suomea",
+          "en": "Finnish",
+          "note": "the form used after “study”; learn it as one piece"
+        }
+      ],
+      "simpler": [
+        "The -n at the end of *opiskelen* is like a name tag that says “I”. That is why *minä* is optional.",
+        "Build it like LEGO: blue block *opiskele* (study) + orange block *n* (I) = *opiskelen* (I study)."
+      ],
+      "examples": [
+        {
+          "fi": "Minä opiskelen suomea.",
+          "en": "I study Finnish."
+        },
+        {
+          "fi": "Opiskelen suomea.",
+          "en": "I study Finnish.",
+          "note": "Same meaning, without minä."
+        }
+      ],
+      "compare": "NOT *Minä opiskelija suomea* — opiskelija is a person, not an action.",
+      "bengali": "Minä opiskelen suomea = আমি ফিনিশ (ভাষা) পড়ি।",
+      "practice": {
+        "question": "Find the ending in “opiskelen”.",
+        "answer": "-n (opiskele + n)"
+      }
+    },
+    {
+      "lessonId": "k0-l5",
+      "conceptIds": [
+        "c-noun-verb",
+        "c-stem-ending"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l5-rule",
+      "title": "Noun or verb? opiskelija vs opiskelen",
+      "meaning": "A *noun* (N) names a person or a thing: *opiskelija* (student), *opettaja* (teacher), *kynä* (pen). A *verb* (V) names an action: *opiskelen* (I study).",
+      "why": "The words look alike because they share the same beginning (*opiske-*), but they do different jobs. *Minä olen* + a noun = what you are. *Minä* + a verb with *-n* = what you do.",
+      "wordByWord": [
+        {
+          "fi": "opiskelija",
+          "en": "student",
+          "note": "N · person"
+        },
+        {
+          "fi": "opiskella",
+          "en": "to study",
+          "note": "V · dictionary form"
+        },
+        {
+          "fi": "{opiskele|n}",
+          "en": "I study",
+          "note": "V · stem + I-ending"
+        }
+      ],
+      "simpler": [
+        "Test: can you put “I” in front of it in English? “I study” works → verb. “I student” does not work → noun.",
+        "Look at the end of the word: *-ja* → a person (noun). *-n* after *minä* → “I do it” (verb).",
+        "One family, three members: the person (*opiskelija*), the dictionary name of the action (*opiskella*), and “I do it” (*opiskelen*)."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "Minä opiskelen suomea.",
+          "en": "I study Finnish."
+        },
+        {
+          "fi": "Minä olen opettaja.",
+          "en": "I am a teacher."
+        }
+      ],
+      "compare": "*Minä olen opiskelija* ✓ (am + person) · *Minä opiskelen* ✓ (I + action) · *Minä olen opiskelen* ✗ (two verbs) · *Minä opiskelija suomea* ✗ (no verb).",
+      "bengali": "opiskelija = শিক্ষার্থী (ব্যক্তি, বিশেষ্য)। opiskelen = আমি পড়ি (কাজ, ক্রিয়া)।",
+      "practice": {
+        "question": "Complete: Minä olen ___ (student).",
+        "answer": "opiskelija"
+      }
+    },
+    {
+      "lessonId": "k0-l5",
+      "conceptIds": [
+        "c-stem-ending"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l5-stem",
+      "title": "Stem and ending",
+      "meaning": "A *stem* is the main part of a word; it carries the meaning. An *ending* is a small part added at the end; it adds information, like “I”.",
+      "why": "Finnish builds words by adding endings. Learning to see the stem and the ending makes long words much easier.",
+      "wordByWord": [
+        {
+          "fi": "{opiskele|}",
+          "en": "stem: study"
+        },
+        {
+          "fi": "{|n}",
+          "en": "ending: I"
+        }
+      ],
+      "simpler": [
+        "The stem is the train engine; the ending is a small carriage you hook on the back.",
+        "Cover the last letter of *opiskelen* with your finger: you see the stem *opiskele*. Uncover it: *-n* = I."
+      ],
+      "examples": [
+        {
+          "fi": "{opiskele|n}",
+          "en": "I study"
+        },
+        {
+          "fi": "Minä {ole|n} opiskelija.",
+          "en": "I am a student.",
+          "note": "olen also has the I-ending -n."
+        }
+      ],
+      "compare": "Dictionary form *opiskella* vs “I” form *opiskelen*: for “I”, use the stem *opiskele-* + *n*. Learn the stem *opiskele-* as it is for now.",
+      "practice": {
+        "question": "What is the stem of “opiskelen”?",
+        "answer": "opiskele"
+      }
+    },
+    {
+      "lessonId": "k0-l5",
+      "conceptIds": [
+        "c-noun-verb"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l5-ja",
+      "title": "-ja = a person who does it",
+      "meaning": "Many person words end in *-ja* (or *-jä*): *opiskelija* (a person who studies), *opettaja* (a person who teaches).",
+      "why": "This helps you guess that a word is a noun for a person.",
+      "simpler": [
+        "-ja is a bit like English -er in teach*er*: it turns an action into a person.",
+        "See -ja at the end? Think “person”."
+      ],
+      "examples": [
+        {
+          "fi": "opiskelija",
+          "en": "student"
+        },
+        {
+          "fi": "opettaja",
+          "en": "teacher"
+        }
+      ],
+      "compare": "English: study → student, teach → teacher. Finnish: opiskella → opiskelija, opettaa → opettaja.",
+      "practice": {
+        "question": "Is “opettaja” a person or an action?",
+        "answer": "A person (teacher)."
+      }
+    }
+  ],
+  "practiseNext": [
+    "Say two true sentences: “Minä olen opiskelija.” and “Minä opiskelen suomea.”",
+    "Ask yourself each time: is this word a person (noun) or an action (verb)?",
+    "Next: the K0 review (k0-rev)."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

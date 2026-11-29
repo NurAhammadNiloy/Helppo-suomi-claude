@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img">
+<rect width="300" height="220" fill="#22304a"/>
+<rect x="0" y="170" width="300" height="50" fill="#3a3f4a" />
+<polyline points="110,186 190,166" fill="none" stroke="#7a5a3c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="110,166 190,186" fill="none" stroke="#9a7350" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M150 60 Q186 110 176 140 Q170 170 150 172 Q126 170 122 140 Q118 110 150 60Z" fill="#e0893a" />
+<path d="M150 100 Q170 130 164 150 Q158 168 150 168 Q140 168 136 150 Q132 130 150 100Z" fill="#f2c14e" />
+<circle cx="110" cy="80" r="3" fill="#f2c14e" />
+<circle cx="196" cy="70" r="3" fill="#f2c14e" />
+<circle cx="176" cy="40" r="3" fill="#f2c14e" />
+</svg>

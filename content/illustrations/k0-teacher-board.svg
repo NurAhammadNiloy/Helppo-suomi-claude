@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+<rect width="400" height="260" fill="#eef3f7"/>
+<rect x="0" y="226" width="400" height="34" fill="#dfe5ea" />
+<rect x="30" y="30" width="220" height="130" fill="#ffffff" stroke="#8c9aa8" stroke-width="5"/>
+<rect x="30" y="160" width="220" height="8" fill="#8c9aa8" />
+<polyline points="52,62 120,62" fill="none" stroke="#2f6db5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="124,62 146,62" fill="none" stroke="#e0893a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="52,96 190,96" fill="none" stroke="#1f3a5f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="52,126 160,126" fill="none" stroke="#1f3a5f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="291,168 290,224" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="309,168 310,224" fill="none" stroke="#3a4150" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="281,116 266,114 238,110" fill="none" stroke="#e0893a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="238" cy="110" r="5.5" fill="#c8946c" />
+<polyline points="319,116 325,142 327,164" fill="none" stroke="#e0893a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="327" cy="164" r="5.5" fill="#c8946c" />
+<rect x="278" y="108" width="44" height="64" rx="14" fill="#e0893a"/>
+<rect x="295" y="102" width="10" height="8" fill="#c8946c" />
+<circle cx="300" cy="88" r="17" fill="#c8946c" />
+<path d="M283 88 Q300 60 317 88 Q300 78 283 88Z" fill="#a9a9a9" />
+<circle cx="291" cy="86" r="1.8" fill="#2b2b33" />
+<circle cx="303" cy="86" r="1.8" fill="#2b2b33" />
+<polyline points="291,95 297,98 303,95" fill="none" stroke="#2b2b33" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="256" y="140" width="6" height="30" fill="#1f3a5f" rx="2"/>
+</svg>

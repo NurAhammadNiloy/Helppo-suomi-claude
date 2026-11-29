@@ -1,0 +1,1476 @@
+{
+  "id": "k1-l4",
+  "unitId": "k1",
+  "order": 4,
+  "titleFi": "Numerot 0–10",
+  "titleEn": "Numbers 0–10",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k0-l3",
+    "k1-l3"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-numbers",
+      "canDo": "I can understand and say the numbers 0–10, for example page numbers and phone-number digits.",
+      "cefr": "A1 (aligned): Overall oral comprehension, Information exchange"
+    }
+  ],
+  "authorNotes": "Documented exception to the 8-item limit (CURRICULUM k1-l4): a closed, ordered set of 11 numbers + sivu, taught in two vocab segments (A: 0–5, B: 6–10 + sivu) with a recall step and practice items between them. The schema has no segment/unlock field, so segment B is a separate vocab block placed after the Part A tasks. numeroni appears only in dialogue/listening, glossed as new. Prerequisite kept as in CURRICULUM (k0-l3); the warm-up also uses k1-l3 (Olen kotona) — the lead may add k1-l3 as a prerequisite.",
+  "pages": [
+    {
+      "id": "k1-l4-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b1",
+          "type": "heading",
+          "text": "Numerot 0–10 — Numbers 0–10",
+          "level": 1
+        },
+        {
+          "id": "k1-l4-b2",
+          "type": "goals",
+          "items": [
+            "Understand and say the numbers 0–10.",
+            "Understand a page number and a phone number."
+          ]
+        },
+        {
+          "id": "k1-l4-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Olen kotona.",
+              "en": "I am at home."
+            },
+            {
+              "fi": "tuli – tuuli",
+              "en": "fire – wind (short and long sound)"
+            },
+            {
+              "fi": "Vielä kerran, kiitos.",
+              "en": "Once more, please."
+            }
+          ]
+        },
+        {
+          "id": "k1-l4-b4",
+          "type": "dialogue",
+          "title": "In class: which page?",
+          "situation": "Laura starts the lesson. Rahim does not hear the number.",
+          "illustrationId": "il-k1-classroom",
+          "helpIds": [
+            "h-k1-l4-sivu"
+          ],
+          "lines": [
+            {
+              "fi": "Hyvää huomenta! Sivu viisi.",
+              "en": "Good morning! Page five.",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "Anteeksi? Vielä kerran, kiitos.",
+              "en": "Sorry? Once more, please.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Sivu viisi. Viisi.",
+              "en": "Page five. Five.",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "Kiitos!",
+              "en": "Thanks!",
+              "speaker": "Rahim"
+            }
+          ]
+        },
+        {
+          "id": "k1-l4-b5",
+          "type": "heading",
+          "text": "Part A: numbers 0–5",
+          "level": 2
+        },
+        {
+          "id": "k1-l4-b6",
+          "type": "vocab",
+          "title": "Numbers 0–5 (6)",
+          "vocabIds": [
+            "v-k1-nolla",
+            "v-k1-yksi",
+            "v-k1-kaksi",
+            "v-k1-kolme",
+            "v-k1-nelja",
+            "v-k1-viisi"
+          ]
+        },
+        {
+          "id": "k1-l4-b7",
+          "type": "image",
+          "illustrationId": "il-k1-number-cards",
+          "caption": "Number cards 0–10",
+          "width": 440
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b8",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Before Part B",
+          "text": "Close your eyes and say 0–5 once: *nolla, yksi, kaksi, kolme, neljä, viisi.* Then do the first four tasks."
+        },
+        {
+          "id": "k1-l4-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-1"
+        },
+        {
+          "id": "k1-l4-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-2"
+        },
+        {
+          "id": "k1-l4-b11",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-3"
+        },
+        {
+          "id": "k1-l4-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-4"
+        },
+        {
+          "id": "k1-l4-b13",
+          "type": "heading",
+          "text": "Part B: numbers 6–10 and “page”",
+          "level": 2
+        },
+        {
+          "id": "k1-l4-b14",
+          "type": "vocab",
+          "title": "Numbers 6–10 + sivu (6)",
+          "vocabIds": [
+            "v-k1-kuusi",
+            "v-k1-seitseman",
+            "v-k1-kahdeksan",
+            "v-k1-yhdeksan",
+            "v-k1-kymmenen",
+            "v-k1-sivu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b15",
+          "type": "dialogue",
+          "title": "Sara’s phone number",
+          "situation": "After class Sara gives Rahim her phone number.",
+          "illustrationId": "il-k1-phone-keypad",
+          "helpIds": [
+            "h-k1-l4-phone",
+            "h-k1-l4-stress-pairs"
+          ],
+          "lines": [
+            {
+              "fi": "Minun numeroni on nolla neljä nolla, kaksi kahdeksan kaksi …",
+              "en": "My number is 0 4 0, 2 8 2 …",
+              "speaker": "Sara",
+              "note": "numeroni = my number (new word, like nimeni)"
+            },
+            {
+              "fi": "Kaksi? Kahdeksan? Hitaasti, kiitos.",
+              "en": "Two? Eight? Slowly, please.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Kaksi – kahdeksan – kaksi.",
+              "en": "Two – eight – two.",
+              "speaker": "Sara"
+            },
+            {
+              "fi": "Kiitos!",
+              "en": "Thanks!",
+              "speaker": "Rahim"
+            }
+          ]
+        },
+        {
+          "id": "k1-l4-b16",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l4-sivu"
+          ],
+          "sentence": {
+            "fi": "Sivu viisi.",
+            "en": "Page five."
+          },
+          "parts": [
+            {
+              "fi": "Sivu",
+              "en": "page",
+              "role": "noun"
+            },
+            {
+              "fi": "viisi",
+              "en": "five",
+              "role": "number"
+            }
+          ],
+          "explanation": "This matches English well: page + five. Finnish has no word for “the”."
+        },
+        {
+          "id": "k1-l4-b17",
+          "type": "rule",
+          "title": "Listen to the first syllable",
+          "helpIds": [
+            "h-k1-l4-stress-pairs"
+          ],
+          "conceptIds": [
+            "c-numbers",
+            "c-stress"
+          ],
+          "explanation": "No new grammar today. Finnish stress is always on the *first* syllable: *KAK-si*, *KAH-dek-san*. Two pairs are easy to mix up: *kaksi* (2) / *kahdeksan* (8) and *yksi* (1) / *yhdeksän* (9). Listen to the start: *kak-* or *kah-*? *yk-* or *yh-*?",
+          "table": {
+            "headers": [
+              "Small number",
+              "Big number"
+            ],
+            "rows": [
+              [
+                "*kak*-si = 2",
+                "*kah*-dek-san = 8"
+              ],
+              [
+                "*yk*-si = 1",
+                "*yh*-dek-sän = 9"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "kaksi",
+              "en": "2"
+            },
+            {
+              "fi": "kahdeksan",
+              "en": "8"
+            },
+            {
+              "fi": "yksi",
+              "en": "1"
+            },
+            {
+              "fi": "yhdeksän",
+              "en": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b18",
+          "type": "table",
+          "title": "All numbers 0–10 (hide a column to test yourself)",
+          "headers": [
+            "Digit",
+            "Finnish"
+          ],
+          "rows": [
+            [
+              "0",
+              "nolla"
+            ],
+            [
+              "1",
+              "yksi"
+            ],
+            [
+              "2",
+              "kaksi"
+            ],
+            [
+              "3",
+              "kolme"
+            ],
+            [
+              "4",
+              "neljä"
+            ],
+            [
+              "5",
+              "viisi"
+            ],
+            [
+              "6",
+              "kuusi"
+            ],
+            [
+              "7",
+              "seitsemän"
+            ],
+            [
+              "8",
+              "kahdeksan"
+            ],
+            [
+              "9",
+              "yhdeksän"
+            ],
+            [
+              "10",
+              "kymmenen"
+            ]
+          ],
+          "fiColumns": [
+            1
+          ],
+          "enColumns": [
+            0
+          ]
+        },
+        {
+          "id": "k1-l4-b19",
+          "type": "example",
+          "title": "Spoken numbers (for listening; common in everyday speech, varies by region)",
+          "helpIds": [
+            "h-k1-l4-spoken-numbers"
+          ],
+          "items": [
+            {
+              "fi": "yksi",
+              "en": "1",
+              "spoken": "yks"
+            },
+            {
+              "fi": "kaksi",
+              "en": "2",
+              "spoken": "kaks"
+            },
+            {
+              "fi": "viisi",
+              "en": "5",
+              "spoken": "viis"
+            },
+            {
+              "fi": "kuusi",
+              "en": "6",
+              "spoken": "kuus"
+            },
+            {
+              "fi": "seitsemän",
+              "en": "7",
+              "spoken": "seittemän"
+            },
+            {
+              "fi": "kahdeksan",
+              "en": "8",
+              "spoken": "kaheksan"
+            },
+            {
+              "fi": "yhdeksän",
+              "en": "9",
+              "spoken": "yheksän"
+            }
+          ]
+        },
+        {
+          "id": "k1-l4-b20",
+          "type": "callout",
+          "variant": "culture",
+          "title": "Phone numbers",
+          "text": "Finnish mobile numbers often start with 04 or 05. People read them digit by digit, in small groups."
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b21",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l4-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-5"
+        },
+        {
+          "id": "k1-l4-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-6"
+        },
+        {
+          "id": "k1-l4-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-7"
+        },
+        {
+          "id": "k1-l4-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-8"
+        },
+        {
+          "id": "k1-l4-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-9"
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-10"
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b28",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l4-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-11"
+        },
+        {
+          "id": "k1-l4-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-12"
+        },
+        {
+          "id": "k1-l4-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-13"
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p7",
+      "revision": 2,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-14"
+        },
+        {
+          "id": "k1-l4-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-15"
+        },
+        {
+          "id": "k1-l4-b34",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l4-b35",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-16"
+        },
+        {
+          "id": "k1-l4-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-17"
+        },
+        {
+          "id": "k1-l4-b37",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l4-18"
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p7-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l4-b38",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "0–10: nolla, yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen",
+            "*kak*si (2) ≠ *kah*deksan (8) · *yk*si (1) ≠ *yh*deksän (9)",
+            "Sivu viisi. = Page five."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-nolla",
+      "fi": "nolla",
+      "en": "zero (0)",
+      "pos": "number",
+      "syllables": "nol-la",
+      "example": {
+        "fi": "Nolla neljä nolla …",
+        "en": "Zero four zero … (a phone number)"
+      },
+      "bn": "শূন্য",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-yksi",
+      "fi": "yksi",
+      "en": "one (1)",
+      "pos": "number",
+      "syllables": "yk-si",
+      "example": {
+        "fi": "Sivu yksi.",
+        "en": "Page one."
+      },
+      "bn": "এক",
+      "spoken": "yks",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-kaksi",
+      "fi": "kaksi",
+      "en": "two (2)",
+      "pos": "number",
+      "syllables": "kak-si",
+      "example": {
+        "fi": "Sivu kaksi.",
+        "en": "Page two."
+      },
+      "bn": "দুই",
+      "spoken": "kaks",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-kolme",
+      "fi": "kolme",
+      "en": "three (3)",
+      "pos": "number",
+      "syllables": "kol-me",
+      "example": {
+        "fi": "Sivu kolme.",
+        "en": "Page three."
+      },
+      "bn": "তিন",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-nelja",
+      "fi": "neljä",
+      "en": "four (4)",
+      "pos": "number",
+      "syllables": "nel-jä",
+      "example": {
+        "fi": "Sivu neljä.",
+        "en": "Page four."
+      },
+      "bn": "চার",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-viisi",
+      "fi": "viisi",
+      "en": "five (5)",
+      "pos": "number",
+      "syllables": "vii-si",
+      "example": {
+        "fi": "Sivu viisi.",
+        "en": "Page five."
+      },
+      "bn": "পাঁচ",
+      "spoken": "viis",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-kuusi",
+      "fi": "kuusi",
+      "en": "six (6)",
+      "pos": "number",
+      "syllables": "kuu-si",
+      "example": {
+        "fi": "Sivu kuusi.",
+        "en": "Page six."
+      },
+      "bn": "ছয়",
+      "spoken": "kuus",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-seitseman",
+      "fi": "seitsemän",
+      "en": "seven (7)",
+      "pos": "number",
+      "syllables": "seit-se-män",
+      "example": {
+        "fi": "Sivu seitsemän.",
+        "en": "Page seven."
+      },
+      "bn": "সাত",
+      "spoken": "seittemän",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-kahdeksan",
+      "fi": "kahdeksan",
+      "en": "eight (8)",
+      "pos": "number",
+      "syllables": "kah-dek-san",
+      "example": {
+        "fi": "Sivu kahdeksan.",
+        "en": "Page eight."
+      },
+      "bn": "আট",
+      "spoken": "kaheksan",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-yhdeksan",
+      "fi": "yhdeksän",
+      "en": "nine (9)",
+      "pos": "number",
+      "syllables": "yh-dek-sän",
+      "example": {
+        "fi": "Sivu yhdeksän.",
+        "en": "Page nine."
+      },
+      "bn": "নয়",
+      "spoken": "yheksän",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-kymmenen",
+      "fi": "kymmenen",
+      "en": "ten (10)",
+      "pos": "number",
+      "syllables": "kym-me-nen",
+      "example": {
+        "fi": "Sivu kymmenen.",
+        "en": "Page ten."
+      },
+      "bn": "দশ",
+      "lessonId": "k1-l4"
+    },
+    {
+      "id": "v-k1-sivu",
+      "fi": "sivu",
+      "en": "page",
+      "pos": "noun",
+      "syllables": "si-vu",
+      "illustrationId": "il-k1-book-page",
+      "example": {
+        "fi": "Sivu viisi, kiitos.",
+        "en": "Page five, please."
+      },
+      "bn": "পৃষ্ঠা",
+      "lessonId": "k1-l4"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l4-1",
+      "lessonId": "k1-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Worked example. Read the question and the answer.",
+      "hints": [
+        "yksi, kaksi, kolme …"
+      ],
+      "explanation": "Count: yksi (1), kaksi (2), kolme (3). So kolme = 3.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "question": "Which number is kolme?",
+      "options": [
+        "3",
+        "5",
+        "8"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l4-2",
+      "lessonId": "k1-l4",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Write the missing number word.",
+      "hints": [
+        "Which number comes after 2?",
+        "k _ l m e"
+      ],
+      "explanation": "1, 2, 3, 4 = yksi, kaksi, kolme, neljä.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "sentence": "yksi, kaksi, ___, neljä",
+      "translation": "1, 2, 3, 4",
+      "acceptedAnswers": [
+        "kolme"
+      ]
+    },
+    {
+      "id": "ex-k1-l4-3",
+      "lessonId": "k1-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Write the number in Finnish.",
+      "hints": [
+        "It has a long ii."
+      ],
+      "explanation": "5 = viisi (vii-si, long ii).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "kuusi",
+          "feedback": "kuusi is 6. Five is viisi."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "5",
+      "acceptedAnswers": [
+        "viisi"
+      ]
+    },
+    {
+      "id": "ex-k1-l4-4",
+      "lessonId": "k1-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-listening"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Listen. Which number do you hear?",
+      "hints": [],
+      "explanation": "neljä = 4.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "neljä",
+      "question": "Which number do you hear?",
+      "options": [
+        "4",
+        "1",
+        "0"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l4-5",
+      "lessonId": "k1-l4",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Write the missing number word.",
+      "hints": [
+        "8 starts with kah-.",
+        "kah _ _ ksan"
+      ],
+      "explanation": "6, 7, 8, 9 = kuusi, seitsemän, kahdeksan, yhdeksän.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "kaksi",
+          "feedback": "kaksi is 2. Here we need 8: kahdeksan."
+        }
+      ],
+      "sentence": "kuusi, seitsemän, ___, yhdeksän",
+      "translation": "6, 7, 8, 9",
+      "acceptedAnswers": [
+        "kahdeksan"
+      ]
+    },
+    {
+      "id": "ex-k1-l4-6",
+      "lessonId": "k1-l4",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-dictation"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Listen and write the number (as a word or a digit).",
+      "hints": [
+        "Listen to the start: kak- or kah-?"
+      ],
+      "explanation": "kahdeksan = 8. It starts with kah-.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "kaksi",
+          "feedback": "kaksi is 2 (kak-). You heard kah-: kahdeksan (8)."
+        },
+        {
+          "match": "2",
+          "feedback": "2 is kaksi (kak-). You heard kah-: kahdeksan (8)."
+        }
+      ],
+      "audioFi": "kahdeksan",
+      "acceptedAnswers": [
+        "kahdeksan",
+        "8"
+      ],
+      "translation": "eight"
+    },
+    {
+      "id": "ex-k1-l4-7",
+      "lessonId": "k1-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-listening"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Listen. Which number do you hear?",
+      "hints": [],
+      "explanation": "yhdeksän = 9. yksi (1) is short: yk-si.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "yhdeksän",
+      "question": "Which number do you hear?",
+      "options": [
+        "1",
+        "9",
+        "10"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-l4-8",
+      "lessonId": "k1-l4",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Count the cups. Write the number in Finnish.",
+      "hints": [
+        "Count them one by one: yksi, kaksi, …"
+      ],
+      "explanation": "2 = kaksi, 4 = neljä, 8 = kahdeksan.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "items": [
+        {
+          "illustrationId": "il-k1-cups-2",
+          "answer": "kaksi"
+        },
+        {
+          "illustrationId": "il-k1-cups-4",
+          "answer": "neljä"
+        },
+        {
+          "illustrationId": "il-k1-cups-8",
+          "answer": "kahdeksan"
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l4-9",
+      "lessonId": "k1-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "sivu = page, kymmenen = 10.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Sivu kymmenen.",
+      "acceptedAnswers": [
+        "Page ten.",
+        "Page 10.",
+        "Page ten",
+        "Page 10"
+      ]
+    },
+    {
+      "id": "ex-k1-l4-10",
+      "lessonId": "k1-l4",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-dictation"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Listen to the start of a phone number. Write the digits.",
+      "hints": [],
+      "explanation": "nolla neljä nolla = 0 4 0.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "nolla neljä nolla",
+      "acceptedAnswers": [
+        "040",
+        "0 4 0",
+        "0-4-0",
+        "nolla neljä nolla"
+      ],
+      "translation": "0 4 0"
+    },
+    {
+      "id": "ex-k1-l4-11",
+      "lessonId": "k1-l4",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Sara says her phone number. Listen first, then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "nolla viisi nolla = 050 · kolme kuusi kaksi = 362 · yhdeksän seitsemän kahdeksan yksi = 9781.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Minun numeroni on nolla viisi nolla …",
+          "en": "My number is 0 5 0 …",
+          "speaker": "Sara",
+          "note": "numeroni = my number (like nimeni)"
+        },
+        {
+          "fi": "… kolme kuusi kaksi …",
+          "en": "… 3 6 2 …",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "… yhdeksän seitsemän kahdeksan yksi.",
+          "en": "… 9 7 8 1.",
+          "speaker": "Sara"
+        }
+      ],
+      "questions": [
+        {
+          "q": "The first three digits are:",
+          "options": [
+            "040",
+            "050",
+            "060"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "The next three digits are:",
+          "options": [
+            "362",
+            "326",
+            "862"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "The last four digits are:",
+          "options": [
+            "9781",
+            "9787",
+            "1789"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l4-12",
+      "lessonId": "k1-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Spoken Finnish. Listen. Which number is it?",
+      "hints": [],
+      "explanation": "kaheksan is a spoken form of kahdeksan (8).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "kaheksan",
+      "question": "Which number do you hear (spoken form)?",
+      "options": [
+        "2",
+        "8",
+        "9"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-l4-13",
+      "lessonId": "k1-l4",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Write the numbers 0–10 in Finnish with your Pencil. Check the dots in neljä, seitsemän and yhdeksän.",
+      "hints": [],
+      "explanation": "Compare each word with the model. Long sounds and dots matter.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "nolla, yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen",
+      "rubric": [
+        "I wrote all 11 numbers.",
+        "I wrote ä with two dots (neljä, seitsemän, yhdeksän).",
+        "I wrote the double letters (viisi, kuusi, kymmenen)."
+      ],
+      "height": 240
+    },
+    {
+      "id": "ex-k1-l4-14",
+      "lessonId": "k1-l4",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Read this example phone number out loud, digit by digit: 040 615 2738.",
+      "hints": [],
+      "explanation": "Phone numbers are read digit by digit, in small groups.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mikä sinun numerosi on?",
+      "questionEn": "What is your number? (Read the example number: 040 615 2738.)",
+      "modelAnswers": [
+        "Minun numeroni on nolla neljä nolla, kuusi yksi viisi, kaksi seitsemän kolme kahdeksan."
+      ],
+      "rubric": [
+        "I said every digit.",
+        "I said kaksi (2) and kahdeksan (8) clearly.",
+        "I did not stop for long."
+      ]
+    },
+    {
+      "id": "ex-k1-l4-15",
+      "lessonId": "k1-l4",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Fluency: count out loud, fast. Then count back from 10 to 0.",
+      "hints": [],
+      "explanation": "Fast counting makes the numbers automatic.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "nolla, yksi, kaksi …",
+      "questionEn": "Count from 0 to 10, then from 10 to 0.",
+      "modelAnswers": [
+        "nolla, yksi, kaksi, kolme, neljä, viisi, kuusi, seitsemän, kahdeksan, yhdeksän, kymmenen",
+        "kymmenen, yhdeksän, kahdeksan, seitsemän, kuusi, viisi, neljä, kolme, kaksi, yksi, nolla"
+      ],
+      "rubric": [
+        "I counted 0–10 without stopping.",
+        "I counted back 10–0."
+      ]
+    },
+    {
+      "id": "ex-k1-l4-16",
+      "lessonId": "k1-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Check: write the number in Finnish.",
+      "hints": [],
+      "explanation": "7 = seitsemän (seit-se-män).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "seitseman",
+          "feedback": "Check the dots: seitsemän ends in -män."
+        },
+        {
+          "match": "seittemän",
+          "feedback": "seittemän is spoken Finnish. It’s fine in speech. For writing, use seitsemän."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "7",
+      "acceptedAnswers": [
+        "seitsemän"
+      ]
+    },
+    {
+      "id": "ex-k1-l4-17",
+      "lessonId": "k1-l4",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10",
+        "sk-dictation"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Check: listen and write the number (word or digit).",
+      "hints": [],
+      "explanation": "kymmenen = 10. Note the double m.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "kymmenen",
+      "acceptedAnswers": [
+        "kymmenen",
+        "10"
+      ],
+      "translation": "ten"
+    },
+    {
+      "id": "ex-k1-l4-18",
+      "lessonId": "k1-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-numbers-0-10"
+      ],
+      "prerequisiteIds": [
+        "k0-l3"
+      ],
+      "prompt": "Check: choose the right digit.",
+      "hints": [],
+      "explanation": "kaksi = 2. Don’t mix it up with kahdeksan (8).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which number is kaksi?",
+      "options": [
+        "2",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l4-stress-pairs",
+      "lessonId": "k1-l4",
+      "conceptIds": [
+        "c-numbers",
+        "c-stress"
+      ],
+      "title": "kaksi or kahdeksan? yksi or yhdeksän?",
+      "meaning": "*kaksi* = 2, *kahdeksan* = 8. *yksi* = 1, *yhdeksän* = 9.",
+      "why": "Finnish stress is always on the *first* syllable. The first syllable tells you the number: *KAK-si* vs *KAH-dek-san*; *YK-si* vs *YH-dek-sän*. 8 and 9 are also longer words.",
+      "wordByWord": [
+        {
+          "fi": "kak-si",
+          "en": "2",
+          "note": "short, two syllables"
+        },
+        {
+          "fi": "kah-dek-san",
+          "en": "8",
+          "note": "long, three syllables"
+        },
+        {
+          "fi": "yk-si",
+          "en": "1"
+        },
+        {
+          "fi": "yh-dek-sän",
+          "en": "9"
+        }
+      ],
+      "simpler": [
+        "Short word = small number (kaksi 2, yksi 1). Long word = big number (kahdeksan 8, yhdeksän 9).",
+        "Listen to the first sound after the vowel: k (kak-, yk-) = small; h (kah-, yh-) = big.",
+        "Clap the syllables: kak-si = 2 claps. kah-dek-san = 3 claps."
+      ],
+      "examples": [
+        {
+          "fi": "Sivu kaksi.",
+          "en": "Page two."
+        },
+        {
+          "fi": "Sivu kahdeksan.",
+          "en": "Page eight."
+        },
+        {
+          "fi": "Sivu yhdeksän.",
+          "en": "Page nine."
+        }
+      ],
+      "compare": "*kaksi* (2) vs *kahdeksan* (8): same start ka-, but kak- vs kah-. *yksi* (1) vs *yhdeksän* (9): yk- vs yh-.",
+      "practice": {
+        "question": "Which is bigger: kaksi or kahdeksan?",
+        "answer": "kahdeksan (8)"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l4-phone",
+      "lessonId": "k1-l4",
+      "conceptIds": [
+        "c-numbers"
+      ],
+      "title": "Reading a phone number",
+      "meaning": "In Finland, people read a phone number digit by digit: *nolla neljä nolla …* = 0 4 0 …",
+      "why": "It is clear and slow. You only need the numbers 0–9. Small pauses between groups help the listener.",
+      "wordByWord": [
+        {
+          "fi": "Minun numeroni on …",
+          "en": "My number is …",
+          "note": "numeroni = my number (like nimeni = my name)"
+        }
+      ],
+      "simpler": [
+        "One digit = one word. 040 = nolla neljä nolla.",
+        "Write the digits while you listen. Then check."
+      ],
+      "examples": [
+        {
+          "fi": "nolla neljä nolla",
+          "en": "0 4 0"
+        },
+        {
+          "fi": "nolla viisi nolla",
+          "en": "0 5 0"
+        }
+      ],
+      "compare": "English often says “oh” for 0. Finnish always says *nolla*.",
+      "practice": {
+        "question": "Say 050 in Finnish.",
+        "answer": "nolla viisi nolla"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l4-spoken-numbers",
+      "lessonId": "k1-l4",
+      "conceptIds": [
+        "c-spoken",
+        "c-numbers"
+      ],
+      "title": "Spoken numbers: yks, kaks …",
+      "meaning": "In speech many numbers are shorter: *yks* (1), *kaks* (2), *viis* (5), *kuus* (6), *seittemän* (7), *kaheksan* (8), *yheksän* (9).",
+      "why": "Spoken Finnish often drops the last -i, or a sound in the middle. These forms are common in everyday speech; usage varies by region. Learn to hear them. Write the standard forms.",
+      "simpler": [
+        "Spoken numbers lose a little piece at the end: yksi → yks.",
+        "If a number sounds “cut short”, think of the full word: kaks → kaksi."
+      ],
+      "examples": [
+        {
+          "fi": "yksi",
+          "en": "1",
+          "spoken": "yks"
+        },
+        {
+          "fi": "kaksi",
+          "en": "2",
+          "spoken": "kaks"
+        },
+        {
+          "fi": "kahdeksan",
+          "en": "8",
+          "spoken": "kaheksan"
+        }
+      ],
+      "compare": "Standard *kaksi* vs spoken *kaks*: same number (2). Write *kaksi*.",
+      "practice": {
+        "question": "What number is “viis”?",
+        "answer": "5 (viisi)"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l4-sivu",
+      "lessonId": "k1-l4",
+      "conceptIds": [
+        "c-numbers"
+      ],
+      "title": "Sivu viisi.",
+      "meaning": "*Sivu viisi.* = Page five. Teachers say this in class.",
+      "why": "Finnish puts the word *sivu* (page) first and the number after it, like English “page five”.",
+      "wordByWord": [
+        {
+          "fi": "Sivu",
+          "en": "page"
+        },
+        {
+          "fi": "viisi",
+          "en": "five"
+        }
+      ],
+      "simpler": [
+        "sivu = page. Listen for the number after it.",
+        "Open your book when you hear *sivu*."
+      ],
+      "examples": [
+        {
+          "fi": "Sivu viisi.",
+          "en": "Page five."
+        },
+        {
+          "fi": "Sivu kymmenen.",
+          "en": "Page ten."
+        }
+      ],
+      "compare": "If you don’t hear the number, say: *Vielä kerran, kiitos.* (Once more, please.)",
+      "practice": {
+        "question": "Laura says: Sivu kuusi. Which page?",
+        "answer": "6"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Count 0–10 out loud every day this week. Read your own phone number in Finnish."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

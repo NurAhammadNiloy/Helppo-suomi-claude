@@ -1,0 +1,1056 @@
+{
+  "id": "k0-test",
+  "unitId": "k0",
+  "order": 8,
+  "kind": "test",
+  "titleFi": "K0-koe",
+  "titleEn": "Unit test: K0",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k0-rev"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-test",
+      "canDo": "I can show the K0 skills without help: phrases, sounds, pronouns, noun vs verb and the two sentence frames."
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-test-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b1",
+          "type": "heading",
+          "text": "K0-koe — Unit test K0",
+          "level": 1
+        },
+        {
+          "id": "k0-test-b2",
+          "type": "paragraph",
+          "text": "This test checks unit K0. It takes about 15–20 minutes."
+        },
+        {
+          "id": "k0-test-b3",
+          "type": "summary",
+          "title": "How the test works",
+          "items": [
+            "No hints, no answers and no teacher help until you submit.",
+            "Listening: the audio plays first. The text is shown only after you submit.",
+            "Parts: listening (10), reading (4), dictation (5), writing phrases and sentences (7), handwriting (1), speaking (1).",
+            "Handwriting and speaking are self-assessed after you submit. They are scored separately from the automatic items.",
+            "After the test you see corrections and get new practice for anything you missed."
+          ]
+        },
+        {
+          "id": "k0-test-b4",
+          "type": "heading",
+          "text": "Part 1: Listening — short or long?",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b5",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-1"
+        },
+        {
+          "id": "k0-test-b6",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-2"
+        },
+        {
+          "id": "k0-test-b7",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-3"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b8",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-4"
+        },
+        {
+          "id": "k0-test-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-5"
+        },
+        {
+          "id": "k0-test-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-6"
+        },
+        {
+          "id": "k0-test-b11",
+          "type": "heading",
+          "text": "Part 2: Listening — what does it mean?",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-7"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-8"
+        },
+        {
+          "id": "k0-test-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-9"
+        },
+        {
+          "id": "k0-test-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-10"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b16",
+          "type": "heading",
+          "text": "Part 3: Reading — noun or verb?",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-11"
+        },
+        {
+          "id": "k0-test-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-12"
+        },
+        {
+          "id": "k0-test-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-13"
+        },
+        {
+          "id": "k0-test-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-14"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b21",
+          "type": "heading",
+          "text": "Part 4: Dictation",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-15"
+        },
+        {
+          "id": "k0-test-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-16"
+        },
+        {
+          "id": "k0-test-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-17"
+        },
+        {
+          "id": "k0-test-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-18"
+        },
+        {
+          "id": "k0-test-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-19"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1850,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b27",
+          "type": "heading",
+          "text": "Part 5: Writing",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-20"
+        },
+        {
+          "id": "k0-test-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-21"
+        },
+        {
+          "id": "k0-test-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-22"
+        },
+        {
+          "id": "k0-test-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-23"
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-test-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-24"
+        },
+        {
+          "id": "k0-test-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-25"
+        },
+        {
+          "id": "k0-test-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-26"
+        },
+        {
+          "id": "k0-test-b35",
+          "type": "heading",
+          "text": "Part 6: Handwriting and speaking",
+          "level": 2
+        },
+        {
+          "id": "k0-test-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-27"
+        },
+        {
+          "id": "k0-test-b37",
+          "type": "exercise",
+          "exerciseId": "ex-k0-test-28"
+        }
+      ]
+    }
+  ],
+  "vocab": [],
+  "exercises": [
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-1",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tulli",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 2,
+      "explanation": "tulli (customs): long ll.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-2",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tuli",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 0,
+      "explanation": "tuli (fire): all short.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "kissa",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "kisa",
+        "kissa"
+      ],
+      "correctIndex": 1,
+      "explanation": "kissa (cat): long ss.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "kisa",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "kisa",
+        "kissa"
+      ],
+      "correctIndex": 0,
+      "explanation": "kisa (race): short s.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "matto",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "mato",
+        "matto"
+      ],
+      "correctIndex": 1,
+      "explanation": "matto (rug): long tt.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-6",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tuuli",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 1,
+      "explanation": "tuuli (wind): long uu.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-7",
+      "kind": "choice",
+      "skillIds": [
+        "sk-survival-phrases",
+        "sk-listening"
+      ],
+      "audioFi": "Anteeksi.",
+      "prompt": "Listen. What does it mean?",
+      "question": "What does the phrase mean?",
+      "options": [
+        "Sorry. / Excuse me.",
+        "Thank you.",
+        "Slowly."
+      ],
+      "correctIndex": 0,
+      "explanation": "Anteeksi = sorry / excuse me.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-8",
+      "kind": "choice",
+      "skillIds": [
+        "sk-survival-phrases",
+        "sk-listening"
+      ],
+      "audioFi": "En ymmärrä.",
+      "prompt": "Listen. What does it mean?",
+      "question": "What does the phrase mean?",
+      "options": [
+        "I am a student.",
+        "I don't understand.",
+        "Once more."
+      ],
+      "correctIndex": 1,
+      "explanation": "En ymmärrä = I don't understand.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-9",
+      "kind": "choice",
+      "skillIds": [
+        "sk-survival-phrases",
+        "sk-listening"
+      ],
+      "audioFi": "Vielä kerran, kiitos.",
+      "prompt": "Listen. What does it mean?",
+      "question": "What does the phrase mean?",
+      "options": [
+        "Slowly, please.",
+        "Thank you very much.",
+        "Once more, please."
+      ],
+      "correctIndex": 2,
+      "explanation": "Vielä kerran, kiitos = once more, please.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-10",
+      "kind": "choice",
+      "skillIds": [
+        "sk-greetings",
+        "sk-listening"
+      ],
+      "audioFi": "Moi!",
+      "prompt": "Listen. What does it mean?",
+      "question": "What does the phrase mean?",
+      "options": [
+        "Hi!",
+        "Sorry!",
+        "Thanks!"
+      ],
+      "correctIndex": 0,
+      "explanation": "Moi = hi.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-11",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Read the word. Is it a noun (person or thing) or a verb (action)?",
+      "question": "opettaja",
+      "options": [
+        "noun (person or thing)",
+        "verb (action)"
+      ],
+      "correctIndex": 0,
+      "explanation": "opettaja = teacher: a person, noun.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-12",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Read the word. Is it a noun (person or thing) or a verb (action)?",
+      "question": "opiskelen",
+      "options": [
+        "noun (person or thing)",
+        "verb (action)"
+      ],
+      "correctIndex": 1,
+      "explanation": "opiskelen = I study: action, verb.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-13",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Read the word. Is it a noun (person or thing) or a verb (action)?",
+      "question": "kynä",
+      "options": [
+        "noun (person or thing)",
+        "verb (action)"
+      ],
+      "correctIndex": 0,
+      "explanation": "kynä = pen: a thing, noun.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-14",
+      "kind": "choice",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prompt": "Read the word. Is it a noun (person or thing) or a verb (action)?",
+      "question": "opiskella",
+      "options": [
+        "noun (person or thing)",
+        "verb (action)"
+      ],
+      "correctIndex": 1,
+      "explanation": "opiskella = to study: action, verb (dictionary form).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-15",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "äiti",
+      "translation": "mother",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "äiti"
+      ],
+      "explanation": "äiti: starts with ä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-16",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "pöytä",
+      "translation": "table",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "pöytä"
+      ],
+      "explanation": "pöytä: ö, y, ä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-17",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-letters"
+      ],
+      "audioFi": "yö",
+      "translation": "night",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "yö"
+      ],
+      "explanation": "yö: y + ö.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-18",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-sound-length"
+      ],
+      "audioFi": "kissa",
+      "translation": "cat",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "kissa"
+      ],
+      "explanation": "kissa: long ss.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-19",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-sound-length"
+      ],
+      "audioFi": "tuuli",
+      "translation": "wind",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "tuuli"
+      ],
+      "explanation": "tuuli: long uu.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-20",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "en-fi",
+      "source": "Situation: you do not understand what the shop worker says. Tell them in Finnish.",
+      "prompt": "Write the Finnish phrase for this situation.",
+      "acceptedAnswers": [
+        "En ymmärrä.",
+        "Anteeksi, en ymmärrä.",
+        "Minä en ymmärrä.",
+        "Anteeksi, minä en ymmärrä."
+      ],
+      "explanation": "En ymmärrä = I don't understand.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-21",
+      "kind": "translate",
+      "skillIds": [
+        "sk-greetings"
+      ],
+      "direction": "en-fi",
+      "source": "Situation: a classmate gives you a pen. Thank them.",
+      "prompt": "Write the Finnish word for this situation.",
+      "acceptedAnswers": [
+        "Kiitos.",
+        "Kiitos!"
+      ],
+      "explanation": "Kiitos = thank you.",
+      "mistakes": [
+        {
+          "match": "Kiitti",
+          "feedback": "Kiitti is spoken Finnish, fine in speech. In writing use Kiitos."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-22",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "en-fi",
+      "source": "Situation: you did not hear the teacher. Ask her to say it once more, politely.",
+      "prompt": "Write the Finnish phrase for this situation.",
+      "acceptedAnswers": [
+        "Vielä kerran, kiitos.",
+        "Anteeksi, vielä kerran, kiitos."
+      ],
+      "explanation": "Vielä kerran, kiitos = once more, please.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-23",
+      "kind": "translate",
+      "skillIds": [
+        "sk-sentence-frames",
+        "sk-noun-verb"
+      ],
+      "direction": "en-fi",
+      "source": "I am a student.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Minä olen opiskelija.",
+        "Olen opiskelija."
+      ],
+      "explanation": "olen + noun: Minä olen opiskelija.",
+      "mistakes": [
+        {
+          "match": "Minä olen opiskelen",
+          "feedback": "opiskelen is an action. After olen use the person: opiskelija."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-24",
+      "kind": "translate",
+      "skillIds": [
+        "sk-sentence-frames",
+        "sk-stem-ending"
+      ],
+      "direction": "en-fi",
+      "source": "I study Finnish.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Minä opiskelen suomea.",
+        "Opiskelen suomea."
+      ],
+      "explanation": "opiskele + n: Minä opiskelen suomea.",
+      "mistakes": [
+        {
+          "match": "Minä olen opiskelen suomea",
+          "feedback": "Remove olen: opiskelen is already the verb."
+        },
+        {
+          "match": "Minä opiskelija suomea",
+          "feedback": "opiskelija is a person. Use the verb opiskelen."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-25",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "she",
+      "prompt": "Write the Finnish pronoun.",
+      "acceptedAnswers": [
+        "hän"
+      ],
+      "explanation": "she (and he) = hän.",
+      "mistakes": [
+        {
+          "match": "he",
+          "feedback": "Finnish he = they. She = hän."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-26",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "we",
+      "prompt": "Write the Finnish pronoun.",
+      "acceptedAnswers": [
+        "me"
+      ],
+      "explanation": "we = me.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-27",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-sentence-frames"
+      ],
+      "height": 200,
+      "prompt": "Write with your Pencil: two true sentences about yourself (Minä olen … / Minä opiskelen …) and the words äiti, pöytä, kissa.",
+      "modelAnswer": "Minä olen opiskelija.\nMinä opiskelen suomea.\näiti  pöytä  kissa",
+      "rubric": [
+        "Two correct sentence frames.",
+        "Dots on ä and ö are clear.",
+        "Double ss in kissa."
+      ],
+      "explanation": "Self-assessed after you submit. Compare with the model.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-test",
+      "prerequisiteIds": [
+        "k0-rev"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": false,
+      "examEligible": true,
+      "id": "ex-k0-test-28",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-survival-phrases",
+        "sk-olla-mina"
+      ],
+      "prompt": "Record your answer: greet Laura, say your name, then tell her you do not understand and ask her to speak slowly.",
+      "questionFi": "Hei! Minä olen Laura. Tervetuloa kurssille!",
+      "questionEn": "Hi! I am Laura. Welcome to the course!",
+      "modelAnswers": [
+        "Hei! Minä olen Rahim. Anteeksi, en ymmärrä. Hitaasti, kiitos."
+      ],
+      "rubric": [
+        "Understandable.",
+        "Greeting + Minä olen + name.",
+        "En ymmärrä + Hitaasti, kiitos."
+      ],
+      "explanation": "Self-assessed after you submit, against the model.",
+      "grading": "self-assessed"
+    }
+  ],
+  "help": [],
+  "practiseNext": [
+    "After the test: look at the corrections, then practise the skills you missed. The review queue gives you new examples of the same skill."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

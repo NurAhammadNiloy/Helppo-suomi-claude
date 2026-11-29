@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" role="img">
+<rect width="300" height="220" fill="#cfe3f1"/>
+<rect x="0" y="190" width="300" height="30" fill="#9cbf8a" />
+<path d="M70 190 Q80 120 120 70" fill="none" stroke="#7a5a3c" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="140" cy="70" rx="50" ry="30" fill="#5f8f6e" transform="rotate(20 140 70)"/>
+<path d="M190 160 Q194 130 214 110" fill="none" stroke="#7a5a3c" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="228" cy="104" rx="30" ry="18" fill="#3f6b52" transform="rotate(25 228 104)"/>
+<path d="M20 60 Q60 40 90 60 T150 60" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<path d="M10 120 Q60 100 110 120 T200 118 Q230 110 220 96" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<path d="M60 160 Q110 145 150 160 T250 150" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="250" cy="60" rx="8" ry="4" fill="#5f8f6e" transform="rotate(30 250 60)"/>
+<ellipse cx="272" cy="90" rx="8" ry="4" fill="#5f8f6e" transform="rotate(-20 272 90)"/>
+<ellipse cx="262" cy="140" rx="8" ry="4" fill="#5f8f6e" transform="rotate(50 262 140)"/>
+</svg>

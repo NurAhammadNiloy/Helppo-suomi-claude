@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+<rect width="400" height="260" fill="#eef3f7"/>
+<rect x="0" y="236" width="400" height="24" fill="#dfe5ea" /><polyline points="44,185 43,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="60,185 61,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="35,139 30,162 28,181" fill="none" stroke="#6e7b55" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="28" cy="181" r="4.84" fill="#c8946c" />
+<polyline points="69,139 74,162 76,181" fill="none" stroke="#6e7b55" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="76" cy="181" r="4.84" fill="#c8946c" />
+<rect x="33" y="132" width="39" height="56" rx="12" fill="#6e7b55"/>
+<rect x="26" y="85" width="53" height="155" rx="16" fill="none" stroke="#e0893a" stroke-width="4" stroke-dasharray="7 4"/>
+<rect x="48" y="127" width="9" height="7" fill="#c8946c" />
+<circle cx="52" cy="115" r="14.96" fill="#c8946c" />
+<path d="M37 115 Q52 90 67 115 Q52 106 37 115Z" fill="#a9a9a9" />
+<circle cx="49" cy="113" r="1.584" fill="#2b2b33" />
+<circle cx="60" cy="113" r="1.584" fill="#2b2b33" />
+<polyline points="49,121 55,123 60,121" fill="none" stroke="#2b2b33" stroke-width="1.584" stroke-linecap="round" stroke-linejoin="round" /><polyline points="102,185 101,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="118,185 119,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="93,139 87,162 106,150" fill="none" stroke="#1f3a5f" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="106" cy="150" r="4.84" fill="#8d5a3b" />
+<polyline points="127,139 132,162 134,181" fill="none" stroke="#1f3a5f" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="134" cy="181" r="4.84" fill="#8d5a3b" />
+<rect x="91" y="132" width="39" height="56" rx="12" fill="#1f3a5f"/>
+<rect x="84" y="85" width="53" height="155" rx="16" fill="none" stroke="#e0893a" stroke-width="4" stroke-dasharray="7 4"/>
+<rect x="106" y="127" width="9" height="7" fill="#8d5a3b" />
+<circle cx="110" cy="115" r="14.96" fill="#8d5a3b" />
+<path d="M95 113 Q110 88 125 113 Q114 104 95 113Z" fill="#2b2420" />
+<circle cx="107" cy="113" r="1.584" fill="#2b2b33" />
+<circle cx="118" cy="113" r="1.584" fill="#2b2b33" />
+<polyline points="107,121 113,123 118,121" fill="none" stroke="#2b2b33" stroke-width="1.584" stroke-linecap="round" stroke-linejoin="round" /><polyline points="262,185 261,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="278,185 279,234" fill="none" stroke="#3a4150" stroke-width="10.56" stroke-linecap="round" stroke-linejoin="round" />
+<polyline points="253,139 248,162 246,181" fill="none" stroke="#5f8f6e" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="246" cy="181" r="4.84" fill="#f1c7a1" />
+<polyline points="287,139 292,162 294,181" fill="none" stroke="#5f8f6e" stroke-width="9.68" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="294" cy="181" r="4.84" fill="#f1c7a1" />
+<rect x="251" y="132" width="39" height="56" rx="12" fill="#5f8f6e"/>
+<rect x="266" y="127" width="9" height="7" fill="#f1c7a1" />
+<path d="M253 111 Q270 85 287 111 L288 137 L252 137Z" fill="#d9b26a" />
+<circle cx="270" cy="115" r="14.96" fill="#f1c7a1" />
+<path d="M255 113 Q270 88 285 113 Q274 104 255 113Z" fill="#d9b26a" />
+<circle cx="262" cy="113" r="1.584" fill="#2b2b33" />
+<circle cx="273" cy="113" r="1.584" fill="#2b2b33" />
+<polyline points="262,121 267,123 273,121" fill="none" stroke="#2b2b33" stroke-width="1.584" stroke-linecap="round" stroke-linejoin="round" /><path d="M98 30 h34 a8 8 0 0 1 8 8 v12 a8 8 0 0 1 -8 8 h-20 l-8 8 v-8 h-6 a8 8 0 0 1 -8 -8 v-12 a8 8 0 0 1 8 -8z" fill="#ffffff" stroke="#1f3a5f" stroke-width="2"/><circle cx="108" cy="44" r="2.5" fill="#1f3a5f" /><circle cx="116" cy="44" r="2.5" fill="#1f3a5f" /><circle cx="124" cy="44" r="2.5" fill="#1f3a5f" />
+</svg>

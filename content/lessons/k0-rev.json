@@ -1,0 +1,945 @@
+{
+  "id": "k0-rev",
+  "unitId": "k0",
+  "order": 7,
+  "kind": "review",
+  "titleFi": "Kertaus",
+  "titleEn": "Review: unit K0",
+  "revision": 1,
+  "minutes": 12,
+  "prerequisiteIds": [
+    "k0-l3",
+    "k0-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-review",
+      "canDo": "I can use all K0 phrases, sounds, pronouns and the two sentence frames without looking at the lessons."
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-rev-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-rev-b1",
+          "type": "heading",
+          "text": "Kertaus — Review: unit K0",
+          "level": 1
+        },
+        {
+          "id": "k0-rev-b2",
+          "type": "goals",
+          "items": [
+            "Use everything from K0 without looking back.",
+            "Answer quickly in the fluency round."
+          ]
+        },
+        {
+          "id": "k0-rev-b3",
+          "type": "callout",
+          "variant": "tip",
+          "title": "How to review",
+          "text": "Answer first, then check. Do not reread the lessons first: trying to remember is what makes words stick."
+        },
+        {
+          "id": "k0-rev-b4",
+          "type": "heading",
+          "text": "Fluency round",
+          "level": 2
+        },
+        {
+          "id": "k0-rev-b5",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-1"
+        },
+        {
+          "id": "k0-rev-b6",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-2"
+        },
+        {
+          "id": "k0-rev-b7",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-3"
+        },
+        {
+          "id": "k0-rev-b8",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-4"
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-rev-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-5"
+        },
+        {
+          "id": "k0-rev-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-6"
+        },
+        {
+          "id": "k0-rev-b11",
+          "type": "heading",
+          "text": "Both directions",
+          "level": 2
+        },
+        {
+          "id": "k0-rev-b12",
+          "type": "example",
+          "title": "The two sentence frames",
+          "helpIds": [
+            "h-k0-rev-frames"
+          ],
+          "items": [
+            {
+              "fi": "Minä {ole|n} opiskelija.",
+              "en": "I am a student.",
+              "note": "what I am"
+            },
+            {
+              "fi": "Minä {opiskele|n} suomea.",
+              "en": "I study Finnish.",
+              "note": "what I do"
+            }
+          ]
+        },
+        {
+          "id": "k0-rev-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-7"
+        },
+        {
+          "id": "k0-rev-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-8"
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-rev-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-9"
+        },
+        {
+          "id": "k0-rev-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-10"
+        },
+        {
+          "id": "k0-rev-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-18"
+        },
+        {
+          "id": "k0-rev-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-11"
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1800,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-rev-b19",
+          "type": "heading",
+          "text": "Listening and dictation",
+          "level": 2
+        },
+        {
+          "id": "k0-rev-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-12"
+        },
+        {
+          "id": "k0-rev-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-13"
+        },
+        {
+          "id": "k0-rev-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-14"
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-rev-b23",
+          "type": "heading",
+          "text": "Speaking and writing",
+          "level": 2
+        },
+        {
+          "id": "k0-rev-b24",
+          "type": "example",
+          "title": "Role play phrases",
+          "helpIds": [
+            "h-k0-rev-roleplay"
+          ],
+          "items": [
+            {
+              "fi": "Anteeksi, en ymmärrä.",
+              "en": "Sorry, I don't understand."
+            },
+            {
+              "fi": "Hitaasti, kiitos.",
+              "en": "Slowly, please."
+            }
+          ]
+        },
+        {
+          "id": "k0-rev-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-15"
+        },
+        {
+          "id": "k0-rev-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-16"
+        },
+        {
+          "id": "k0-rev-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k0-rev-17"
+        },
+        {
+          "id": "k0-rev-b28",
+          "type": "summary",
+          "title": "K0 in one look",
+          "items": [
+            "Phrases: *Hei, Moi, Kiitos, Anteeksi, En ymmärrä, Vielä kerran, Hitaasti*.",
+            "Sounds: *ä ≠ a, ö ≠ o, y ≠ u*; double letter = long sound.",
+            "Pronouns: *minä sinä hän · me te he*.",
+            "*Minä olen opiskelija.* · *Minä opiskelen suomea.*"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [],
+  "exercises": [
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-1",
+      "kind": "choice",
+      "skillIds": [
+        "sk-greetings",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "Kiitos =",
+      "options": [
+        "thank you",
+        "sorry",
+        "hi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kiitos = thank you.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-2",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "hän =",
+      "options": [
+        "he or she",
+        "they",
+        "you"
+      ],
+      "correctIndex": 0,
+      "explanation": "hän = he or she.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sentence-frames",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "Minä olen ___ . (student)",
+      "options": [
+        "opiskelija",
+        "opiskelen"
+      ],
+      "correctIndex": 0,
+      "explanation": "olen + noun: opiskelija.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "Listen: which word?",
+      "options": [
+        "mato",
+        "matto"
+      ],
+      "correctIndex": 1,
+      "explanation": "matto (rug): long tt.",
+      "audioFi": "matto",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "he =",
+      "options": [
+        "he",
+        "they",
+        "we"
+      ],
+      "correctIndex": 1,
+      "explanation": "Finnish he = they.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-6",
+      "kind": "choice",
+      "skillIds": [
+        "sk-vowel-letters",
+        "sk-fluency"
+      ],
+      "prompt": "Fluency round: answer as fast as you can. These are easy on purpose.",
+      "question": "Listen: which word?",
+      "options": [
+        "kyna",
+        "kynä"
+      ],
+      "correctIndex": 1,
+      "explanation": "kynä: with ä.",
+      "audioFi": "kynä",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [
+        "Sorry = anteeksi."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-7",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "en-fi",
+      "source": "Sorry, I don't understand.",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "Anteeksi, en ymmärrä.",
+        "Anteeksi, minä en ymmärrä."
+      ],
+      "explanation": "Anteeksi, en ymmärrä.",
+      "mistakes": [
+        {
+          "match": "Anteeksi en ymarra",
+          "feedback": "Right words. Add the dots and double letters: ymmärrä."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-8",
+      "kind": "translate",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "direction": "fi-en",
+      "source": "Hitaasti, kiitos.",
+      "prompt": "What does it mean? Write it in English.",
+      "acceptedAnswers": [
+        "Slowly, please",
+        "Slowly please",
+        "Slower, please",
+        "Please speak slowly",
+        "Speak slowly, please",
+        "Slowly, thank you",
+        "Please, slowly",
+        "Slow down, please",
+        "Please slow down",
+        "More slowly, please",
+        "Please speak more slowly",
+        "Speak more slowly, please"
+      ],
+      "explanation": "Hitaasti = slowly; kiitos at the end of a request = please.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-9",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "they (people)",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "he"
+      ],
+      "explanation": "they = he.",
+      "mistakes": [
+        {
+          "match": "hän",
+          "feedback": "hän is one person. They = he."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [
+        "stem opiskele- + I-ending"
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-10",
+      "kind": "ending",
+      "skillIds": [
+        "sk-stem-ending"
+      ],
+      "base": "opiskella",
+      "cue": "minä",
+      "sentence": "Minä ___ suomea.",
+      "prompt": "Write the verb for “minä”.",
+      "acceptedAnswers": [
+        "opiskelen"
+      ],
+      "explanation": "opiskele + n = opiskelen.",
+      "mistakes": [
+        {
+          "match": "opiskelija",
+          "feedback": "opiskelija is a person. For “I study”: opiskelen."
+        },
+        {
+          "match": "opiskella",
+          "feedback": "That is the dictionary form. For minä: opiskelen."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-11",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-vocab-k0-l2",
+        "sk-vocab-k0-l3",
+        "sk-noun-verb"
+      ],
+      "prompt": "Mixed words: write the Finnish word for each picture.",
+      "items": [
+        {
+          "illustrationId": "il-k0-kissa",
+          "answer": "kissa"
+        },
+        {
+          "illustrationId": "il-k0-metsa",
+          "answer": "metsä"
+        },
+        {
+          "illustrationId": "il-k0-poyta",
+          "answer": "pöytä"
+        },
+        {
+          "illustrationId": "il-k0-tuuli",
+          "answer": "tuuli"
+        },
+        {
+          "illustrationId": "il-k0-teacher-board",
+          "answer": "opettaja"
+        },
+        {
+          "illustrationId": "il-k0-kyna",
+          "answer": "kynä"
+        }
+      ],
+      "explanation": "cat = kissa, forest = metsä, table = pöytä, wind = tuuli, teacher = opettaja, pen = kynä.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-12",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-survival-phrases",
+        "sk-sentence-frames"
+      ],
+      "prompt": "Listen to the whole conversation first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Laura",
+          "fi": "Hei! Minä olen Laura. Minä olen opettaja.",
+          "en": "Hi! I am Laura. I am a teacher."
+        },
+        {
+          "speaker": "Rahim",
+          "fi": "Anteeksi, en ymmärrä. Hitaasti, kiitos.",
+          "en": "Sorry, I don't understand. Slowly, please."
+        },
+        {
+          "speaker": "Laura",
+          "fi": "Minä olen opettaja.",
+          "en": "I am a teacher."
+        },
+        {
+          "speaker": "Rahim",
+          "fi": "Kiitos! Minä olen Rahim. Minä olen opiskelija.",
+          "en": "Thanks! I am Rahim. I am a student."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the teacher?",
+          "options": [
+            "Laura",
+            "Rahim"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does Rahim ask for?",
+          "options": [
+            "slower speech",
+            "a pen",
+            "her name again"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Who is the student?",
+          "options": [
+            "Laura",
+            "Rahim"
+          ],
+          "correctIndex": 1
+        }
+      ],
+      "explanation": "Laura: Minä olen opettaja. Rahim: Hitaasti, kiitos … Minä olen opiskelija.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-13",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-survival-phrases"
+      ],
+      "audioFi": "Vielä kerran, kiitos.",
+      "translation": "Once more, please.",
+      "prompt": "Listen and write the whole phrase.",
+      "acceptedAnswers": [
+        "Vielä kerran, kiitos."
+      ],
+      "explanation": "Vielä kerran, kiitos: vie-lä (ä), ker-ran (rr), kii-tos (ii).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-14",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-sentence-frames"
+      ],
+      "audioFi": "Minä opiskelen suomea.",
+      "translation": "I study Finnish.",
+      "prompt": "Listen and write the sentence.",
+      "acceptedAnswers": [
+        "Minä opiskelen suomea."
+      ],
+      "explanation": "Minä opiskelen suomea.",
+      "mistakes": [
+        {
+          "match": "Minä opiskelija suomea",
+          "feedback": "Listen to the end of the verb: opiskele-n. Minä opiskelen suomea."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-15",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-survival-phrases"
+      ],
+      "prompt": "Role play: the teacher speaks too fast. Answer out loud with two survival phrases. Record and listen back.",
+      "questionFi": "Tervetuloa kurssille!",
+      "questionEn": "The teacher says something fast that you do not understand.",
+      "modelAnswers": [
+        "Anteeksi, en ymmärrä. Hitaasti, kiitos.",
+        "Anteeksi, en ymmärrä. Vielä kerran, kiitos."
+      ],
+      "rubric": [
+        "Understandable.",
+        "I used two survival phrases.",
+        "I did not read the answer."
+      ],
+      "explanation": "Sorry + I don't understand + slowly/again, please.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-16",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-olla-mina",
+        "sk-sentence-frames"
+      ],
+      "prompt": "Laura greets you. Answer with three sentences: greeting + name, what you are, what you study. Try without looking at a model.",
+      "questionFi": "Hei! Minä olen Laura.",
+      "questionEn": "Hi! I am Laura.",
+      "modelAnswers": [
+        "Hei! Minä olen Rahim. Minä olen opiskelija. Minä opiskelen suomea."
+      ],
+      "rubric": [
+        "Understandable.",
+        "olen + opiskelija; opiskelen + suomea.",
+        "Three complete sentences."
+      ],
+      "explanation": "Use your own name.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-rev-17",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-sentence-frames"
+      ],
+      "height": 220,
+      "prompt": "Personal writing: write 3 sentences about yourself with your Pencil. Use: a greeting, Minä olen + name, Minä olen + opiskelija (or another person-word you know), Minä opiskelen suomea.",
+      "modelAnswer": "Hei! Minä olen Rahim.\nMinä olen opiskelija.\nMinä opiskelen suomea.",
+      "rubric": [
+        "Three sentences that are true for me.",
+        "Dots on ä and double letters are correct.",
+        "olen and opiskelen are never together."
+      ],
+      "explanation": "Compare with the model. Your name will be different.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-rev",
+      "prerequisiteIds": [
+        "k0-l3",
+        "k0-l5"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-rev-18",
+      "kind": "word-order",
+      "skillIds": [
+        "sk-survival-phrases"
+      ],
+      "prompt": "Put the words in order.",
+      "words": [
+        "Anteeksi,",
+        "en",
+        "ymmärrä."
+      ],
+      "acceptedAnswers": [
+        "Anteeksi, en ymmärrä."
+      ],
+      "translation": "Sorry, I don't understand.",
+      "explanation": "Anteeksi (sorry) + en ymmärrä (I don't understand).",
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-rev",
+      "conceptIds": [
+        "c-survival-phrases"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-rev-roleplay",
+      "title": "Role play: the teacher speaks too fast",
+      "meaning": "In this role play you answer a teacher who speaks too fast. You use the survival phrases from lesson 1.",
+      "why": "Real Finnish is often fast. The best skill at the start is to stop the speaker politely and ask for help.",
+      "wordByWord": [
+        {
+          "fi": "Anteeksi",
+          "en": "sorry"
+        },
+        {
+          "fi": "en ymmärrä",
+          "en": "I don't understand"
+        },
+        {
+          "fi": "hitaasti",
+          "en": "slowly"
+        },
+        {
+          "fi": "kiitos",
+          "en": "please / thanks"
+        }
+      ],
+      "simpler": [
+        "Three steps: say sorry, say you do not understand, ask for slow or again.",
+        "You are the boss of the speed: Hitaasti = slow down, Vielä kerran = replay."
+      ],
+      "examples": [
+        {
+          "fi": "Anteeksi, en ymmärrä. Hitaasti, kiitos.",
+          "en": "Sorry, I don't understand. Slowly, please."
+        },
+        {
+          "fi": "Vielä kerran, kiitos.",
+          "en": "Once more, please."
+        }
+      ],
+      "compare": "*Hitaasti, kiitos* (slower) vs *Vielä kerran, kiitos* (again).",
+      "practice": {
+        "question": "The teacher talks fast. Say you don't understand and ask for slow speech.",
+        "answer": "Anteeksi, en ymmärrä. Hitaasti, kiitos."
+      }
+    },
+    {
+      "lessonId": "k0-rev",
+      "conceptIds": [
+        "c-noun-verb",
+        "c-stem-ending"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-rev-frames",
+      "title": "The two K0 sentence frames",
+      "meaning": "*Minä olen* + noun = what I am. *Minä* + verb with *-n* = what I do.",
+      "why": "These two frames are the base for the next unit. Keep them apart: never put *olen* and *opiskelen* together.",
+      "simpler": [
+        "“am + person” or “do + action”. Pick one, not both.",
+        "Ask: is it a person or a thing (opiskelija)? Then use olen before it. Is it an action with the I-ending (opiskelen)? Then it is already the verb: no olen."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {ole|n} opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "Minä {opiskele|n} suomea.",
+          "en": "I study Finnish."
+        }
+      ],
+      "compare": "*opiskelija* (N) · *opiskella* (V, dictionary) · *opiskelen* (V, I).",
+      "practice": {
+        "question": "Write “I am a teacher”.",
+        "answer": "Minä olen opettaja."
+      }
+    }
+  ],
+  "practiseNext": [
+    "Take the K0 unit test (k0-test) when this review feels easy.",
+    "Missed items come back in your review queue with a new example."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

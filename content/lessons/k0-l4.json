@@ -1,0 +1,1287 @@
+{
+  "id": "k0-l4",
+  "unitId": "k0",
+  "order": 5,
+  "kind": "lesson",
+  "titleFi": "Minä, sinä, hän",
+  "titleEn": "I, you, he or she",
+  "revision": 1,
+  "minutes": 18,
+  "prerequisiteIds": [
+    "k0-l1"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-pronouns",
+      "canDo": "I can recognise and use the six personal pronouns, and say “I am [name]”.",
+      "cefr": "Pre-A1/A1 (aligned): overall spoken interaction, vocabulary range"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-l4-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b1",
+          "type": "heading",
+          "text": "Minä, sinä, hän — I, you, he or she",
+          "level": 1
+        },
+        {
+          "id": "k0-l4-b2",
+          "type": "goals",
+          "items": [
+            "You know the six people words: minä, sinä, hän, me, te, he.",
+            "You can say “Minä olen …” with your name."
+          ]
+        },
+        {
+          "id": "k0-l4-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the greeting. Then listen and decide: short or long?",
+          "items": [
+            {
+              "fi": "Hei!",
+              "en": "Hi!"
+            },
+            {
+              "fi": "tuli",
+              "en": "fire (short)"
+            },
+            {
+              "fi": "tuuli",
+              "en": "wind (long uu)"
+            }
+          ]
+        },
+        {
+          "id": "k0-l4-b4",
+          "type": "dialogue",
+          "title": "Name tags",
+          "helpIds": [
+            "h-k0-l4-dialogue"
+          ],
+          "illustrationId": "il-k0-name-tags",
+          "situation": "First lesson. Everyone wears a name tag. Laura introduces herself and Sara.",
+          "lines": [
+            {
+              "speaker": "Laura",
+              "fi": "Hei! Minä olen Laura.",
+              "en": "Hi! I am Laura.",
+              "spoken": "Hei! Mä oon Laura."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Hei! Minä olen Rahim.",
+              "en": "Hi! I am Rahim."
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Ja hän on Sara.",
+              "en": "And she is Sara.",
+              "note": "Laura points at Sara. on = is"
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Moi! Minä olen Sara.",
+              "en": "Hi! I am Sara."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Moi, Sara!",
+              "en": "Hi, Sara!"
+            }
+          ]
+        },
+        {
+          "id": "k0-l4-b5",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k0-l4-breakdown"
+          ],
+          "sentence": {
+            "fi": "Minä olen Rahim.",
+            "en": "I am Rahim."
+          },
+          "parts": [
+            {
+              "fi": "Minä",
+              "en": "I",
+              "role": "pronoun (P)"
+            },
+            {
+              "fi": "olen",
+              "en": "am",
+              "role": "verb (V): the “be” word for minä"
+            },
+            {
+              "fi": "Rahim",
+              "en": "Rahim",
+              "role": "name"
+            }
+          ],
+          "explanation": "Here Finnish and English match word for word. *olen* only goes with *minä*; other people use other forms (you will learn them in unit K1)."
+        }
+      ]
+    },
+    {
+      "id": "k0-l4-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b7",
+          "type": "vocab",
+          "title": "Six pronouns and one phrase",
+          "helpIds": [
+            "h-k0-l4-spoken"
+          ],
+          "vocabIds": [
+            "v-k0-mina",
+            "v-k0-sina",
+            "v-k0-han",
+            "v-k0-me",
+            "v-k0-te",
+            "v-k0-he",
+            "v-k0-mina-olen"
+          ]
+        },
+        {
+          "id": "k0-l4-b8",
+          "type": "rule",
+          "title": "Who is it? One or more? · hän = he and she",
+          "helpIds": [
+            "h-k0-l4-rule",
+            "h-k0-l4-han"
+          ],
+          "conceptIds": [
+            "c-pronouns"
+          ],
+          "explanation": "A *pronoun* is a short word for a person. Ask two questions: is it the speaker, the listener, or someone else? Is it one person or more? *hän* means both “he” and “she”. And careful: Finnish *he* means “they”.",
+          "table": {
+            "headers": [
+              "Who?",
+              "One person",
+              "More than one"
+            ],
+            "rows": [
+              [
+                "the speaker",
+                "*minä* (I)",
+                "*me* (we)"
+              ],
+              [
+                "the listener",
+                "*sinä* (you)",
+                "*te* (you)"
+              ],
+              [
+                "someone else",
+                "*hän* (he / she)",
+                "*he* (they)"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Hän on Laura.",
+              "en": "She is Laura."
+            },
+            {
+              "fi": "Hän on Rahim.",
+              "en": "He is Rahim.",
+              "note": "Same word, hän, for a woman and a man."
+            }
+          ]
+        },
+        {
+          "id": "k0-l4-b9",
+          "type": "image",
+          "illustrationId": "il-k0-pronouns",
+          "caption": "The six pronouns: speaker, listener, someone else × one or more.",
+          "width": 560,
+          "helpIds": [
+            "h-k0-l4-rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k0-l4-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b10",
+          "type": "callout",
+          "variant": "warning",
+          "title": "False friend",
+          "text": "Finnish *he* = English *they*. One man is *hän*.",
+          "helpIds": [
+            "h-k0-l4-han"
+          ]
+        },
+        {
+          "id": "k0-l4-b11",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken Finnish (recognise only)",
+          "text": "In everyday speech you often hear *mä* (minä), *sä* (sinä), *se* (hän), *ne* (he). *me* and *te* stay the same. These forms are common in everyday speech; usage varies by region. Write the standard forms.",
+          "helpIds": [
+            "h-k0-l4-spoken"
+          ]
+        },
+        {
+          "id": "k0-l4-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-1"
+        },
+        {
+          "id": "k0-l4-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-2"
+        },
+        {
+          "id": "k0-l4-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-3"
+        },
+        {
+          "id": "k0-l4-b16",
+          "type": "heading",
+          "text": "On your own",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-4"
+        }
+      ]
+    },
+    {
+      "id": "k0-l4-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-5"
+        },
+        {
+          "id": "k0-l4-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-6"
+        },
+        {
+          "id": "k0-l4-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-7"
+        },
+        {
+          "id": "k0-l4-b21",
+          "type": "heading",
+          "text": "Spoken forms",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-8"
+        }
+      ]
+    },
+    {
+      "id": "k0-l4-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-9"
+        },
+        {
+          "id": "k0-l4-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-10"
+        },
+        {
+          "id": "k0-l4-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-11"
+        },
+        {
+          "id": "k0-l4-b26",
+          "type": "heading",
+          "text": "Listen and speak",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-12"
+        }
+      ]
+    },
+    {
+      "id": "k0-l4-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l4-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-13"
+        },
+        {
+          "id": "k0-l4-b29",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k0-l4-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-14"
+        },
+        {
+          "id": "k0-l4-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-15"
+        },
+        {
+          "id": "k0-l4-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l4-16"
+        },
+        {
+          "id": "k0-l4-b33",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "*minä* I · *sinä* you (one) · *hän* he/she",
+            "*me* we · *te* you (many) · *he* they",
+            "*hän* = he and she. Finnish *he* = they.",
+            "*Minä olen* + name = I am …",
+            "Spoken (recognise only): *mä, sä, se, ne*."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-mina",
+      "fi": "minä",
+      "en": "I",
+      "pos": "pronoun",
+      "syllables": "mi-nä",
+      "spoken": "mä",
+      "illustrationId": "il-k0-point-mina",
+      "example": {
+        "fi": "Minä olen Rahim.",
+        "en": "I am Rahim."
+      },
+      "bn": "আমি"
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-sina",
+      "fi": "sinä",
+      "en": "you (one person)",
+      "pos": "pronoun",
+      "syllables": "si-nä",
+      "spoken": "sä",
+      "illustrationId": "il-k0-point-sina",
+      "example": {
+        "fi": "Minä olen Rahim. Ja sinä?",
+        "en": "I'm Rahim. And you?"
+      },
+      "bn": "তুমি",
+      "note": "Use sinä with one person: a friend, a classmate, a teacher. Finns use it a lot."
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-han",
+      "fi": "hän",
+      "en": "he / she (one other person)",
+      "pos": "pronoun",
+      "syllables": "hän",
+      "spoken": "se",
+      "illustrationId": "il-k0-point-han",
+      "example": {
+        "fi": "Hän on Sara.",
+        "en": "She is Sara.",
+        "note": "on = is"
+      },
+      "bn": "সে",
+      "note": "hän = he AND she. In everyday speech people often say se."
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-me",
+      "fi": "me",
+      "en": "we",
+      "pos": "pronoun",
+      "syllables": "me",
+      "illustrationId": "il-k0-point-me",
+      "example": {
+        "fi": "Rahim ja Sara = me",
+        "en": "Rahim and Sara = we (when Rahim or Sara is talking)"
+      },
+      "bn": "আমরা"
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-te",
+      "fi": "te",
+      "en": "you (more than one person)",
+      "pos": "pronoun",
+      "syllables": "te",
+      "illustrationId": "il-k0-point-te",
+      "example": {
+        "fi": "Laura ja Jussi = te",
+        "en": "Laura and Jussi = you (when you talk to both of them)"
+      },
+      "bn": "তোমরা",
+      "note": "te is also the polite way to say you to one person (for example, to an older stranger or a customer). You will meet this later."
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-he",
+      "fi": "he",
+      "en": "they (people)",
+      "pos": "pronoun",
+      "syllables": "he",
+      "spoken": "ne",
+      "illustrationId": "il-k0-point-he",
+      "example": {
+        "fi": "Sara ja Jussi = he",
+        "en": "Sara and Jussi = they (when you talk about them)"
+      },
+      "bn": "তারা",
+      "note": "Careful: Finnish he means THEY, not English “he”."
+    },
+    {
+      "lessonId": "k0-l4",
+      "id": "v-k0-mina-olen",
+      "fi": "Minä olen …",
+      "en": "I am …",
+      "pos": "phrase",
+      "syllables": "mi-nä o-len",
+      "spoken": "Mä oon …",
+      "illustrationId": "il-k0-name-tags",
+      "example": {
+        "fi": "Minä olen Laura.",
+        "en": "I am Laura."
+      },
+      "note": "Learn this as one piece for now. You will learn the whole verb in unit K1."
+    }
+  ],
+  "exercises": [
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "I = minä",
+        "am = olen",
+        "Minä olen Rahim."
+      ],
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-1",
+      "kind": "translate",
+      "skillIds": [
+        "sk-olla-mina",
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "I am Rahim.",
+      "prompt": "Worked example: the answer is “Minä olen Rahim.” Read it out loud, then type it.",
+      "acceptedAnswers": [
+        "Minä olen Rahim.",
+        "Olen Rahim."
+      ],
+      "explanation": "Minä (I) + olen (am) + Rahim. You will also see “Olen Rahim.”: the ending of olen already shows “I”. Both are correct.",
+      "mistakes": [
+        {
+          "match": "Mä oon Rahim",
+          "feedback": "That is spoken Finnish. It is fine in speech. For writing, use Minä olen Rahim."
+        },
+        {
+          "match": "Minä on Rahim",
+          "feedback": "Good: minä. With minä the verb is olen: Minä olen Rahim."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "Sara talks about herself.",
+        "The word for “I”.",
+        "Minä"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-2",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-olla-mina",
+        "sk-pronouns"
+      ],
+      "sentence": "___ olen Sara.",
+      "translation": "I am Sara.",
+      "prompt": "Sara says her name. Write the missing word.",
+      "acceptedAnswers": [
+        "Minä"
+      ],
+      "explanation": "Minä = I. Sara talks about herself: Minä olen Sara.",
+      "mistakes": [
+        {
+          "match": "Sinä",
+          "feedback": "sinä = you. Sara is talking about herself, so she says minä."
+        },
+        {
+          "match": "Hän",
+          "feedback": "hän = he/she (someone else). Sara is talking about herself: minä."
+        },
+        {
+          "match": "Mä",
+          "feedback": "Mä is spoken Finnish. It is fine in speech. For writing, use Minä."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "Sara is not the speaker and not the listener.",
+        "Someone else, one person."
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "prompt": "Choose the right word.",
+      "question": "Laura points at Sara and tells Rahim who Sara is. Which word does Laura use for Sara?",
+      "options": [
+        "minä",
+        "sinä",
+        "hän"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sara is a third person (someone else), so Laura uses hän: Hän on Sara.",
+      "mistakes": [
+        {
+          "match": "sinä",
+          "feedback": "sinä = the person you talk to (Rahim). Sara is someone else: hän."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "prompt": "Choose the right word.",
+      "question": "Which Finnish word means “they” (people)?",
+      "options": [
+        "he",
+        "hän",
+        "te",
+        "me"
+      ],
+      "correctIndex": 0,
+      "explanation": "he = they. Careful: it looks like English “he”, but it means they.",
+      "mistakes": [
+        {
+          "match": "hän",
+          "feedback": "hän is one person (he or she). They = he."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "Ask: the speaker, the listener, or someone else? One person or more?"
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-5",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "prompt": "The man with the speech bubble is talking. Who is he talking about? Look at the orange outline and write the pronoun.",
+      "items": [
+        {
+          "illustrationId": "il-k0-point-mina",
+          "answer": "minä"
+        },
+        {
+          "illustrationId": "il-k0-point-sina",
+          "answer": "sinä"
+        },
+        {
+          "illustrationId": "il-k0-point-han",
+          "answer": "hän"
+        },
+        {
+          "illustrationId": "il-k0-point-me",
+          "answer": "me"
+        },
+        {
+          "illustrationId": "il-k0-point-te",
+          "answer": "te"
+        },
+        {
+          "illustrationId": "il-k0-point-he",
+          "answer": "he"
+        }
+      ],
+      "explanation": "Self = minä. One listener = sinä. One other person = hän. Speaker + friend = me. Two listeners = te. Two other people = he.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-6",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "we",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "me"
+      ],
+      "explanation": "we = me.",
+      "mistakes": [
+        {
+          "match": "te",
+          "feedback": "te = you (many). We = me."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-7",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "you (talking to two people)",
+      "prompt": "Write it in Finnish.",
+      "acceptedAnswers": [
+        "te"
+      ],
+      "explanation": "One person: sinä. More than one: te.",
+      "mistakes": [
+        {
+          "match": "sinä",
+          "feedback": "sinä is for one person. For two or more people, use te."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [
+        "It starts with m."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-8",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns-spoken",
+        "sk-listening"
+      ],
+      "audioFi": "mä",
+      "prompt": "Listen to the spoken form. Which standard pronoun is it?",
+      "question": "You hear a spoken pronoun. Which standard word is it?",
+      "options": [
+        "minä",
+        "sinä",
+        "hän"
+      ],
+      "correctIndex": 0,
+      "explanation": "mä (spoken) = minä (standard).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-9",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns-spoken",
+        "sk-listening"
+      ],
+      "audioFi": "sä",
+      "prompt": "Listen to the spoken form. Which standard pronoun is it?",
+      "question": "You hear a spoken pronoun. Which standard word is it?",
+      "options": [
+        "minä",
+        "sinä",
+        "he"
+      ],
+      "correctIndex": 1,
+      "explanation": "sä (spoken) = sinä (standard).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 2,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-10",
+      "kind": "choice",
+      "skillIds": [
+        "sk-pronouns-spoken",
+        "sk-listening"
+      ],
+      "audioFi": "ne",
+      "prompt": "Listen to the spoken form. Which standard pronoun is it?",
+      "question": "You hear a spoken pronoun. Which standard word is it?",
+      "options": [
+        "me",
+        "te",
+        "he"
+      ],
+      "correctIndex": 2,
+      "explanation": "ne (spoken) = he (standard) = they.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-11",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-pronouns",
+        "sk-olla-mina"
+      ],
+      "height": 240,
+      "prompt": "With your Pencil, draw a small table: one person / more than one. Write the six pronouns in it. Under it, write “Minä olen …” with your name.",
+      "modelAnswer": "one: minä · sinä · hän\nmore than one: me · te · he\nMinä olen Rahim.",
+      "rubric": [
+        "I wrote all six pronouns in the right places.",
+        "I wrote ä in minä, sinä, hän with two dots.",
+        "I wrote a full sentence: Minä olen + my name."
+      ],
+      "explanation": "Compare with the pronoun table on the earlier page.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-12",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-pronouns"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Sara",
+          "fi": "Hei! Minä olen Sara.",
+          "en": "Hi! I am Sara."
+        },
+        {
+          "speaker": "Sara",
+          "fi": "Ja hän on Laura.",
+          "en": "And she is Laura."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the speaker's name?",
+          "options": [
+            "Sara",
+            "Laura",
+            "Rahim"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Who is Laura?",
+          "options": [
+            "the speaker",
+            "another person"
+          ],
+          "correctIndex": 1
+        }
+      ],
+      "explanation": "Minä olen Sara = the speaker is Sara. Hän on Laura = Laura is another person.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l4-13",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-olla-mina"
+      ],
+      "prompt": "Laura greets you. Answer out loud: greet her and say your name. Record and listen back.",
+      "questionFi": "Hei! Minä olen Laura.",
+      "questionEn": "Hi! I am Laura.",
+      "modelAnswers": [
+        "Hei! Minä olen Rahim.",
+        "Moi! Minä olen Rahim.",
+        "Hei! Olen Rahim."
+      ],
+      "rubric": [
+        "Understandable.",
+        "I greeted her (Hei / Moi).",
+        "I said a full sentence: Minä olen + my name."
+      ],
+      "explanation": "Use your own name. Any greeting from lesson 1 works.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-14",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "en-fi",
+      "source": "he (one man)",
+      "prompt": "Check: write it in Finnish.",
+      "acceptedAnswers": [
+        "hän"
+      ],
+      "explanation": "he (one person) = hän.",
+      "mistakes": [
+        {
+          "match": "he",
+          "feedback": "Careful: Finnish he means they. One man (or woman) = hän."
+        },
+        {
+          "match": "han",
+          "feedback": "Good word. Add the dots: hän."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-15",
+      "kind": "translate",
+      "skillIds": [
+        "sk-pronouns"
+      ],
+      "direction": "fi-en",
+      "source": "sinä",
+      "prompt": "Check: what does it mean? Write it in English.",
+      "acceptedAnswers": [
+        "you",
+        "you (one person)",
+        "you (singular)",
+        "you (one)",
+        "you (one person, informal)"
+      ],
+      "explanation": "sinä = you (one person).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l4",
+      "prerequisiteIds": [
+        "k0-l1"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l4-16",
+      "kind": "word-order",
+      "skillIds": [
+        "sk-olla-mina"
+      ],
+      "prompt": "Check: put the words in order.",
+      "words": [
+        "Minä",
+        "olen",
+        "Sara."
+      ],
+      "acceptedAnswers": [
+        "Minä olen Sara."
+      ],
+      "translation": "I am Sara.",
+      "explanation": "Minä (I) + olen (am) + Sara.",
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-l4",
+      "conceptIds": [
+        "c-pronouns"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l4-dialogue",
+      "title": "Introductions in class",
+      "meaning": "Laura and Rahim say their names. Laura points at Sara and tells Rahim who she is. Sara says hi and her name.",
+      "why": "To talk about yourself you use *minä* (I). To talk about someone else you use *hän* (he/she). Laura uses both.",
+      "wordByWord": [
+        {
+          "fi": "Ja",
+          "en": "and"
+        },
+        {
+          "fi": "hän",
+          "en": "she"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        },
+        {
+          "fi": "Sara",
+          "en": "Sara"
+        }
+      ],
+      "simpler": [
+        "Each person says “Minä olen + my name”. When Laura talks about Sara, she says “hän” (she).",
+        "Look at the picture: Laura points at Sara. Pointing at someone else = *hän*. Pointing at yourself = *minä*."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen Laura.",
+          "en": "I am Laura."
+        },
+        {
+          "fi": "Ja hän on Sara.",
+          "en": "And she is Sara."
+        }
+      ],
+      "compare": "*Minä olen Sara* (Sara says it about herself) vs *Hän on Sara* (someone else says it about her).",
+      "practice": {
+        "question": "How does Rahim say his name?",
+        "answer": "Minä olen Rahim."
+      }
+    },
+    {
+      "lessonId": "k0-l4",
+      "conceptIds": [
+        "c-pronouns",
+        "c-olla"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l4-breakdown",
+      "title": "Minä olen Rahim",
+      "meaning": "“I am Rahim.”",
+      "why": "*Minä* = I. *olen* = am. With names, the order is like English: I + am + name.",
+      "wordByWord": [
+        {
+          "fi": "Minä",
+          "en": "I",
+          "note": "pronoun"
+        },
+        {
+          "fi": "olen",
+          "en": "am",
+          "note": "the “be” word used with minä"
+        },
+        {
+          "fi": "Rahim",
+          "en": "Rahim"
+        }
+      ],
+      "simpler": [
+        "Same order as English: I (minä) am (olen) Rahim.",
+        "Fill-in frame: *Minä olen ___.* Put your name in the gap."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen Rahim.",
+          "en": "I am Rahim."
+        },
+        {
+          "fi": "Minä olen Sara.",
+          "en": "I am Sara."
+        }
+      ],
+      "compare": "*olen* goes with *minä* only. With *hän* you hear *on*: *Hän on Sara.* You will learn all forms in unit K1.",
+      "bengali": "Minä olen Rahim = আমি রাহিম।",
+      "practice": {
+        "question": "Say “I am Laura” in Finnish.",
+        "answer": "Minä olen Laura."
+      }
+    },
+    {
+      "lessonId": "k0-l4",
+      "conceptIds": [
+        "c-pronouns"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l4-rule",
+      "title": "The six pronouns",
+      "meaning": "A *pronoun* is a short word that stands for a person: I, you, she. Finnish has six: *minä, sinä, hän, me, te, he*.",
+      "why": "You choose the pronoun by asking two questions: who is it (the speaker, the listener, or someone else)? And is it one person or more?",
+      "wordByWord": [
+        {
+          "fi": "minä",
+          "en": "I"
+        },
+        {
+          "fi": "sinä",
+          "en": "you (one)"
+        },
+        {
+          "fi": "hän",
+          "en": "he / she"
+        },
+        {
+          "fi": "me",
+          "en": "we"
+        },
+        {
+          "fi": "te",
+          "en": "you (many)"
+        },
+        {
+          "fi": "he",
+          "en": "they"
+        }
+      ],
+      "simpler": [
+        "Use a grid. Rows: me-the-speaker / you-the-listener / someone else. Columns: one / many. Every box has one Finnish word.",
+        "Use your hand: point at your chest = *minä*. Point at the person in front of you = *sinä*. Point to the side = *hän*. Now do it with both hands for many people: *me*, *te*, *he*.",
+        "Pairs: *minä* → *me*, *sinä* → *te*, *hän* → *he*. Each “one person” word has a short “many people” partner."
+      ],
+      "examples": [
+        {
+          "fi": "Hän on Laura.",
+          "en": "She is Laura."
+        },
+        {
+          "fi": "Hän on Rahim.",
+          "en": "He is Rahim."
+        },
+        {
+          "fi": "Minä olen Sara.",
+          "en": "I am Sara."
+        }
+      ],
+      "compare": "English *you* can be one person or many. Finnish has two words: *sinä* (one) and *te* (many).",
+      "bengali": "minä = আমি, sinä = তুমি, hän = সে, me = আমরা, te = তোমরা, he = তারা।",
+      "practice": {
+        "question": "You talk to two classmates. Which word means “you”?",
+        "answer": "te"
+      }
+    },
+    {
+      "lessonId": "k0-l4",
+      "conceptIds": [
+        "c-pronouns"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l4-han",
+      "title": "hän = he and she · he = they",
+      "meaning": "*hän* is used for both men and women. *he* in Finnish means “they” (people).",
+      "why": "Finnish does not show if a person is male or female in the pronoun. So *hän* covers both. The word *he* only looks like English; it means something different.",
+      "simpler": [
+        "Bengali does the same: সে can mean he or she. Finnish *hän* works the same way.",
+        "Remember the trap: Finnish *he* = English *they*. Think “h-e = they, many people”."
+      ],
+      "examples": [
+        {
+          "fi": "Hän on Laura.",
+          "en": "She is Laura."
+        },
+        {
+          "fi": "Hän on Jussi.",
+          "en": "He is Jussi."
+        }
+      ],
+      "compare": "*hän* (one person: he or she) vs *he* (many people: they).",
+      "practice": {
+        "question": "What does Finnish “he” mean in English?",
+        "answer": "they"
+      }
+    },
+    {
+      "lessonId": "k0-l4",
+      "conceptIds": [
+        "c-pronouns",
+        "c-spoken"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l4-spoken",
+      "title": "Spoken pronouns: mä, sä, se, me, te, ne",
+      "meaning": "In everyday speech many Finns use shorter forms: *mä* (minä), *sä* (sinä), *se* (hän), *ne* (he). *me* and *te* stay the same.",
+      "why": "You will hear these forms in shops, on buses and from classmates. They are common in everyday speech; usage varies by region. In writing and in this course's answers, use the standard forms.",
+      "simpler": [
+        "Spoken forms are like “gonna” for “going to” in English: normal in speech, not used in careful writing.",
+        "Just learn to recognise them: mä = minä, sä = sinä, se = hän, ne = he."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen Laura.",
+          "en": "I am Laura.",
+          "spoken": "Mä oon Laura."
+        },
+        {
+          "fi": "Hän on Sara.",
+          "en": "She is Sara.",
+          "spoken": "Se on Sara."
+        }
+      ],
+      "compare": "*se* normally means “it”. In everyday speech it is also used for a person (he/she).",
+      "practice": {
+        "question": "You hear “sä”. Which standard pronoun is it?",
+        "answer": "sinä"
+      }
+    }
+  ],
+  "practiseNext": [
+    "Point at people around you (or in a photo) and say the right word: minä, sinä, hän, me, te, he.",
+    "Say “Minä olen …” with your name three times.",
+    "Next lesson: noun or verb? opiskelija vs opiskelen (k0-l5)."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

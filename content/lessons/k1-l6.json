@@ -1,0 +1,1543 @@
+{
+  "id": "k1-l6",
+  "unitId": "k1",
+  "order": 6,
+  "titleFi": "En ole",
+  "titleEn": "Not + polite replies",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k1-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-negative",
+      "canDo": "I can say what someone is not, or where they are not, for all persons of olla.",
+      "cefr": "A1 (aligned): Grammatical accuracy"
+    },
+    {
+      "id": "obj-k1-polite",
+      "canDo": "I can use basic polite replies when giving, thanking, apologising, and accepting or refusing.",
+      "cefr": "A1 (aligned): Sociolinguistic appropriateness"
+    }
+  ],
+  "authorNotes": "One grammar pattern (negative of olla); the polite replies are vocabulary chunks, not a second pattern. kahvia appears only in dialogue/one fill-blank sentence, glossed (not the tested word). Spoken negatives limited to mä en oo / sä et oo / se ei oo (recognition).",
+  "pages": [
+    {
+      "id": "k1-l6-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b1",
+          "type": "heading",
+          "text": "En ole — not, and polite replies",
+          "level": 1
+        },
+        {
+          "id": "k1-l6-b2",
+          "type": "goals",
+          "items": [
+            "Say what someone is not, or where they are not.",
+            "Reply politely when you give, thank, say sorry, or accept or refuse."
+          ]
+        },
+        {
+          "id": "k1-l6-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Oletko sinä kotona? – Olen.",
+              "en": "Are you at home? – Yes, I am."
+            },
+            {
+              "fi": "Onko Jussi opiskelija? – Ei ole.",
+              "en": "Is Jussi a student? – No, he isn’t."
+            },
+            {
+              "fi": "Anteeksi.",
+              "en": "Sorry."
+            }
+          ]
+        },
+        {
+          "id": "k1-l6-b4",
+          "type": "dialogue",
+          "title": "In class: a pen",
+          "situation": "Sara has no pen. Rahim gives her one.",
+          "illustrationId": "il-k1-give-pen",
+          "helpIds": [
+            "h-k1-l6-ole-hyva",
+            "h-k1-l6-ei-kesta"
+          ],
+          "lines": [
+            {
+              "fi": "Anteeksi, Rahim … kynä?",
+              "en": "Sorry, Rahim … a pen?",
+              "speaker": "Sara",
+              "note": "kynä = pen (from K0)"
+            },
+            {
+              "fi": "Ole hyvä.",
+              "en": "Here you are.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Kiitos paljon!",
+              "en": "Thanks a lot!",
+              "speaker": "Sara"
+            },
+            {
+              "fi": "Ei kestä.",
+              "en": "You’re welcome.",
+              "speaker": "Rahim"
+            }
+          ]
+        },
+        {
+          "id": "k1-l6-b5",
+          "type": "dialogue",
+          "title": "In the corridor",
+          "situation": "After class Rahim walks fast and bumps into Jussi. Sara is there too.",
+          "illustrationId": "il-k1-bump",
+          "helpIds": [
+            "h-k1-l6-ei-kesta",
+            "h-k1-l6-kylla-ei-kiitos"
+          ],
+          "lines": [
+            {
+              "fi": "Anteeksi!",
+              "en": "Sorry!",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Ei se mitään. Kahvia?",
+              "en": "That’s OK. Coffee?",
+              "speaker": "Jussi",
+              "note": "kahvia = some coffee (new word, only for this scene)"
+            },
+            {
+              "fi": "Kyllä, kiitos.",
+              "en": "Yes, please.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Ei kiitos.",
+              "en": "No, thank you.",
+              "speaker": "Sara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1550,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b6",
+          "type": "dialogue",
+          "title": "A phone call",
+          "situation": "The next day Laura calls Rahim.",
+          "helpIds": [
+            "h-k1-l6-negative"
+          ],
+          "lines": [
+            {
+              "fi": "Hei Rahim! Oletko sinä luokassa?",
+              "en": "Hi Rahim! Are you in the classroom?",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "En ole. Minä olen kahvilassa.",
+              "en": "No, I’m not. I’m at the café.",
+              "speaker": "Rahim",
+              "spoken": "En oo. Mä oon kahvilassa."
+            },
+            {
+              "fi": "Onko Sara kotona?",
+              "en": "Is Sara at home?",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "Ei ole. Hän on luokassa.",
+              "en": "No, she isn’t. She is in the classroom.",
+              "speaker": "Rahim"
+            }
+          ]
+        },
+        {
+          "id": "k1-l6-b7",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k1-l6-b8",
+          "type": "vocab",
+          "title": "Polite replies (6)",
+          "vocabIds": [
+            "v-k1-ole-hyva",
+            "v-k1-kiitos-paljon",
+            "v-k1-ei-kesta",
+            "v-k1-ei-se-mitaan",
+            "v-k1-kylla-kiitos",
+            "v-k1-ei-kiitos"
+          ]
+        },
+        {
+          "id": "k1-l6-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l6-negative"
+          ],
+          "sentence": {
+            "fi": "Hän {!ei} ole kotona.",
+            "en": "She is not at home."
+          },
+          "parts": [
+            {
+              "fi": "Hän",
+              "en": "she / he",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{!ei}",
+              "en": "not",
+              "role": "no-word for hän"
+            },
+            {
+              "fi": "ole",
+              "en": "is (be)",
+              "role": "verb, plain form"
+            },
+            {
+              "fi": "kotona",
+              "en": "at home",
+              "role": "place word"
+            }
+          ],
+          "explanation": "English: is + not. Finnish: a no-word that changes with the person (ei for hän) + the plain form ole."
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1550,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b10",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l6-ei-kesta"
+          ],
+          "sentence": {
+            "fi": "Ei kestä.",
+            "en": "You’re welcome."
+          },
+          "parts": [
+            {
+              "fi": "Ei",
+              "en": "not",
+              "role": "no-word"
+            },
+            {
+              "fi": "kestä",
+              "en": "(it) takes / needs",
+              "role": "verb"
+            }
+          ],
+          "explanation": "This does NOT match English one to one. Roughly: “no need (to thank me)”. Learn it as one piece."
+        },
+        {
+          "id": "k1-l6-b11",
+          "type": "rule",
+          "title": "Saying “not”: {!en} ole, {!et} ole …",
+          "helpIds": [
+            "h-k1-l6-negative"
+          ],
+          "conceptIds": [
+            "c-olla-negative"
+          ],
+          "explanation": "To say *not*, Finnish uses a special *no-word*. It changes for each person: {!en}, {!et}, {!ei}, {!emme}, {!ette}, {!eivät}. The main verb stays plain: *ole*, with no ending. Never *en olen*.",
+          "table": {
+            "headers": [
+              "Person",
+              "Yes",
+              "Not"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{ole|n}",
+                "{!en} ole"
+              ],
+              [
+                "sinä",
+                "{ole|t}",
+                "{!et} ole"
+              ],
+              [
+                "hän",
+                "on",
+                "{!ei} ole"
+              ],
+              [
+                "me",
+                "{ole|mme}",
+                "{!emme} ole"
+              ],
+              [
+                "te",
+                "{ole|tte}",
+                "{!ette} ole"
+              ],
+              [
+                "he",
+                "ovat",
+                "{!eivät} ole"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {ole|n} kotona.",
+              "en": "I am at home."
+            },
+            {
+              "fi": "Minä {!en} ole kotona.",
+              "en": "I am not at home."
+            },
+            {
+              "fi": "He ovat luokassa.",
+              "en": "They are in the classroom."
+            },
+            {
+              "fi": "He {!eivät} ole luokassa.",
+              "en": "They are not in the classroom."
+            }
+          ]
+        },
+        {
+          "id": "k1-l6-b12",
+          "type": "image",
+          "illustrationId": "il-k1-negative-diagram",
+          "caption": "olen → en ole: the ending moves to the no-word.",
+          "width": 420,
+          "helpIds": [
+            "h-k1-l6-negative"
+          ]
+        },
+        {
+          "id": "k1-l6-b13",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Common mistake",
+          "text": "Not *en olen*, but *en ole*. Not *et olet*, but *et ole*. The person ending is on the no-word only.",
+          "helpIds": [
+            "h-k1-l6-negative"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b14",
+          "type": "table",
+          "title": "Polite replies: when do I say what?",
+          "headers": [
+            "Situation",
+            "What you say"
+          ],
+          "rows": [
+            [
+              "You give something",
+              "Ole hyvä."
+            ],
+            [
+              "Someone gives you something",
+              "Kiitos. / Kiitos paljon!"
+            ],
+            [
+              "Someone thanks you",
+              "Ei kestä."
+            ],
+            [
+              "Someone says anteeksi to you",
+              "Ei se mitään."
+            ],
+            [
+              "Someone offers you something: yes",
+              "Kyllä, kiitos."
+            ],
+            [
+              "… no",
+              "Ei kiitos."
+            ]
+          ],
+          "fiColumns": [
+            1
+          ],
+          "enColumns": [
+            0
+          ]
+        },
+        {
+          "id": "k1-l6-b15",
+          "type": "example",
+          "title": "Spoken “not” (for listening; common in everyday speech, varies by region)",
+          "items": [
+            {
+              "fi": "minä en ole",
+              "en": "I am not",
+              "spoken": "mä en oo"
+            },
+            {
+              "fi": "sinä et ole",
+              "en": "you are not",
+              "spoken": "sä et oo"
+            },
+            {
+              "fi": "hän ei ole",
+              "en": "he / she is not",
+              "spoken": "se ei oo"
+            }
+          ]
+        },
+        {
+          "id": "k1-l6-b16",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l6-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-1"
+        },
+        {
+          "id": "k1-l6-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-2"
+        },
+        {
+          "id": "k1-l6-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-3"
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-4"
+        },
+        {
+          "id": "k1-l6-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-5"
+        },
+        {
+          "id": "k1-l6-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-6"
+        },
+        {
+          "id": "k1-l6-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-7"
+        },
+        {
+          "id": "k1-l6-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-8"
+        },
+        {
+          "id": "k1-l6-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-9"
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p6",
+      "revision": 2,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-10"
+        },
+        {
+          "id": "k1-l6-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-11"
+        },
+        {
+          "id": "k1-l6-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-12"
+        },
+        {
+          "id": "k1-l6-b29",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l6-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-13"
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-14"
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1700,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-15"
+        },
+        {
+          "id": "k1-l6-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-16"
+        },
+        {
+          "id": "k1-l6-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-17"
+        }
+      ]
+    },
+    {
+      "id": "k1-l6-p8",
+      "revision": 1,
+      "width": 768,
+      "height": 1300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l6-b35",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l6-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-18"
+        },
+        {
+          "id": "k1-l6-b37",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-19"
+        },
+        {
+          "id": "k1-l6-b38",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l6-20"
+        },
+        {
+          "id": "k1-l6-b39",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{!en} ole · {!et} ole · {!ei} ole · {!emme} ole · {!ette} ole · {!eivät} ole (never *en olen*)",
+            "Give: Ole hyvä. · Thanks: Ei kestä. · Sorry: Ei se mitään.",
+            "Kyllä, kiitos. = Yes, please. · Ei kiitos. = No, thank you."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-ole-hyva",
+      "fi": "Ole hyvä.",
+      "en": "Here you are. / You’re welcome.",
+      "pos": "phrase",
+      "syllables": "o-le hy-vä",
+      "illustrationId": "il-k1-give-pen",
+      "example": {
+        "fi": "Ole hyvä, Sara.",
+        "en": "Here you are, Sara."
+      },
+      "note": "Say it when you give something to someone.",
+      "lessonId": "k1-l6"
+    },
+    {
+      "id": "v-k1-kiitos-paljon",
+      "fi": "Kiitos paljon!",
+      "en": "Thanks a lot!",
+      "pos": "phrase",
+      "syllables": "kii-tos pal-jon",
+      "example": {
+        "fi": "Kiitos paljon, Rahim!",
+        "en": "Thanks a lot, Rahim!"
+      },
+      "lessonId": "k1-l6"
+    },
+    {
+      "id": "v-k1-ei-kesta",
+      "fi": "Ei kestä.",
+      "en": "You’re welcome. (after thanks)",
+      "pos": "phrase",
+      "syllables": "ei kes-tä",
+      "example": {
+        "fi": "Kiitos! – Ei kestä.",
+        "en": "Thanks! – You’re welcome."
+      },
+      "note": "Learn this as one piece for now.",
+      "lessonId": "k1-l6"
+    },
+    {
+      "id": "v-k1-ei-se-mitaan",
+      "fi": "Ei se mitään.",
+      "en": "That’s OK. / No problem. (after sorry)",
+      "pos": "phrase",
+      "syllables": "ei se mi-tään",
+      "illustrationId": "il-k1-bump",
+      "example": {
+        "fi": "Anteeksi! – Ei se mitään.",
+        "en": "Sorry! – That’s OK."
+      },
+      "note": "Learn this as one piece for now.",
+      "lessonId": "k1-l6"
+    },
+    {
+      "id": "v-k1-kylla-kiitos",
+      "fi": "Kyllä, kiitos.",
+      "en": "Yes, please.",
+      "pos": "phrase",
+      "syllables": "kyl-lä kii-tos",
+      "illustrationId": "il-k1-offer-cup",
+      "example": {
+        "fi": "Kahvia? – Kyllä, kiitos.",
+        "en": "Coffee? – Yes, please."
+      },
+      "lessonId": "k1-l6"
+    },
+    {
+      "id": "v-k1-ei-kiitos",
+      "fi": "Ei kiitos.",
+      "en": "No, thank you.",
+      "pos": "phrase",
+      "syllables": "ei kii-tos",
+      "example": {
+        "fi": "Kahvia? – Ei kiitos.",
+        "en": "Coffee? – No, thank you."
+      },
+      "lessonId": "k1-l6"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l6-1",
+      "lessonId": "k1-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Worked example: say “not” for minä.",
+      "hints": [
+        "no-word for minä + ole"
+      ],
+      "explanation": "Step 1: minä → no-word en. Step 2: add the plain form ole. → Minä en ole kotona.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "olla (not)",
+      "cue": "minä",
+      "sentence": "Minä ___ kotona.",
+      "acceptedAnswers": [
+        "en ole"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-2",
+      "lessonId": "k1-l6",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write the missing no-word.",
+      "hints": [
+        "Which no-word goes with sinä?",
+        "e_ (the you-ending is -t)"
+      ],
+      "explanation": "sinä → et: Sinä et ole luokassa.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "en",
+          "feedback": "en is for minä. With sinä use et."
+        },
+        {
+          "match": "ei",
+          "feedback": "ei is for hän. With sinä use et."
+        }
+      ],
+      "sentence": "Sinä ___ ole luokassa.",
+      "translation": "You are not in the classroom.",
+      "acceptedAnswers": [
+        "et"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-3",
+      "lessonId": "k1-l6",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write the missing verb.",
+      "hints": [
+        "After ei, use the plain form.",
+        "o _ e"
+      ],
+      "explanation": "After ei use ole: Hän ei ole kahvilassa.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "on",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. Hän ei ole."
+        },
+        {
+          "match": "olen",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. Hän ei ole."
+        }
+      ],
+      "sentence": "Hän ei ___ kahvilassa.",
+      "translation": "He is not at the café.",
+      "acceptedAnswers": [
+        "ole"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-4",
+      "lessonId": "k1-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write both words for me (we). (Hints are hidden.)",
+      "hints": [
+        "me → e + mme",
+        "emme + ole"
+      ],
+      "explanation": "me → emme + ole: Me emme ole Suomessa.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "emme olemme",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. Me emme ole."
+        },
+        {
+          "match": "en ole",
+          "feedback": "en is for minä. For me: emme ole."
+        }
+      ],
+      "base": "olla (not)",
+      "cue": "me",
+      "sentence": "Me ___ Suomessa.",
+      "acceptedAnswers": [
+        "emme ole"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-5",
+      "lessonId": "k1-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write both words.",
+      "hints": [],
+      "explanation": "he → eivät + ole: He eivät ole yliopistossa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "ei ole",
+          "feedback": "ei is for one person (hän). For he: eivät ole."
+        },
+        {
+          "match": "eivät ovat",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. He eivät ole."
+        },
+        {
+          "match": "eivat ole",
+          "feedback": "Check the dots: eivät."
+        }
+      ],
+      "base": "olla (not)",
+      "cue": "he",
+      "sentence": "He ___ yliopistossa.",
+      "acceptedAnswers": [
+        "eivät ole"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-6",
+      "lessonId": "k1-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Spot the error. Choose the correct sentence.",
+      "hints": [],
+      "explanation": "minä → en, then ole (no ending): Minä en ole kotona.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which sentence is correct?",
+      "options": [
+        "Minä en olen kotona.",
+        "Minä en ole kotona.",
+        "Minä ei ole kotona."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-l6-7",
+      "lessonId": "k1-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Spot the error.",
+      "hints": [],
+      "explanation": "The ending -t is already on et. The verb stays ole: Sinä et ole opiskelija.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "A learner writes: Sinä et olet opiskelija. What is the problem?",
+      "options": [
+        "After et, use ole: Sinä et ole opiskelija.",
+        "Use ei: Sinä ei olet opiskelija.",
+        "Nothing is wrong."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l6-8",
+      "lessonId": "k1-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write a full sentence in Finnish.",
+      "hints": [],
+      "explanation": "minä → en ole: Minä en ole kotona. (minä can be left out.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Minä en olen kotona.",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. Minä en ole kotona."
+        },
+        {
+          "match": "En olen kotona.",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. En ole kotona."
+        },
+        {
+          "match": "Minä ei ole kotona.",
+          "feedback": "ei is for hän. With minä: en ole."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "I am not at home.",
+      "acceptedAnswers": [
+        "Minä en ole kotona.",
+        "En ole kotona."
+      ]
+    },
+    {
+      "id": "ex-k1-l6-9",
+      "lessonId": "k1-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "New combination: write it in Finnish.",
+      "hints": [],
+      "explanation": "me → emme ole: Me emme ole kahvilassa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Me emme olemme kahvilassa.",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending. Me emme ole kahvilassa."
+        },
+        {
+          "match": "Me ei ole kahvilassa.",
+          "feedback": "ei is for hän. With me use emme: Me emme ole kahvilassa. (In everyday speech you may hear me ei olla. In writing use emme ole.)"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "We are not at the café.",
+      "acceptedAnswers": [
+        "Me emme ole kahvilassa.",
+        "Emme ole kahvilassa."
+      ]
+    },
+    {
+      "id": "ex-k1-l6-10",
+      "lessonId": "k1-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Choose the best reply.",
+      "hints": [],
+      "explanation": "After thanks: Ei kestä. (Ei se mitään is for after sorry.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Sara says: Kiitos paljon! What do you answer?",
+      "options": [
+        "Ei kestä.",
+        "Ei se mitään.",
+        "Ei kiitos."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l6-11",
+      "lessonId": "k1-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Choose the best reply.",
+      "hints": [],
+      "explanation": "After sorry: Ei se mitään. (That’s OK.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Someone bumps into you and says: Anteeksi! It is OK. What do you say?",
+      "options": [
+        "Ei se mitään.",
+        "Ole hyvä.",
+        "Kyllä, kiitos."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l6-12",
+      "lessonId": "k1-l6",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Jussi offers you coffee and you want it. Write the missing word.",
+      "hints": [
+        "yes = k _ l l ä"
+      ],
+      "explanation": "Yes, please = Kyllä, kiitos.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Ei",
+          "feedback": "Ei kiitos means No, thank you. You want coffee: Kyllä, kiitos."
+        },
+        {
+          "match": "Joo",
+          "feedback": "joo is spoken Finnish. It’s fine in speech. For writing, use kyllä."
+        }
+      ],
+      "sentence": "Kahvia? – ___, kiitos.",
+      "translation": "Coffee? – Yes, please.",
+      "acceptedAnswers": [
+        "Kyllä"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-13",
+      "lessonId": "k1-l6",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Listen to the phone call. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "En ole = No, I’m not. Ei ole. Hän on kotona. = No, she isn’t. She is at home.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei Rahim! Oletko sinä kotona?",
+          "en": "Hi Rahim! Are you at home?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "En ole. Minä olen yliopistossa.",
+          "en": "No, I’m not. I’m at the university.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Onko Sara yliopistossa?",
+          "en": "Is Sara at the university?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Ei ole. Hän on kotona.",
+          "en": "No, she isn’t. She is at home.",
+          "speaker": "Rahim"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Is Rahim at home?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Where is Rahim?",
+          "options": [
+            "At the university",
+            "At home",
+            "At the café"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Where is Sara?",
+          "options": [
+            "At the university",
+            "At home"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l6-14",
+      "lessonId": "k1-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Spoken Finnish. Listen. What does it mean?",
+      "hints": [],
+      "explanation": "mä en oo = minä en ole (spoken). Mä en oo kotona = I am not at home.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mä en oo kotona.",
+      "question": "What does the speaker say?",
+      "options": [
+        "I am not at home.",
+        "I am at home.",
+        "She is not at home."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l6-15",
+      "lessonId": "k1-l6",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Write three true sentences about yourself with your Pencil. One must be negative (en ole).",
+      "hints": [],
+      "explanation": "Check the negative sentence: en + ole, no ending on ole.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä olen opiskelija.\nMinä olen Suomessa.\nMinä en ole kotona.",
+      "rubric": [
+        "Two sentences use olen.",
+        "One sentence uses en ole (not en olen).",
+        "Each sentence is true for me."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k1-l6-16",
+      "lessonId": "k1-l6",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Role play. Listen and answer out loud.",
+      "hints": [],
+      "explanation": "After thanks: Ei kestä. (Ole hyvä is also used.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Kiitos paljon!",
+      "questionEn": "Your classmate thanks you a lot for a pen. Answer.",
+      "modelAnswers": [
+        "Ei kestä.",
+        "Ole hyvä."
+      ],
+      "rubric": [
+        "I answered with a polite reply.",
+        "I answered quickly."
+      ]
+    },
+    {
+      "id": "ex-k1-l6-17",
+      "lessonId": "k1-l6",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Answer NO out loud. Then say where you really are.",
+      "hints": [],
+      "explanation": "En ole + a sentence with olen and a place.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Oletko sinä kotona?",
+      "questionEn": "Are you at home? (Answer no, then say where you are.)",
+      "modelAnswers": [
+        "En ole. Minä olen yliopistossa.",
+        "En ole. Olen luokassa."
+      ],
+      "rubric": [
+        "I said En ole (not En olen).",
+        "I said where I am with olen."
+      ]
+    },
+    {
+      "id": "ex-k1-l6-18",
+      "lessonId": "k1-l6",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Hän ei ole luokassa: ei + ole.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Hän ei on luokassa.",
+          "feedback": "After a no-word (en, et, ei …) use the plain form ole, with no ending."
+        }
+      ],
+      "audioFi": "Hän ei ole luokassa.",
+      "acceptedAnswers": [
+        "Hän ei ole luokassa."
+      ],
+      "translation": "She is not in the classroom."
+    },
+    {
+      "id": "ex-k1-l6-19",
+      "lessonId": "k1-l6",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-negative"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Check: write the missing no-word.",
+      "hints": [],
+      "explanation": "te → ette: Te ette ole kotona.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "emme",
+          "feedback": "emme is for me. For te: ette."
+        },
+        {
+          "match": "et",
+          "feedback": "et is for sinä (one person). For te: ette."
+        }
+      ],
+      "sentence": "Te ___ ole kotona.",
+      "translation": "You (many) are not at home.",
+      "acceptedAnswers": [
+        "ette"
+      ]
+    },
+    {
+      "id": "ex-k1-l6-20",
+      "lessonId": "k1-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-polite-replies"
+      ],
+      "prerequisiteIds": [
+        "k1-l5"
+      ],
+      "prompt": "Check: what does it mean in English?",
+      "hints": [],
+      "explanation": "Ei kestä = You’re welcome (after someone thanks you).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "fi-en",
+      "source": "Ei kestä.",
+      "acceptedAnswers": [
+        "You’re welcome.",
+        "You are welcome.",
+        "No problem.",
+        "Don’t mention it.",
+        "Not at all.",
+        "No worries",
+        "My pleasure",
+        "It's nothing"
+      ]
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l6-negative",
+      "lessonId": "k1-l6",
+      "conceptIds": [
+        "c-olla-negative"
+      ],
+      "title": "Saying “not”: en ole, et ole …",
+      "meaning": "{!en} ole = I am not. {!et} ole = you are not. {!ei} ole = he/she is not. {!emme} ole = we are not. {!ette} ole = you (many) are not. {!eivät} ole = they are not.",
+      "why": "Finnish has a special *no-word* (a negative verb). It changes for each person, and it takes the person ending. The main verb loses its ending and stays *ole*.",
+      "wordByWord": [
+        {
+          "fi": "Hän",
+          "en": "she / he"
+        },
+        {
+          "fi": "{!ei}",
+          "en": "not",
+          "note": "no-word for hän"
+        },
+        {
+          "fi": "ole",
+          "en": "be",
+          "note": "plain form, no ending"
+        },
+        {
+          "fi": "kotona",
+          "en": "at home"
+        }
+      ],
+      "simpler": [
+        "The ending jumps from the verb to the no-word: ole-*n* → e-*n* ole.",
+        "Look at the endings: e-n, e-t, e-mme, e-tte — the same endings as ole-n, ole-t, ole-mme, ole-tte!",
+        "Two pieces: [no-word for the person] + ole. Always ole."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {ole|n} kotona.",
+          "en": "I am at home."
+        },
+        {
+          "fi": "Minä {!en} ole kotona.",
+          "en": "I am not at home."
+        },
+        {
+          "fi": "He {!eivät} ole luokassa.",
+          "en": "They are not in the classroom."
+        }
+      ],
+      "compare": "*olen* (I am) vs *en ole* (I am not). Never *en olen*: the -n can only be in one place.",
+      "practice": {
+        "question": "Make it negative: Sinä olet kahvilassa.",
+        "answer": "Sinä et ole kahvilassa."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l6-ei-kesta",
+      "lessonId": "k1-l6",
+      "conceptIds": [
+        "c-polite"
+      ],
+      "title": "Ei kestä. / Ei se mitään.",
+      "meaning": "*Ei kestä.* = You’re welcome (after thanks). *Ei se mitään.* = That’s OK (after sorry).",
+      "why": "Both start with *ei* (not), but they answer different things. *Kiitos* → *Ei kestä.* *Anteeksi* → *Ei se mitään.*",
+      "wordByWord": [
+        {
+          "fi": "Ei kestä",
+          "en": "you’re welcome",
+          "note": "roughly “no need (to thank me)”; learn as one piece"
+        },
+        {
+          "fi": "Ei se mitään",
+          "en": "that’s OK",
+          "note": "word by word: “not it anything”"
+        }
+      ],
+      "simpler": [
+        "Thanks → kestä. Sorry → mitään.",
+        "Ei kestä is short (2 words) like “thanks”. Ei se mitään is longer, to calm someone after sorry."
+      ],
+      "examples": [
+        {
+          "fi": "Kiitos paljon! – Ei kestä.",
+          "en": "Thanks a lot! – You’re welcome."
+        },
+        {
+          "fi": "Anteeksi! – Ei se mitään.",
+          "en": "Sorry! – That’s OK."
+        }
+      ],
+      "compare": "English uses different words too: “You’re welcome” (after thanks) vs “No problem / That’s OK” (after sorry).",
+      "practice": {
+        "question": "Someone says Anteeksi! to you. Answer.",
+        "answer": "Ei se mitään."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l6-ole-hyva",
+      "lessonId": "k1-l6",
+      "conceptIds": [
+        "c-polite"
+      ],
+      "title": "Ole hyvä.",
+      "meaning": "*Ole hyvä.* = Here you are (when you give something). It can also answer *kiitos*.",
+      "why": "Word by word it is “be good”, but it does not mean that. Learn it as one piece: you say it while you give something.",
+      "wordByWord": [
+        {
+          "fi": "Ole",
+          "en": "be",
+          "note": "the same ole as in olla"
+        },
+        {
+          "fi": "hyvä",
+          "en": "good"
+        }
+      ],
+      "simpler": [
+        "Give → *Ole hyvä.* Take → *Kiitos.*",
+        "Think of a hand moving forward: *Ole hyvä.*"
+      ],
+      "examples": [
+        {
+          "fi": "Ole hyvä, Sara.",
+          "en": "Here you are, Sara."
+        },
+        {
+          "fi": "Kiitos! – Ole hyvä.",
+          "en": "Thanks! – You’re welcome."
+        }
+      ],
+      "compare": "*Ole hyvä* (giving) vs *Kiitos* (receiving) vs *Ei kestä* (after thanks).",
+      "practice": {
+        "question": "You give Laura a book. What do you say?",
+        "answer": "Ole hyvä."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l6-kylla-ei-kiitos",
+      "lessonId": "k1-l6",
+      "conceptIds": [
+        "c-polite"
+      ],
+      "title": "Kyllä, kiitos. / Ei kiitos.",
+      "meaning": "*Kyllä, kiitos.* = Yes, please. *Ei kiitos.* = No, thank you.",
+      "why": "Finnish uses *kiitos* in both: yes + thanks, or no + thanks. There is no separate word for “please” here.",
+      "wordByWord": [
+        {
+          "fi": "Kyllä",
+          "en": "yes"
+        },
+        {
+          "fi": "Ei",
+          "en": "no"
+        },
+        {
+          "fi": "kiitos",
+          "en": "thanks"
+        }
+      ],
+      "simpler": [
+        "Want it? *Kyllä, kiitos.* Don’t want it? *Ei kiitos.*",
+        "English “please” = Finnish *kiitos* in this answer."
+      ],
+      "examples": [
+        {
+          "fi": "Kahvia? – Kyllä, kiitos.",
+          "en": "Coffee? – Yes, please."
+        },
+        {
+          "fi": "Kahvia? – Ei kiitos.",
+          "en": "Coffee? – No, thank you."
+        }
+      ],
+      "compare": "*Ei kiitos* (no, thanks) vs *Ei kestä* (you’re welcome). Both start with ei but mean different things.",
+      "practice": {
+        "question": "Jussi offers coffee. You don’t want it. Answer.",
+        "answer": "Ei kiitos."
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say three true sentences with en ole about yourself. Use Ole hyvä / Ei kestä the next time you give or thank."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

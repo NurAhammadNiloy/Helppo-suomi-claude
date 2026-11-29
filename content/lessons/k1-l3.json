@@ -1,0 +1,1410 @@
+{
+  "id": "k1-l3",
+  "unitId": "k1",
+  "order": 3,
+  "titleFi": "Minä olen, sinä olet",
+  "titleEn": "I am, you are: the verb olla",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k1-l2",
+    "k0-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-olla",
+      "canDo": "I can use all present-tense forms of olla to say who someone is or where they are.",
+      "cefr": "A1 (aligned): Grammatical accuracy, Overall oral production"
+    }
+  ],
+  "authorNotes": "Place words are chunks (no case rule yet). ovat is presented as a special form (not split as ova|t), as in CURRICULUM.md. Plural noun predicates avoided (TEACHING §9).",
+  "pages": [
+    {
+      "id": "k1-l3-p1",
+      "revision": 2,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b1",
+          "type": "heading",
+          "text": "Minä olen, sinä olet — I am, you are",
+          "level": 1
+        },
+        {
+          "id": "k1-l3-b2",
+          "type": "goals",
+          "items": [
+            "Use all forms of olla (to be).",
+            "Say where people are: at home, in class, at the café."
+          ]
+        },
+        {
+          "id": "k1-l3-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Minä olen opiskelija.",
+              "en": "I am a student."
+            },
+            {
+              "fi": "Hän on Jussi.",
+              "en": "He is Jussi."
+            },
+            {
+              "fi": "Laura on opettaja.",
+              "en": "Laura is a teacher."
+            }
+          ]
+        },
+        {
+          "id": "k1-l3-b4",
+          "type": "dialogue",
+          "title": "Messages: where are you?",
+          "situation": "Rahim and Sara send messages before class.",
+          "illustrationId": "il-k1-phone-chat",
+          "helpIds": [
+            "h-k1-l3-olla-table",
+            "h-k1-l3-places"
+          ],
+          "lines": [
+            {
+              "fi": "Hei Rahim! Olen kotona.",
+              "en": "Hi Rahim! I’m at home.",
+              "speaker": "Sara",
+              "spoken": "Moi Rahim! Mä oon kotona."
+            },
+            {
+              "fi": "Hei! Olen yliopistossa.",
+              "en": "Hi! I’m at the university.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Jussi on täällä. Me olemme kahvilassa.",
+              "en": "Jussi is here. We are at the café.",
+              "speaker": "Rahim",
+              "spoken": "Jussi on täällä. Me ollaan kahvilassa."
+            },
+            {
+              "fi": "Hei hei!",
+              "en": "Bye!",
+              "speaker": "Sara"
+            }
+          ]
+        },
+        {
+          "id": "k1-l3-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k1-l3-b6",
+          "type": "vocab",
+          "title": "Places (6)",
+          "vocabIds": [
+            "v-k1-taalla",
+            "v-k1-kotona",
+            "v-k1-luokassa",
+            "v-k1-yliopistossa",
+            "v-k1-kahvilassa",
+            "v-k1-suomessa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b7",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l3-olla-table",
+            "h-k1-l3-places"
+          ],
+          "sentence": {
+            "fi": "Me {ole|mme} kahvilassa.",
+            "en": "We are at the café."
+          },
+          "parts": [
+            {
+              "fi": "Me",
+              "en": "we",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{ole|mme}",
+              "en": "are",
+              "role": "verb: ole + -mme (= we)"
+            },
+            {
+              "fi": "kahvilassa",
+              "en": "at the café",
+              "role": "place word (-ssa = in/at)"
+            }
+          ],
+          "explanation": "Three Finnish words, five English words (we are at the café). Finnish has no word for “the”, and -ssa does the job of “at”."
+        },
+        {
+          "id": "k1-l3-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l3-pronoun-drop"
+          ],
+          "sentence": {
+            "fi": "{Ole|n} kotona.",
+            "en": "I am at home."
+          },
+          "parts": [
+            {
+              "fi": "{Ole|n}",
+              "en": "I am",
+              "role": "verb: the ending -n already says “I”"
+            },
+            {
+              "fi": "kotona",
+              "en": "at home",
+              "role": "place word"
+            }
+          ],
+          "explanation": "No minä! The ending -n shows the person, so minä can be left out. This works with minä, sinä, me and te, but not with hän or he."
+        },
+        {
+          "id": "k1-l3-b9",
+          "type": "rule",
+          "title": "The verb olla (to be)",
+          "helpIds": [
+            "h-k1-l3-olla-table",
+            "h-k1-l3-pronoun-drop"
+          ],
+          "conceptIds": [
+            "c-olla",
+            "c-stem-ending"
+          ],
+          "explanation": "*olla* means “to be”. The *stem* is the main part of the word: *ole-*. A personal *ending* goes on the stem and shows who: {|n} = I, {|t} = you, {|mme} = we, {|tte} = you (many). *hän* and *he* have special forms: *on* and *ovat*. Learn these two by heart.",
+          "table": {
+            "headers": [
+              "Person",
+              "olla",
+              "English"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{ole|n}",
+                "I am"
+              ],
+              [
+                "sinä",
+                "{ole|t}",
+                "you are"
+              ],
+              [
+                "hän",
+                "on",
+                "he / she is"
+              ],
+              [
+                "me",
+                "{ole|mme}",
+                "we are"
+              ],
+              [
+                "te",
+                "{ole|tte}",
+                "you are (more than one)"
+              ],
+              [
+                "he",
+                "ovat",
+                "they are"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {ole|n} opiskelija.",
+              "en": "I am a student."
+            },
+            {
+              "fi": "Hän on opettaja.",
+              "en": "She is a teacher."
+            },
+            {
+              "fi": "Me {ole|mme} luokassa.",
+              "en": "We are in the classroom."
+            },
+            {
+              "fi": "He ovat kotona.",
+              "en": "They are at home."
+            }
+          ]
+        },
+        {
+          "id": "k1-l3-b10",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Leave out the pronoun?",
+          "text": "With *minä, sinä, me, te* you can leave the pronoun out: *Olen kotona. Olet luokassa.* With *hän* and *he* keep it: *Hän on kotona. He ovat luokassa.*",
+          "helpIds": [
+            "h-k1-l3-pronoun-drop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b11",
+          "type": "example",
+          "title": "Spoken forms (for listening; common in everyday speech, varies by region)",
+          "helpIds": [
+            "h-k1-l3-spoken-olla"
+          ],
+          "items": [
+            {
+              "fi": "minä olen",
+              "en": "I am",
+              "spoken": "mä oon"
+            },
+            {
+              "fi": "sinä olet",
+              "en": "you are",
+              "spoken": "sä oot"
+            },
+            {
+              "fi": "hän on",
+              "en": "he / she is",
+              "spoken": "se on"
+            },
+            {
+              "fi": "me olemme",
+              "en": "we are",
+              "spoken": "me ollaan"
+            },
+            {
+              "fi": "te olette",
+              "en": "you (many) are",
+              "spoken": "te ootte"
+            },
+            {
+              "fi": "he ovat",
+              "en": "they are",
+              "spoken": "ne on"
+            }
+          ]
+        },
+        {
+          "id": "k1-l3-b12",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Not yet",
+          "text": "For now, use *olla* with one person + a noun (*Minä olen opiskelija.*) or with places (*Me olemme kotona.*). “We are students” needs a new ending, which comes later."
+        },
+        {
+          "id": "k1-l3-b13",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l3-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-1"
+        },
+        {
+          "id": "k1-l3-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-2"
+        },
+        {
+          "id": "k1-l3-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-3"
+        },
+        {
+          "id": "k1-l3-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-4"
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-5"
+        },
+        {
+          "id": "k1-l3-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-6"
+        },
+        {
+          "id": "k1-l3-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-7"
+        },
+        {
+          "id": "k1-l3-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-8"
+        },
+        {
+          "id": "k1-l3-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-9"
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-10"
+        },
+        {
+          "id": "k1-l3-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-11"
+        },
+        {
+          "id": "k1-l3-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-12"
+        },
+        {
+          "id": "k1-l3-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-13"
+        },
+        {
+          "id": "k1-l3-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-14"
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l3-b28",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l3-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-15"
+        },
+        {
+          "id": "k1-l3-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-16"
+        },
+        {
+          "id": "k1-l3-b31",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l3-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-17"
+        },
+        {
+          "id": "k1-l3-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l3-18"
+        },
+        {
+          "id": "k1-l3-b34",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{ole|n} · {ole|t} · on · {ole|mme} · {ole|tte} · ovat",
+            "You can drop minä/sinä/me/te: *Olen kotona.* Keep hän/he.",
+            "Places: täällä, kotona, luokassa, yliopistossa, kahvilassa, Suomessa"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-taalla",
+      "fi": "täällä",
+      "en": "here",
+      "pos": "adverb",
+      "syllables": "tääl-lä",
+      "illustrationId": "il-k1-here",
+      "example": {
+        "fi": "Minä olen täällä.",
+        "en": "I am here."
+      },
+      "bn": "এখানে",
+      "lessonId": "k1-l3"
+    },
+    {
+      "id": "v-k1-kotona",
+      "fi": "kotona",
+      "en": "at home",
+      "pos": "adverb",
+      "syllables": "ko-to-na",
+      "illustrationId": "il-k1-home",
+      "example": {
+        "fi": "Sara on kotona.",
+        "en": "Sara is at home."
+      },
+      "note": "Learn it as one piece: kotona = at home.",
+      "lessonId": "k1-l3"
+    },
+    {
+      "id": "v-k1-luokassa",
+      "fi": "luokassa",
+      "en": "in the classroom / in class",
+      "pos": "phrase",
+      "syllables": "luo-kas-sa",
+      "illustrationId": "il-k1-classroom",
+      "example": {
+        "fi": "Laura on luokassa.",
+        "en": "Laura is in the classroom."
+      },
+      "note": "A place word. -ssa means in/at. Learn the whole word as one piece for now.",
+      "lessonId": "k1-l3"
+    },
+    {
+      "id": "v-k1-yliopistossa",
+      "fi": "yliopistossa",
+      "en": "at the university",
+      "pos": "phrase",
+      "syllables": "y-li-o-pis-tos-sa",
+      "illustrationId": "il-k1-university",
+      "example": {
+        "fi": "Minä olen yliopistossa.",
+        "en": "I am at the university."
+      },
+      "note": "A place word. -ssa means in/at. Learn the whole word as one piece for now.",
+      "lessonId": "k1-l3"
+    },
+    {
+      "id": "v-k1-kahvilassa",
+      "fi": "kahvilassa",
+      "en": "at the café / in the café",
+      "pos": "phrase",
+      "syllables": "kah-vi-las-sa",
+      "illustrationId": "il-k1-cafe",
+      "example": {
+        "fi": "Me olemme kahvilassa.",
+        "en": "We are at the café."
+      },
+      "note": "A place word. -ssa means in/at. Learn the whole word as one piece for now.",
+      "lessonId": "k1-l3"
+    },
+    {
+      "id": "v-k1-suomessa",
+      "fi": "Suomessa",
+      "en": "in Finland",
+      "pos": "phrase",
+      "syllables": "suo-mes-sa",
+      "illustrationId": "il-k1-finland-map",
+      "example": {
+        "fi": "Rahim on Suomessa.",
+        "en": "Rahim is in Finland."
+      },
+      "note": "Suomi = Finland. Country names start with a capital letter. A place word. -ssa means in/at. Learn the whole word as one piece for now.",
+      "lessonId": "k1-l3"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l3-1",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Worked example: the verb olla for minä.",
+      "hints": [
+        "stem ole- + I-ending -n"
+      ],
+      "explanation": "Step 1: take the stem ole-. Step 2: minä → ending -n. Step 3: ole + n = olen. Minä olen kotona.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "olla",
+      "cue": "minä",
+      "sentence": "Minä ___ kotona.",
+      "acceptedAnswers": [
+        "olen"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-2",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Add the ending for sinä.",
+      "hints": [
+        "Which ending goes with sinä?",
+        "ole__ (the you-ending is -t)",
+        "olet"
+      ],
+      "explanation": "sinä → -t: ole + t = olet.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "olen",
+          "feedback": "Good stem ole-! But -n is for minä. With sinä the ending is -t: olet."
+        },
+        {
+          "match": "on",
+          "feedback": "on is for hän. With sinä: olet."
+        }
+      ],
+      "base": "olla",
+      "cue": "sinä",
+      "sentence": "Sinä ___ luokassa.",
+      "acceptedAnswers": [
+        "olet"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-3",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Add the ending for me.",
+      "hints": [
+        "Which ending goes with me (we)?",
+        "ole__ (the we-ending is -mme)"
+      ],
+      "explanation": "me → -mme: ole + mme = olemme.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "olen",
+          "feedback": "olen is for minä. For me (we) use the ending -mme: olemme."
+        },
+        {
+          "match": "ovat",
+          "feedback": "ovat is for he (they). For me (we): olemme."
+        },
+        {
+          "match": "oleme",
+          "feedback": "The we-ending has double m: olemme."
+        }
+      ],
+      "base": "olla",
+      "cue": "me",
+      "sentence": "Me ___ kahvilassa.",
+      "acceptedAnswers": [
+        "olemme"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-4",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the whole verb for te. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "te = you (more than one person).",
+        "ole + tte"
+      ],
+      "explanation": "te → -tte: ole + tte = olette.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "olemme",
+          "feedback": "olemme is for me (we). For te use -tte: olette."
+        },
+        {
+          "match": "olet",
+          "feedback": "olet is for sinä (one person). te is more than one: olette."
+        }
+      ],
+      "base": "olla",
+      "cue": "te",
+      "sentence": "Te ___ yliopistossa.",
+      "acceptedAnswers": [
+        "olette"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-5",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "he (they) has a special form: ovat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "on",
+          "feedback": "on is for one person (hän). For he (they): ovat."
+        },
+        {
+          "match": "olevat",
+          "feedback": "he uses a special short form: ovat."
+        },
+        {
+          "match": "olette",
+          "feedback": "olette is for te. For he (they): ovat."
+        }
+      ],
+      "base": "olla",
+      "cue": "he",
+      "sentence": "He ___ Suomessa.",
+      "acceptedAnswers": [
+        "ovat"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-6",
+      "lessonId": "k1-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "Laura = hän. hän has a special form: on.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "olen",
+          "feedback": "olen is for minä. Laura is hän: Laura on opettaja."
+        },
+        {
+          "match": "ole",
+          "feedback": "ole is only the stem. For hän the form is on."
+        }
+      ],
+      "base": "olla",
+      "cue": "hän (Laura)",
+      "sentence": "Laura ___ opettaja.",
+      "acceptedAnswers": [
+        "on"
+      ]
+    },
+    {
+      "id": "ex-k1-l3-7",
+      "lessonId": "k1-l3",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Choose the correct sentence.",
+      "hints": [],
+      "explanation": "minä → olen. (on is for hän, olet is for sinä.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which sentence is correct?",
+      "options": [
+        "Minä on kotona.",
+        "Minä olen kotona.",
+        "Minä olet kotona."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-l3-8",
+      "lessonId": "k1-l3",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Person + verb + place."
+      ],
+      "explanation": "Person (He) + verb (ovat) + place (kahvilassa).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "He",
+        "ovat",
+        "kahvilassa."
+      ],
+      "translation": "They are at the café.",
+      "acceptedAnswers": [
+        "He ovat kahvilassa."
+      ]
+    },
+    {
+      "id": "ex-k1-l3-9",
+      "lessonId": "k1-l3",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Where is the person? Write the place word for each picture.",
+      "hints": [
+        "home, classroom, café, university",
+        "Three of them end in -ssa."
+      ],
+      "explanation": "kotona = at home · luokassa = in the classroom · kahvilassa = at the café · yliopistossa = at the university.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "items": [
+        {
+          "illustrationId": "il-k1-home",
+          "answer": "kotona"
+        },
+        {
+          "illustrationId": "il-k1-classroom",
+          "answer": "luokassa"
+        },
+        {
+          "illustrationId": "il-k1-cafe",
+          "answer": "kahvilassa"
+        },
+        {
+          "illustrationId": "il-k1-university",
+          "answer": "yliopistossa"
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l3-10",
+      "lessonId": "k1-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write a full sentence in Finnish.",
+      "hints": [],
+      "explanation": "me → olemme. You can leave out me: Olemme kotona.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Me olen kotona.",
+          "feedback": "olen goes with minä. With me (we), use olemme: Me olemme kotona."
+        },
+        {
+          "match": "Me ovat kotona.",
+          "feedback": "ovat is for he (they). With me: olemme."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "We are at home.",
+      "acceptedAnswers": [
+        "Me olemme kotona.",
+        "Olemme kotona."
+      ]
+    },
+    {
+      "id": "ex-k1-l3-11",
+      "lessonId": "k1-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write a full sentence in Finnish.",
+      "hints": [],
+      "explanation": "hän → on. Keep hän in the sentence: Hän on Suomessa. (Country names start with a capital letter: Suomessa.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "On Suomessa.",
+          "feedback": "With hän, keep the pronoun: Hän on Suomessa."
+        },
+        {
+          "match": "Hän olen Suomessa.",
+          "feedback": "olen is for minä. With hän: Hän on Suomessa."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "She is in Finland.",
+      "acceptedAnswers": [
+        "Hän on Suomessa."
+      ]
+    },
+    {
+      "id": "ex-k1-l3-12",
+      "lessonId": "k1-l3",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "mä oon = minä olen (spoken). Mä oon kotona = Minä olen kotona.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mä oon kotona.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Minä olen kotona.",
+        "Me olemme kotona.",
+        "Hän on kotona."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l3-13",
+      "lessonId": "k1-l3",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "me ollaan = me olemme (spoken). Use olemme in writing.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me ollaan kahvilassa.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Me olemme kahvilassa.",
+        "He ovat kahvilassa.",
+        "Te olette kahvilassa."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l3-14",
+      "lessonId": "k1-l3",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write three sentences with your Pencil: where you are now, where Laura is, and where we (you and a friend) are.",
+      "hints": [],
+      "explanation": "Check the verb form for each person. Your places can be different.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä olen kotona.\nLaura on luokassa.\nMe olemme yliopistossa.",
+      "rubric": [
+        "I used olen with minä, on with Laura, olemme with me.",
+        "I used a place word in each sentence.",
+        "I wrote double letters correctly (olemme, luokassa)."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k1-l3-15",
+      "lessonId": "k1-l3",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen to Rahim. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Minä olen Suomessa = I am in Finland. Hän on luokassa = She is in the classroom.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei! Minä olen Rahim. Olen Suomessa.",
+          "en": "Hi! I am Rahim. I am in Finland.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Laura on opettaja. Hän on luokassa.",
+          "en": "Laura is a teacher. She is in the classroom.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Me olemme yliopistossa.",
+          "en": "We are at the university.",
+          "speaker": "Rahim"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Rahim?",
+          "options": [
+            "In Bangladesh",
+            "In Finland",
+            "At home"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Where is Laura?",
+          "options": [
+            "At home",
+            "In the classroom",
+            "At the café"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Who is a teacher?",
+          "options": [
+            "Rahim",
+            "Laura"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l3-16",
+      "lessonId": "k1-l3",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen. Then say where you are now, out loud.",
+      "hints": [],
+      "explanation": "Answer with Minä olen / Olen + a place.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Minä olen kotona. Entä sinä?",
+      "questionEn": "I am at home. And you?",
+      "modelAnswers": [
+        "Minä olen yliopistossa.",
+        "Olen kotona.",
+        "Minä olen kahvilassa."
+      ],
+      "rubric": [
+        "I used olen (with or without minä).",
+        "I used a place word.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k1-l3-17",
+      "lessonId": "k1-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Check: write it in Finnish. (You = more than one person.)",
+      "hints": [],
+      "explanation": "te → olette: Te olette luokassa. You can leave out te.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Sinä olet luokassa.",
+          "feedback": "That is correct for one person. Here “you” means more than one: Te olette luokassa."
+        },
+        {
+          "match": "Te olet luokassa.",
+          "feedback": "olet is for sinä. With te: olette."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "You are in the classroom.",
+      "acceptedAnswers": [
+        "Te olette luokassa.",
+        "Olette luokassa."
+      ]
+    },
+    {
+      "id": "ex-k1-l3-18",
+      "lessonId": "k1-l3",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-olla-present"
+      ],
+      "prerequisiteIds": [
+        "k1-l2",
+        "k0-l5"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Me olemme kotona. Note the double m in olemme.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Me olemme kotona.",
+      "acceptedAnswers": [
+        "Me olemme kotona."
+      ],
+      "translation": "We are at home.",
+      "mistakes": [
+        {
+          "match": "Olemme kotona.",
+          "feedback": "Correct Finnish, but listen again: the speaker says Me first. Write what you hear: Me olemme kotona."
+        }
+      ]
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l3-olla-table",
+      "lessonId": "k1-l3",
+      "conceptIds": [
+        "c-olla",
+        "c-stem-ending"
+      ],
+      "title": "The verb olla (to be)",
+      "meaning": "*olla* = to be. {ole|n} = I am, {ole|t} = you are, *on* = he/she is, {ole|mme} = we are, {ole|tte} = you (many) are, *ovat* = they are.",
+      "why": "Finnish verbs change their ending for each person. The *stem* (main part) is *ole-*. The *ending* shows who: -n = I, -t = you, -mme = we, -tte = you (many). *on* and *ovat* are special: learn them by heart.",
+      "wordByWord": [
+        {
+          "fi": "{ole|n}",
+          "en": "I am",
+          "note": "ole + n"
+        },
+        {
+          "fi": "{ole|t}",
+          "en": "you are",
+          "note": "ole + t"
+        },
+        {
+          "fi": "on",
+          "en": "he / she is",
+          "note": "special form"
+        },
+        {
+          "fi": "{ole|mme}",
+          "en": "we are",
+          "note": "ole + mme"
+        },
+        {
+          "fi": "{ole|tte}",
+          "en": "you (many) are",
+          "note": "ole + tte"
+        },
+        {
+          "fi": "ovat",
+          "en": "they are",
+          "note": "special form"
+        }
+      ],
+      "simpler": [
+        "Four forms are easy: *ole* + n / t / mme / tte. Only two are special: *on* (hän) and *ovat* (he).",
+        "Match the sounds: *me* → ole-*mme* (m and m). *te* → ole-*tte* (t and t). *minä* has an n → ole-*n*.",
+        "Think of *ole-* as a phone and the ending as the SIM card: the SIM card says who is calling."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {ole|n} opiskelija.",
+          "en": "I am a student."
+        },
+        {
+          "fi": "Hän on opettaja.",
+          "en": "He/She is a teacher."
+        },
+        {
+          "fi": "Me {ole|mme} luokassa.",
+          "en": "We are in the classroom."
+        },
+        {
+          "fi": "He ovat kotona.",
+          "en": "They are at home."
+        }
+      ],
+      "compare": "*olen* (I am) vs *on* (he/she is): Rahim says *Minä olen Rahim*; Laura says about him *Hän on Rahim*.",
+      "practice": {
+        "question": "Write the form of olla for te.",
+        "answer": "olette (Te olette …)"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l3-pronoun-drop",
+      "lessonId": "k1-l3",
+      "conceptIds": [
+        "c-pronoun-drop",
+        "c-olla"
+      ],
+      "title": "Olen kotona. — no minä?",
+      "meaning": "*Olen kotona.* = I am at home. It means the same as *Minä olen kotona.*",
+      "why": "The ending already shows the person: {ole|n} can only be “I”. So with minä, sinä, me and te you can leave out the pronoun. With hän and he, keep it: *on* and *ovat* alone do not say who.",
+      "wordByWord": [
+        {
+          "fi": "{Ole|n}",
+          "en": "I am",
+          "note": "-n already means I"
+        },
+        {
+          "fi": "kotona",
+          "en": "at home"
+        }
+      ],
+      "simpler": [
+        "If the ending says who, the pronoun is optional. If it doesn’t (on, ovat), say the pronoun.",
+        "Olen = “I-am” in one word. Like a name badge on the verb."
+      ],
+      "examples": [
+        {
+          "fi": "Olen kotona.",
+          "en": "I am at home."
+        },
+        {
+          "fi": "Olemme yliopistossa.",
+          "en": "We are at the university."
+        },
+        {
+          "fi": "Hän on luokassa.",
+          "en": "She is in the classroom. (keep hän)"
+        }
+      ],
+      "compare": "*Olen kotona.* (correct, minä left out) vs *On kotona.* (not complete: who? Say *Hän on kotona.*)",
+      "practice": {
+        "question": "Say “We are at the café” without me.",
+        "answer": "Olemme kahvilassa."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l3-places",
+      "lessonId": "k1-l3",
+      "conceptIds": [
+        "c-place-chunks"
+      ],
+      "title": "Place words: kotona, luokassa, …",
+      "meaning": "*täällä* = here, *kotona* = at home, *luokassa* = in the classroom, *yliopistossa* = at the university, *kahvilassa* = at the café, *Suomessa* = in Finland.",
+      "why": "Finnish has no separate word for “in” or “at”. The ending -ssa does that job. The word changes a little before -ssa, so learn each place word whole for now.",
+      "wordByWord": [
+        {
+          "fi": "kahvilassa",
+          "en": "at the café",
+          "note": "kahvila (café) + -ssa (in/at)"
+        },
+        {
+          "fi": "Suomessa",
+          "en": "in Finland",
+          "note": "Suomi (Finland) + -ssa"
+        }
+      ],
+      "simpler": [
+        "Think of -ssa as a little box: the person is *in* the box.",
+        "English: in + Finland (two words). Finnish: Suomessa (one word)."
+      ],
+      "examples": [
+        {
+          "fi": "Me olemme kahvilassa.",
+          "en": "We are at the café."
+        },
+        {
+          "fi": "Laura on luokassa.",
+          "en": "Laura is in the classroom."
+        },
+        {
+          "fi": "Minä olen täällä.",
+          "en": "I am here."
+        }
+      ],
+      "compare": "*kotona* (at home) has no -ssa. It is a special word. *luokassa* and *kahvilassa* have -ssa.",
+      "practice": {
+        "question": "How do you say “Sara is at the university”?",
+        "answer": "Sara on yliopistossa."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l3-spoken-olla",
+      "lessonId": "k1-l3",
+      "conceptIds": [
+        "c-spoken",
+        "c-olla"
+      ],
+      "title": "Spoken olla: mä oon, sä oot …",
+      "meaning": "In everyday speech: *mä oon* (minä olen), *sä oot* (sinä olet), *se on* (hän on), *me ollaan* (me olemme), *te ootte* (te olette), *ne on* (he ovat).",
+      "why": "Spoken Finnish is shorter. These forms are common in everyday speech; usage varies by region. You need them to understand people. For writing, use the standard forms.",
+      "simpler": [
+        "Spoken = short. *Minä olen* becomes *mä oon*.",
+        "Learn to hear them, not to write them. Write *olen*, *olet*, *olemme*."
+      ],
+      "examples": [
+        {
+          "fi": "Minä olen kotona.",
+          "en": "I am at home.",
+          "spoken": "Mä oon kotona."
+        },
+        {
+          "fi": "Me olemme kahvilassa.",
+          "en": "We are at the café.",
+          "spoken": "Me ollaan kahvilassa."
+        }
+      ],
+      "compare": "Spoken *se on* uses *se* (it) for a person. In writing, use *hän on*.",
+      "practice": {
+        "question": "What is the standard form of “sä oot”?",
+        "answer": "sinä olet"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say the six forms of olla out loud: minä olen … he ovat. Then say where you are right now."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

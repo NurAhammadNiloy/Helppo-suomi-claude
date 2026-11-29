@@ -1,0 +1,1254 @@
+{
+  "id": "k1-l2",
+  "unitId": "k1",
+  "order": 2,
+  "titleFi": "Mikä sinun nimesi on?",
+  "titleEn": "What is your name?",
+  "revision": 1,
+  "minutes": 15,
+  "prerequisiteIds": [
+    "k1-l1",
+    "k0-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-names",
+      "canDo": "I can ask someone’s name and say my own name.",
+      "cefr": "Pre-A1/A1 (aligned): Overall spoken interaction, Information exchange"
+    },
+    {
+      "id": "obj-k1-introduce-other",
+      "canDo": "I can say who another person is.",
+      "cefr": "A1 (aligned)"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k1-l2-p1",
+      "revision": 3,
+      "width": 768,
+      "height": 1900,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b1",
+          "type": "heading",
+          "text": "Mikä sinun nimesi on? — What is your name?",
+          "level": 1
+        },
+        {
+          "id": "k1-l2-b2",
+          "type": "goals",
+          "items": [
+            "Ask someone’s name and say your own name.",
+            "Ask who another person is, and say who they are."
+          ]
+        },
+        {
+          "id": "k1-l2-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Hyvää huomenta!",
+              "en": "Good morning!"
+            },
+            {
+              "fi": "Mitä kuuluu?",
+              "en": "How are you?"
+            },
+            {
+              "fi": "Minä olen …",
+              "en": "I am …"
+            }
+          ]
+        },
+        {
+          "id": "k1-l2-b4",
+          "type": "dialogue",
+          "title": "First meeting in class",
+          "situation": "Before the Finnish class. Sara sits down next to Rahim. They have not met before.",
+          "illustrationId": "il-k1-handshake",
+          "helpIds": [
+            "h-k1-l2-nimeni-chunk",
+            "h-k1-l2-hauska-tutustua"
+          ],
+          "lines": [
+            {
+              "fi": "Hei! Mikä sinun nimesi on?",
+              "en": "Hi! What’s your name?",
+              "speaker": "Sara",
+              "spoken": "Moi! Mikä sun nimi on?"
+            },
+            {
+              "fi": "Minun nimeni on Rahim. Entä sinun?",
+              "en": "My name is Rahim. And yours?",
+              "speaker": "Rahim",
+              "spoken": "Mun nimi on Rahim.",
+              "note": "Entä sinun? = And yours? (new: it works like Entä sinulle?)"
+            },
+            {
+              "fi": "Minun nimeni on Sara. Hauska tutustua!",
+              "en": "My name is Sara. Nice to meet you!",
+              "speaker": "Sara"
+            },
+            {
+              "fi": "Hauska tutustua!",
+              "en": "Nice to meet you too!",
+              "speaker": "Rahim"
+            }
+          ]
+        },
+        {
+          "id": "k1-l2-b5",
+          "type": "dialogue",
+          "title": "Who is that?",
+          "situation": "A man stands at the classroom door. Sara asks Rahim.",
+          "illustrationId": "il-k1-who-door",
+          "helpIds": [
+            "h-k1-l2-kuka-mika",
+            "h-k1-l2-han-on"
+          ],
+          "lines": [
+            {
+              "fi": "Anteeksi, kuka hän on?",
+              "en": "Excuse me, who is he?",
+              "speaker": "Sara"
+            },
+            {
+              "fi": "Hän on Jussi. Hän on opettaja.",
+              "en": "He is Jussi. He is a teacher.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Kiitos!",
+              "en": "Thanks!",
+              "speaker": "Sara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1900,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k1-l2-b7",
+          "type": "vocab",
+          "title": "Names and people (7)",
+          "vocabIds": [
+            "v-k1-nimi",
+            "v-k1-mika-sinun-nimesi-on",
+            "v-k1-minun-nimeni-on",
+            "v-k1-hauska-tutustua",
+            "v-k1-kuka",
+            "v-k1-kuka-han-on",
+            "v-k1-han-on"
+          ]
+        },
+        {
+          "id": "k1-l2-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l2-nimeni-chunk"
+          ],
+          "sentence": {
+            "fi": "Minun {nime|ni} on Rahim.",
+            "en": "My name is Rahim."
+          },
+          "parts": [
+            {
+              "fi": "Minun",
+              "en": "my",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{nime|ni}",
+              "en": "name (+ my)",
+              "role": "noun nimi + ending -ni"
+            },
+            {
+              "fi": "on",
+              "en": "is",
+              "role": "verb"
+            },
+            {
+              "fi": "Rahim",
+              "en": "Rahim",
+              "role": "name"
+            }
+          ],
+          "explanation": "This does not match English one to one: Finnish says “my” twice (minun and -ni). Learn the sentence as one piece for now."
+        },
+        {
+          "id": "k1-l2-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l2-nimeni-chunk",
+            "h-k1-l2-kuka-mika"
+          ],
+          "sentence": {
+            "fi": "Mikä sinun {nime|si} on?",
+            "en": "What is your name?"
+          },
+          "parts": [
+            {
+              "fi": "Mikä",
+              "en": "what",
+              "role": "question word, comes first"
+            },
+            {
+              "fi": "sinun",
+              "en": "your",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{nime|si}",
+              "en": "name (+ your)",
+              "role": "noun nimi + ending -si"
+            },
+            {
+              "fi": "on",
+              "en": "is",
+              "role": "verb"
+            }
+          ],
+          "explanation": "Word by word: “What your name-your is?”. The verb on can come at the end here."
+        },
+        {
+          "id": "k1-l2-b10",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l2-kuka-mika",
+            "h-k1-l2-han-on"
+          ],
+          "sentence": {
+            "fi": "Kuka hän on?",
+            "en": "Who is he? / Who is she?"
+          },
+          "parts": [
+            {
+              "fi": "Kuka",
+              "en": "who",
+              "role": "question word, comes first"
+            },
+            {
+              "fi": "hän",
+              "en": "he / she",
+              "role": "pronoun"
+            },
+            {
+              "fi": "on",
+              "en": "is",
+              "role": "verb"
+            }
+          ],
+          "explanation": "hän is he OR she. The answer starts with Hän on …"
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b11",
+          "type": "rule",
+          "title": "Question words: kuka and mikä",
+          "helpIds": [
+            "h-k1-l2-kuka-mika"
+          ],
+          "conceptIds": [
+            "c-question-words"
+          ],
+          "explanation": "A question word comes *first* in the sentence. *Kuka* = who (people). *Mikä* = what (things, and names). Answer about yourself with *Minun nimeni on …* and about another person with *Hän on …*.",
+          "table": {
+            "headers": [
+              "Question",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "*Mikä* sinun nimesi on?",
+                "Minun nimeni on Sara."
+              ],
+              [
+                "*Kuka* hän on?",
+                "Hän on Laura."
+              ],
+              [
+                "*Kuka* hän on?",
+                "Hän on opettaja."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "*Mikä* sinun nimesi on? – Minun nimeni on Rahim.",
+              "en": "What is your name? – My name is Rahim."
+            },
+            {
+              "fi": "*Kuka* hän on? – Hän on Rahim.",
+              "en": "Who is he? – He is Rahim."
+            }
+          ]
+        },
+        {
+          "id": "k1-l2-b12",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Three ways to say your name",
+          "text": "All three are correct: *Minun nimeni on Rahim.* · *Minä olen Rahim.* · *Nimeni on Rahim.*",
+          "helpIds": [
+            "h-k1-l2-nimeni-chunk"
+          ]
+        },
+        {
+          "id": "k1-l2-b13",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken Finnish",
+          "text": "You will often hear *Mikä sun nimi on? – Mun nimi on …* This is common in everyday speech; usage varies by region. Understand it. Write the standard form."
+        },
+        {
+          "id": "k1-l2-b14",
+          "type": "image",
+          "illustrationId": "il-k1-name-tag",
+          "caption": "nimi — name. Minun nimeni on Sara.",
+          "width": 360
+        },
+        {
+          "id": "k1-l2-b15",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l2-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-1"
+        },
+        {
+          "id": "k1-l2-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-2"
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p4",
+      "revision": 2,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-3"
+        },
+        {
+          "id": "k1-l2-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-4"
+        },
+        {
+          "id": "k1-l2-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-5"
+        },
+        {
+          "id": "k1-l2-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-6"
+        },
+        {
+          "id": "k1-l2-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-7"
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 800,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-8"
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b24",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l2-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-9"
+        },
+        {
+          "id": "k1-l2-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-10"
+        },
+        {
+          "id": "k1-l2-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-11"
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l2-b28",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l2-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-12"
+        },
+        {
+          "id": "k1-l2-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-13"
+        },
+        {
+          "id": "k1-l2-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l2-14"
+        },
+        {
+          "id": "k1-l2-b32",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "Mikä sinun nimesi on? – Minun nimeni on …",
+            "Kuka hän on? – Hän on … (hän = he or she)",
+            "Hauska tutustua! = Nice to meet you!",
+            "*kuka* = who (people) · *mikä* = what (things, names)"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-nimi",
+      "fi": "nimi",
+      "en": "name",
+      "pos": "noun",
+      "syllables": "ni-mi",
+      "illustrationId": "il-k1-name-tag",
+      "example": {
+        "fi": "Minun nimeni on Sara.",
+        "en": "My name is Sara."
+      },
+      "bn": "নাম",
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-mika-sinun-nimesi-on",
+      "fi": "Mikä sinun nimesi on?",
+      "en": "What is your name?",
+      "pos": "phrase",
+      "syllables": "mi-kä si-nun ni-me-si on",
+      "example": {
+        "fi": "Hei! Mikä sinun nimesi on?",
+        "en": "Hi! What’s your name?"
+      },
+      "spoken": "Mikä sun nimi on?",
+      "note": "Learn this as one piece for now. nimesi = your name.",
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-minun-nimeni-on",
+      "fi": "Minun nimeni on …",
+      "en": "My name is …",
+      "pos": "phrase",
+      "syllables": "mi-nun ni-me-ni on",
+      "example": {
+        "fi": "Minun nimeni on Rahim.",
+        "en": "My name is Rahim."
+      },
+      "spoken": "Mun nimi on …",
+      "note": "Learn this as one piece for now. nimeni = my name.",
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-hauska-tutustua",
+      "fi": "Hauska tutustua!",
+      "en": "Nice to meet you!",
+      "pos": "phrase",
+      "syllables": "haus-ka tu-tus-tu-a",
+      "illustrationId": "il-k1-handshake",
+      "example": {
+        "fi": "Minä olen Sara. Hauska tutustua!",
+        "en": "I am Sara. Nice to meet you!"
+      },
+      "note": "Say it when you meet someone for the first time. The other person often says it back.",
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-kuka",
+      "fi": "kuka",
+      "en": "who",
+      "pos": "question-word",
+      "syllables": "ku-ka",
+      "example": {
+        "fi": "Kuka hän on?",
+        "en": "Who is he? / Who is she?"
+      },
+      "bn": "কে",
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-kuka-han-on",
+      "fi": "Kuka hän on?",
+      "en": "Who is he? / Who is she?",
+      "pos": "phrase",
+      "syllables": "ku-ka hän on",
+      "illustrationId": "il-k1-who-door",
+      "example": {
+        "fi": "Anteeksi, kuka hän on?",
+        "en": "Excuse me, who is she?"
+      },
+      "lessonId": "k1-l2"
+    },
+    {
+      "id": "v-k1-han-on",
+      "fi": "Hän on …",
+      "en": "He is … / She is …",
+      "pos": "phrase",
+      "syllables": "hän on",
+      "example": {
+        "fi": "Hän on Laura. Hän on opettaja.",
+        "en": "She is Laura. She is a teacher."
+      },
+      "spoken": "Se on …",
+      "note": "on = is. hän = he OR she.",
+      "lessonId": "k1-l2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l2-1",
+      "lessonId": "k1-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Worked example. Read how the answer is built.",
+      "hints": [
+        "My name is = Minun nimeni on",
+        "Then add the name: Rahim."
+      ],
+      "explanation": "Step 1: Minun nimeni on = My name is. Step 2: add the name. → Minun nimeni on Rahim. (Nimeni on Rahim. is also correct.)",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "My name is Rahim.",
+      "acceptedAnswers": [
+        "Minun nimeni on Rahim.",
+        "Nimeni on Rahim."
+      ],
+      "mistakes": [
+        {
+          "match": "Minä olen Rahim.",
+          "feedback": "Good: that is a correct way to say who you are (I am Rahim). This task practises “My name is …”: Minun nimeni on Rahim."
+        },
+        {
+          "match": "Olen Rahim.",
+          "feedback": "Good: that means I am Rahim. This task practises “My name is …”: Minun nimeni on Rahim."
+        },
+        {
+          "match": "Minun nimi on Rahim.",
+          "feedback": "In standard Finnish, nimi gets the my-ending: Minun nimeni on Rahim. (Mun nimi on … is spoken Finnish.)"
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l2-2",
+      "lessonId": "k1-l2",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Write the missing word.",
+      "hints": [
+        "You need “your name”.",
+        "nime _ _ (the ending for “your” is -si)",
+        "nimesi"
+      ],
+      "explanation": "Mikä sinun nimesi on? The ending -si means your.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "nimeni",
+          "feedback": "nimeni = MY name. In the question you ask about YOUR name: nimesi."
+        },
+        {
+          "match": "nimi",
+          "feedback": "Good word! In this chunk it has the your-ending: nimesi."
+        }
+      ],
+      "sentence": "Mikä sinun ___ on?",
+      "translation": "What is your name?",
+      "acceptedAnswers": [
+        "nimesi"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-3",
+      "lessonId": "k1-l2",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Write the missing question word.",
+      "hints": [
+        "The answer is a person.",
+        "For people use k _ k _"
+      ],
+      "explanation": "The answer is a person (Laura), so the question word is kuka (who).",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Mikä",
+          "feedback": "mikä = what (things, names). For a person, use kuka: Kuka hän on?"
+        }
+      ],
+      "sentence": "___ hän on? – Hän on Laura.",
+      "translation": "Who is she? – She is Laura.",
+      "acceptedAnswers": [
+        "Kuka"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-4",
+      "lessonId": "k1-l2",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Choose the right question.",
+      "hints": [
+        "You ask about another person (hän)."
+      ],
+      "explanation": "Kuka hän on? = Who is she? You ask Laura about another person, so you use hän.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "You ask Laura about a woman at the door. You want to know who she is. What do you ask?",
+      "options": [
+        "Kuka hän on?",
+        "Mikä sinun nimesi on?",
+        "Mitä kuuluu?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l2-5",
+      "lessonId": "k1-l2",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Choose the best answer.",
+      "hints": [
+        "She asks about YOUR name."
+      ],
+      "explanation": "She asks about your name, so you say: Minun nimeni on … (Hän on … is about another person.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Laura asks Rahim: Mikä sinun nimesi on? What does Rahim answer?",
+      "options": [
+        "Minun nimeni on Rahim.",
+        "Hän on Rahim.",
+        "Kiitos, hyvää."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l2-6",
+      "lessonId": "k1-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [
+        "Question word first.",
+        "Kuka … on?"
+      ],
+      "explanation": "Kuka (who) + hän (he/she) + on (is): Kuka hän on?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Mikä hän on?",
+          "feedback": "Mikä hän on? asks what he is (for example, his job). To ask who he is, use kuka: Kuka hän on?"
+        },
+        {
+          "match": "Kuka han on",
+          "feedback": "Check the dots: hän has ä."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Who is he?",
+      "acceptedAnswers": [
+        "Kuka hän on?"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-7",
+      "lessonId": "k1-l2",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "The question word comes first."
+      ],
+      "explanation": "The question word Mikä comes first: Mikä sinun nimesi on? (Mikä on sinun nimesi? is also correct.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Mikä",
+        "sinun",
+        "nimesi",
+        "on"
+      ],
+      "translation": "What is your name?",
+      "acceptedAnswers": [
+        "Mikä sinun nimesi on?",
+        "Mikä on sinun nimesi?"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-8",
+      "lessonId": "k1-l2",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Write a mini-introduction with your Pencil: greet, say your name, and say “Nice to meet you!”. Use your own name.",
+      "hints": [],
+      "explanation": "Compare with the model. Your name is different, of course.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Hei! Minun nimeni on Rahim. Hauska tutustua!",
+      "rubric": [
+        "I greeted (Hei! or Hyvää päivää!).",
+        "I wrote Minun nimeni on + my name.",
+        "I wrote Hauska tutustua! correctly."
+      ],
+      "height": 180
+    },
+    {
+      "id": "ex-k1-l2-9",
+      "lessonId": "k1-l2",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Minun nimeni on Jussi = My name is Jussi. Hän on opettaja = She is a teacher.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei! Mikä sinun nimesi on?",
+          "en": "Hi! What is your name?",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Minun nimeni on Jussi. Hauska tutustua!",
+          "en": "My name is Jussi. Nice to meet you!",
+          "speaker": "Man"
+        },
+        {
+          "fi": "Hauska tutustua! Kuka hän on?",
+          "en": "Nice to meet you! Who is she?",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Hän on Laura. Hän on opettaja.",
+          "en": "She is Laura. She is a teacher.",
+          "speaker": "Jussi"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the man’s name?",
+          "options": [
+            "Rahim",
+            "Jussi",
+            "Sara"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Who is Laura?",
+          "options": [
+            "A student",
+            "A teacher",
+            "A neighbour"
+          ],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l2-10",
+      "lessonId": "k1-l2",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-spoken-recognition"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Listen to the spoken question. What does it mean?",
+      "hints": [],
+      "explanation": "Mikä sun nimi on? is spoken Finnish for Mikä sinun nimesi on? (What is your name?)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mikä sun nimi on?",
+      "question": "You hear spoken Finnish. What does the person ask?",
+      "options": [
+        "What is your name?",
+        "How are you?",
+        "Who is she?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l2-11",
+      "lessonId": "k1-l2",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Listen to the question. Answer out loud with a greeting, your name and “Nice to meet you!”.",
+      "hints": [],
+      "explanation": "Greeting + name + Hauska tutustua: a complete first meeting.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Hei! Mikä sinun nimesi on?",
+      "questionEn": "Hi! What is your name?",
+      "modelAnswers": [
+        "Hei! Minun nimeni on Rahim. Hauska tutustua!",
+        "Hei! Minä olen Rahim. Hauska tutustua!"
+      ],
+      "rubric": [
+        "I said my name in a full sentence.",
+        "I said Hauska tutustua!",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k1-l2-12",
+      "lessonId": "k1-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "Nice to meet you = Hauska tutustua. Learn it as one piece.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Hauska tutusta",
+          "feedback": "Almost: the last word ends in -tua: tutustua."
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Nice to meet you!",
+      "acceptedAnswers": [
+        "Hauska tutustua!",
+        "Hauska tavata!"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-13",
+      "lessonId": "k1-l2",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Check: write the missing word.",
+      "hints": [],
+      "explanation": "You answer about another person with Hän on … (He is …).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Minä",
+          "feedback": "minä = I. You talk about another person: Hän on Jussi."
+        },
+        {
+          "match": "Se",
+          "feedback": "se is spoken Finnish for he/she. It’s fine in speech. For writing, use hän: Hän on Jussi."
+        }
+      ],
+      "sentence": "Kuka hän on? – ___ on Jussi.",
+      "translation": "Who is he? – He is Jussi.",
+      "acceptedAnswers": [
+        "Hän"
+      ]
+    },
+    {
+      "id": "ex-k1-l2-14",
+      "lessonId": "k1-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k1-l1",
+        "k0-l4"
+      ],
+      "prompt": "Check: what does it mean in English?",
+      "hints": [],
+      "explanation": "Mikä sinun nimesi on? = What is your name?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "fi-en",
+      "source": "Mikä sinun nimesi on?",
+      "acceptedAnswers": [
+        "What is your name?",
+        "What’s your name?",
+        "What is your name"
+      ]
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l2-nimeni-chunk",
+      "lessonId": "k1-l2",
+      "conceptIds": [
+        "c-name-chunks"
+      ],
+      "title": "Minun nimeni on … / Mikä sinun nimesi on?",
+      "meaning": "*Minun nimeni on Rahim.* = My name is Rahim. *Mikä sinun nimesi on?* = What is your name?",
+      "why": "Finnish says “my” twice: the word *minun* AND the ending {|ni} on *nimi*. For “your”: *sinun* + {|si}. You will learn these endings later. For now, learn the two sentences as pieces.",
+      "wordByWord": [
+        {
+          "fi": "Minun",
+          "en": "my"
+        },
+        {
+          "fi": "{nime|ni}",
+          "en": "name (+ my)",
+          "note": "the ending -ni also means my"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        },
+        {
+          "fi": "Rahim",
+          "en": "Rahim"
+        }
+      ],
+      "simpler": [
+        "Copy the frame: *Minun nimeni on* ___ . Put your name in the gap.",
+        "Think of *nimeni* as “my-name” in one word, and *nimesi* as “your-name”.",
+        "If you forget the frame, *Minä olen Rahim.* also works."
+      ],
+      "examples": [
+        {
+          "fi": "Minun nimeni on Sara.",
+          "en": "My name is Sara."
+        },
+        {
+          "fi": "Mikä sinun nimesi on?",
+          "en": "What is your name?"
+        },
+        {
+          "fi": "Nimeni on Rahim.",
+          "en": "My name is Rahim. (minun can be left out)"
+        }
+      ],
+      "compare": "*Minun nimeni on Rahim.* (My name is Rahim.) vs *Minä olen Rahim.* (I am Rahim.): both are correct ways to say your name.",
+      "practice": {
+        "question": "How do you say “My name is Sara”?",
+        "answer": "Minun nimeni on Sara."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l2-kuka-mika",
+      "lessonId": "k1-l2",
+      "conceptIds": [
+        "c-question-words"
+      ],
+      "title": "kuka or mikä?",
+      "meaning": "*kuka* = who (for people). *mikä* = what (for things, and in *Mikä sinun nimesi on?*).",
+      "why": "Finnish uses a different question word for people and for things. The question word comes first in the sentence.",
+      "wordByWord": [
+        {
+          "fi": "Kuka",
+          "en": "who"
+        },
+        {
+          "fi": "hän",
+          "en": "he / she"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        }
+      ],
+      "simpler": [
+        "A person? → *kuka*. A thing or a name? → *mikä*.",
+        "In English you start a question with who/what. Finnish does the same: *Kuka …? Mikä …?*"
+      ],
+      "examples": [
+        {
+          "fi": "Kuka hän on? – Hän on Jussi.",
+          "en": "Who is he? – He is Jussi."
+        },
+        {
+          "fi": "Mikä sinun nimesi on? – Minun nimeni on Sara.",
+          "en": "What is your name? – My name is Sara."
+        }
+      ],
+      "compare": "English asks “What is your name?” and Finnish also uses *mikä* (what) for names. But for “Who is he?” use *kuka*.",
+      "practice": {
+        "question": "You point at a man and ask Laura who he is. What do you say?",
+        "answer": "Kuka hän on?"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l2-han-on",
+      "lessonId": "k1-l2",
+      "conceptIds": [
+        "c-han",
+        "c-olla"
+      ],
+      "title": "Hän on … (he is / she is)",
+      "meaning": "*Hän on Laura.* = She is Laura. *Hän on Jussi.* = He is Jussi.",
+      "why": "*hän* is both he and she. *on* means is. Finnish does not show if the person is a man or a woman here.",
+      "wordByWord": [
+        {
+          "fi": "Hän",
+          "en": "he / she"
+        },
+        {
+          "fi": "on",
+          "en": "is"
+        },
+        {
+          "fi": "opettaja",
+          "en": "teacher",
+          "note": "no word for “a”"
+        }
+      ],
+      "simpler": [
+        "One word for he and she: *hän*. Easy!",
+        "Point at a person and say *Hän on* + name."
+      ],
+      "examples": [
+        {
+          "fi": "Hän on opettaja.",
+          "en": "She is a teacher. / He is a teacher."
+        },
+        {
+          "fi": "Hän on Rahim.",
+          "en": "He is Rahim."
+        }
+      ],
+      "compare": "*Minä olen Rahim.* (I am) vs *Hän on Rahim.* (he is). In spoken Finnish people often say *se on* for *hän on*. Write *hän*.",
+      "practice": {
+        "question": "Say “He is a teacher.”",
+        "answer": "Hän on opettaja."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l2-hauska-tutustua",
+      "lessonId": "k1-l2",
+      "conceptIds": [
+        "c-greetings"
+      ],
+      "title": "Hauska tutustua!",
+      "meaning": "*Hauska tutustua!* = Nice to meet you!",
+      "why": "You say it at a first meeting, often after the names. The other person usually says it back.",
+      "wordByWord": [
+        {
+          "fi": "Hauska",
+          "en": "nice / fun"
+        },
+        {
+          "fi": "tutustua",
+          "en": "to get to know"
+        }
+      ],
+      "simpler": [
+        "First meeting → names → *Hauska tutustua!*",
+        "Word by word it is “nice to get to know (you)”. Just say it with a smile."
+      ],
+      "examples": [
+        {
+          "fi": "Minun nimeni on Sara. Hauska tutustua!",
+          "en": "My name is Sara. Nice to meet you!"
+        },
+        {
+          "fi": "Hauska tutustua!",
+          "en": "Nice to meet you too!"
+        }
+      ],
+      "compare": "*Hauska tutustua* is for the first meeting only. Next time just say *Hei!* or *Mitä kuuluu?*",
+      "practice": {
+        "question": "You meet Jussi for the first time. He says his name. What do you say?",
+        "answer": "Hauska tutustua!"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say Minun nimeni on … with your own name three times. Then ask an imaginary classmate: Mikä sinun nimesi on?"
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

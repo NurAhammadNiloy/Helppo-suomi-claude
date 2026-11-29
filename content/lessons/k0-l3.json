@@ -1,0 +1,1184 @@
+{
+  "id": "k0-l3",
+  "unitId": "k0",
+  "order": 4,
+  "kind": "lesson",
+  "titleFi": "Lyhyt ja pitkä",
+  "titleEn": "Short and long sounds",
+  "revision": 1,
+  "minutes": 18,
+  "prerequisiteIds": [
+    "k0-l2"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k0-length",
+      "canDo": "I can hear and write the difference between short and long vowels and consonants in familiar words.",
+      "cefr": "A1 (aligned): phonological control"
+    }
+  ],
+  "pages": [
+    {
+      "id": "k0-l3-p1",
+      "revision": 2,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b1",
+          "type": "heading",
+          "text": "Lyhyt ja pitkä — Short and long sounds",
+          "level": 1
+        },
+        {
+          "id": "k0-l3-b2",
+          "type": "goals",
+          "items": [
+            "You can hear if a sound is short or long.",
+            "You can write double letters correctly: tuli, tuuli, tulli."
+          ]
+        },
+        {
+          "id": "k0-l3-b3",
+          "type": "warmup",
+          "prompt": "Warm-up from lesson 2: listen, say the word, then write it in the air with your finger. What does it mean?",
+          "items": [
+            {
+              "fi": "äiti",
+              "en": "mother"
+            },
+            {
+              "fi": "yö",
+              "en": "night"
+            },
+            {
+              "fi": "kynä",
+              "en": "pen"
+            }
+          ]
+        },
+        {
+          "id": "k0-l3-b4",
+          "type": "dialogue",
+          "title": "At the airport",
+          "helpIds": [
+            "h-k0-l3-dialogue"
+          ],
+          "illustrationId": "il-k0-airport",
+          "situation": "Rahim and Sara arrive at Helsinki airport after a trip. Sara points at a sign.",
+          "lines": [
+            {
+              "speaker": "Sara",
+              "fi": "Rahim, tulli!",
+              "en": "Rahim, customs!"
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Tuli?",
+              "en": "Fire?",
+              "note": "He says the l too short. That is a different word!"
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Ei, tulli! Tul-li.",
+              "en": "No, customs!",
+              "note": "ei = no. Sara says it slowly."
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Ai, tulli. Kiitos!",
+              "en": "Oh, customs. Thanks!"
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Brr… tuuli!",
+              "en": "Brr… the wind!",
+              "note": "Outside, a cold wind is blowing."
+            }
+          ]
+        },
+        {
+          "id": "k0-l3-b5",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k0-l3-breakdown"
+          ],
+          "sentence": {
+            "fi": "Ei, tulli!",
+            "en": "No, (I said) customs!"
+          },
+          "parts": [
+            {
+              "fi": "Ei",
+              "en": "no"
+            },
+            {
+              "fi": "tulli",
+              "en": "customs",
+              "role": "noun · tul-li"
+            }
+          ],
+          "explanation": "In English you would add “I said”. Finnish keeps it short: just two words. Listen to the long *ll*: the syllables split between the two l letters, tul-li."
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k0-l3-b7",
+          "type": "vocab",
+          "title": "Seven words: short or long?",
+          "vocabIds": [
+            "v-k0-tuli",
+            "v-k0-tuuli",
+            "v-k0-tulli",
+            "v-k0-kisa",
+            "v-k0-kissa",
+            "v-k0-mato",
+            "v-k0-matto"
+          ]
+        },
+        {
+          "id": "k0-l3-b8",
+          "type": "rule",
+          "title": "A double letter = a longer sound = a different word",
+          "helpIds": [
+            "h-k0-l3-rule"
+          ],
+          "conceptIds": [
+            "c-length"
+          ],
+          "explanation": "When Finnish writes a letter twice, you hold that sound longer. This can happen with vowels (*uu*) or consonants (*ll, ss, tt*). Length changes the meaning, so always write the double letter.",
+          "table": {
+            "headers": [
+              "Short",
+              "Long vowel",
+              "Long consonant"
+            ],
+            "rows": [
+              [
+                "tu-li (fire)",
+                "t*uu*-li (wind)",
+                "tu*l-l*i (customs)"
+              ],
+              [
+                "ki-sa (race)",
+                "—",
+                "ki*s-s*a (cat)"
+              ],
+              [
+                "ma-to (worm)",
+                "—",
+                "ma*t-t*o (rug)"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "tuli – tuuli",
+              "en": "fire – wind",
+              "note": "short u vs long uu"
+            },
+            {
+              "fi": "kisa – kissa",
+              "en": "race – cat",
+              "note": "short s vs long ss"
+            },
+            {
+              "fi": "mato – matto",
+              "en": "worm – rug",
+              "note": "short t vs long tt"
+            }
+          ]
+        },
+        {
+          "id": "k0-l3-b9",
+          "type": "image",
+          "illustrationId": "il-k0-length-bars",
+          "caption": "Each letter gets a bar. An orange bar = the sound is held longer.",
+          "width": 520,
+          "helpIds": [
+            "h-k0-l3-rule"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b10",
+          "type": "soundPairs",
+          "title": "Listen to the groups",
+          "helpIds": [
+            "h-k0-l3-pairs"
+          ],
+          "explanation": "Play each group. Then play one word and guess it before you look.",
+          "pairs": [
+            [
+              {
+                "fi": "tuli",
+                "en": "fire"
+              },
+              {
+                "fi": "tuuli",
+                "en": "wind"
+              },
+              {
+                "fi": "tulli",
+                "en": "customs"
+              }
+            ],
+            [
+              {
+                "fi": "kisa",
+                "en": "race"
+              },
+              {
+                "fi": "kissa",
+                "en": "cat"
+              }
+            ],
+            [
+              {
+                "fi": "mato",
+                "en": "worm"
+              },
+              {
+                "fi": "matto",
+                "en": "rug"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "k0-l3-b11",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Hold the consonant",
+          "text": "For *ss* or *tt*, stop for a tiny moment in the middle: *kis…sa*, *mat…to*. The syllables split between the two letters.",
+          "helpIds": [
+            "h-k0-l3-rule"
+          ]
+        },
+        {
+          "id": "k0-l3-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k0-l3-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-1"
+        },
+        {
+          "id": "k0-l3-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-2"
+        },
+        {
+          "id": "k0-l3-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-3"
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b16",
+          "type": "heading",
+          "text": "On your own",
+          "level": 2
+        },
+        {
+          "id": "k0-l3-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-4"
+        },
+        {
+          "id": "k0-l3-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-5"
+        },
+        {
+          "id": "k0-l3-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-6"
+        },
+        {
+          "id": "k0-l3-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-7"
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-8"
+        },
+        {
+          "id": "k0-l3-b22",
+          "type": "heading",
+          "text": "Listen and speak",
+          "level": 2
+        },
+        {
+          "id": "k0-l3-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-9"
+        },
+        {
+          "id": "k0-l3-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-10"
+        },
+        {
+          "id": "k0-l3-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-11"
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k0-l3-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-12"
+        },
+        {
+          "id": "k0-l3-b27",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k0-l3-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-13"
+        },
+        {
+          "id": "k0-l3-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-14"
+        },
+        {
+          "id": "k0-l3-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k0-l3-15"
+        },
+        {
+          "id": "k0-l3-b31",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "A double letter = a longer sound.",
+            "*tuli* (fire) – *tuuli* (wind) – *tulli* (customs)",
+            "*kisa* (race) – *kissa* (cat), *mato* (worm) – *matto* (rug)",
+            "Never drop a double letter in writing."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-tuli",
+      "fi": "tuli",
+      "en": "fire",
+      "pos": "noun",
+      "syllables": "tu-li",
+      "illustrationId": "il-k0-tuli",
+      "example": {
+        "fi": "Tuli ja yö.",
+        "en": "Fire and night.",
+        "note": "ja = and"
+      },
+      "bn": "আগুন"
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-tuuli",
+      "fi": "tuuli",
+      "en": "wind",
+      "pos": "noun",
+      "syllables": "tuu-li",
+      "illustrationId": "il-k0-tuuli",
+      "example": {
+        "fi": "Tuuli ja metsä.",
+        "en": "Wind and a forest."
+      },
+      "bn": "বাতাস"
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-tulli",
+      "fi": "tulli",
+      "en": "customs (at the airport or border)",
+      "pos": "noun",
+      "syllables": "tul-li",
+      "illustrationId": "il-k0-tulli",
+      "example": {
+        "fi": "Rahim, tulli!",
+        "en": "Rahim, customs!"
+      }
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-kisa",
+      "fi": "kisa",
+      "en": "competition, race",
+      "pos": "noun",
+      "syllables": "ki-sa",
+      "illustrationId": "il-k0-kisa",
+      "example": {
+        "fi": "Kisa ja kissa.",
+        "en": "A race and a cat."
+      },
+      "bn": "প্রতিযোগিতা"
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-kissa",
+      "fi": "kissa",
+      "en": "cat",
+      "pos": "noun",
+      "syllables": "kis-sa",
+      "illustrationId": "il-k0-kissa",
+      "example": {
+        "fi": "Kissa ja matto.",
+        "en": "A cat and a rug."
+      },
+      "bn": "বিড়াল"
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-mato",
+      "fi": "mato",
+      "en": "worm",
+      "pos": "noun",
+      "syllables": "ma-to",
+      "illustrationId": "il-k0-mato",
+      "example": {
+        "fi": "Mato ja metsä.",
+        "en": "A worm and a forest."
+      },
+      "bn": "কেঁচো"
+    },
+    {
+      "lessonId": "k0-l3",
+      "id": "v-k0-matto",
+      "fi": "matto",
+      "en": "rug, carpet",
+      "pos": "noun",
+      "syllables": "mat-to",
+      "illustrationId": "il-k0-matto",
+      "example": {
+        "fi": "Matto ja pöytä.",
+        "en": "A rug and a table."
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [
+        "Is the long sound at the start (uu) or in the middle (ll)?"
+      ],
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l3-1",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tuuli",
+      "prompt": "Worked example: listen. The answer is “tuuli”: the u is long. Listen again and choose it.",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 1,
+      "explanation": "tuuli (wind): the vowel uu is long. tuli has short sounds; tulli has a long l.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [
+        "A cat has a long s.",
+        "Two letters.",
+        "ss → kissa"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l3-2",
+      "kind": "fill-blank",
+      "skillIds": [
+        "sk-sound-length"
+      ],
+      "sentence": "ki___a",
+      "translation": "cat",
+      "prompt": "Write the missing letters.",
+      "acceptedAnswers": [
+        "ss"
+      ],
+      "explanation": "kissa = cat (long s). kisa = race.",
+      "mistakes": [
+        {
+          "match": "s",
+          "feedback": "With one s you get kisa (race). A cat is kissa: write two s letters."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [
+        "Is there a little hold before the last syllable?"
+      ],
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l3-3",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "matto",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "mato",
+        "matto"
+      ],
+      "correctIndex": 1,
+      "explanation": "matto (rug): long t, mat-to.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-4",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "kisa",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "kisa",
+        "kissa"
+      ],
+      "correctIndex": 0,
+      "explanation": "kisa (race): short s, ki-sa.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-5",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tulli",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 2,
+      "explanation": "tulli (customs): long l, tul-li.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-6",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "mato",
+      "prompt": "Listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "mato",
+        "matto"
+      ],
+      "correctIndex": 0,
+      "explanation": "mato (worm): short t, ma-to.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [
+        "Words: tuli, tuuli, tulli, kissa, mato, matto."
+      ],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-7",
+      "kind": "image-match",
+      "skillIds": [
+        "sk-vocab-k0-l3",
+        "sk-sound-length"
+      ],
+      "prompt": "Write the Finnish word for each picture. Count the letters carefully.",
+      "items": [
+        {
+          "illustrationId": "il-k0-tuli",
+          "answer": "tuli"
+        },
+        {
+          "illustrationId": "il-k0-tuuli",
+          "answer": "tuuli"
+        },
+        {
+          "illustrationId": "il-k0-tulli",
+          "answer": "tulli"
+        },
+        {
+          "illustrationId": "il-k0-kissa",
+          "answer": "kissa"
+        },
+        {
+          "illustrationId": "il-k0-mato",
+          "answer": "mato"
+        },
+        {
+          "illustrationId": "il-k0-matto",
+          "answer": "matto"
+        }
+      ],
+      "explanation": "fire = tuli, wind = tuuli, customs = tulli, cat = kissa, worm = mato, rug = matto.",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l3-8",
+      "kind": "handwritten",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-sound-length"
+      ],
+      "height": 200,
+      "prompt": "Write each pair with your Pencil. Draw a line under the long sound: tuli – tuuli – tulli, kisa – kissa, mato – matto.",
+      "modelAnswer": "tuli – tuuli – tulli\nkisa – kissa\nmato – matto",
+      "rubric": [
+        "I wrote all seven words.",
+        "I wrote the double letters (uu, ll, ss, tt).",
+        "I underlined the long sounds."
+      ],
+      "explanation": "The long sounds are: uu in tuuli, ll in tulli, ss in kissa, tt in matto.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-9",
+      "kind": "comprehension",
+      "mode": "listen",
+      "skillIds": [
+        "sk-listening",
+        "sk-vocab-k0-l3",
+        "sk-sound-length"
+      ],
+      "prompt": "Listen first. Then answer. (The text appears after you answer.)",
+      "passage": [
+        {
+          "speaker": "Jussi",
+          "fi": "Kissa ja matto.",
+          "en": "A cat and a rug."
+        },
+        {
+          "speaker": "Jussi",
+          "fi": "Tuuli ja metsä.",
+          "en": "Wind and a forest."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which animal do you hear?",
+          "options": [
+            "a cat",
+            "a worm"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Which word do you hear with metsä (forest)?",
+          "options": [
+            "fire",
+            "wind",
+            "customs"
+          ],
+          "correctIndex": 1
+        }
+      ],
+      "explanation": "kissa = cat (not kisa). tuuli = wind (not tuli or tulli).",
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "id": "ex-k0-l3-10",
+      "kind": "oral",
+      "skillIds": [
+        "sk-speaking",
+        "sk-sound-length"
+      ],
+      "prompt": "Listen. Then record yourself saying the three words. Play back your recording and compare it with the model.",
+      "questionFi": "tuli – tuuli – tulli",
+      "questionEn": "fire – wind – customs",
+      "modelAnswers": [
+        "tuli, tuuli, tulli"
+      ],
+      "rubric": [
+        "Understandable.",
+        "My uu in tuuli was clearly longer.",
+        "I held the ll in tulli."
+      ],
+      "explanation": "Self-check only. The app does not score pronunciation.",
+      "grading": "self-assessed"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-11",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-sound-length"
+      ],
+      "audioFi": "kissa",
+      "translation": "cat",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "kissa"
+      ],
+      "explanation": "kissa: long s.",
+      "mistakes": [
+        {
+          "match": "kisa",
+          "feedback": "kisa means race. You heard a long s: kissa."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-12",
+      "kind": "dictation",
+      "skillIds": [
+        "sk-dictation",
+        "sk-sound-length"
+      ],
+      "audioFi": "tuuli",
+      "translation": "wind",
+      "prompt": "Listen and write the word.",
+      "acceptedAnswers": [
+        "tuuli"
+      ],
+      "explanation": "tuuli: long u.",
+      "mistakes": [
+        {
+          "match": "tuli",
+          "feedback": "tuli means fire. You heard a long u: tuuli."
+        },
+        {
+          "match": "tulli",
+          "feedback": "tulli means customs (long l). You heard a long u: tuuli."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-13",
+      "kind": "translate",
+      "skillIds": [
+        "sk-vocab-k0-l3",
+        "sk-sound-length"
+      ],
+      "direction": "en-fi",
+      "source": "cat",
+      "prompt": "Check: write it in Finnish.",
+      "acceptedAnswers": [
+        "kissa"
+      ],
+      "explanation": "cat = kissa (two s).",
+      "mistakes": [
+        {
+          "match": "kisa",
+          "feedback": "kisa is a race. Cat needs a long s: kissa."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-14",
+      "kind": "translate",
+      "skillIds": [
+        "sk-vocab-k0-l3"
+      ],
+      "direction": "fi-en",
+      "source": "matto",
+      "prompt": "Check: what does it mean? Write it in English.",
+      "acceptedAnswers": [
+        "rug",
+        "a rug",
+        "carpet",
+        "a carpet",
+        "mat",
+        "a mat",
+        "the rug",
+        "the carpet",
+        "the mat"
+      ],
+      "explanation": "matto (long t) = rug. mato (short t) = worm.",
+      "mistakes": [
+        {
+          "match": "worm",
+          "feedback": "worm is mato (short t). matto with tt is a rug."
+        }
+      ],
+      "grading": "objective"
+    },
+    {
+      "lessonId": "k0-l3",
+      "prerequisiteIds": [
+        "k0-l2"
+      ],
+      "hints": [],
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "id": "ex-k0-l3-15",
+      "kind": "choice",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "audioFi": "tuli",
+      "prompt": "Check: listen. Which word do you hear?",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 0,
+      "explanation": "tuli (fire): all sounds are short.",
+      "grading": "objective"
+    }
+  ],
+  "help": [
+    {
+      "lessonId": "k0-l3",
+      "conceptIds": [
+        "c-length"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l3-dialogue",
+      "title": "At the airport",
+      "meaning": "Sara shows Rahim the customs sign (*tulli*). Rahim says *tuli* (fire) by mistake, because he makes the l too short. Sara corrects him. Outside, the wind (*tuuli*) is cold.",
+      "why": "The joke shows the main idea of this lesson: in Finnish, a short or long sound makes a different word.",
+      "wordByWord": [
+        {
+          "fi": "Ei",
+          "en": "no"
+        },
+        {
+          "fi": "tulli",
+          "en": "customs"
+        },
+        {
+          "fi": "tul-li",
+          "en": "(said slowly, beat by beat)"
+        }
+      ],
+      "simpler": [
+        "Rahim wanted to say “customs” but said “fire”. One l instead of two changed the word.",
+        "Imagine saying “sheep” but people hear “ship”. Rahim had the same problem with *tulli* and *tuli*."
+      ],
+      "examples": [
+        {
+          "fi": "Tuli?",
+          "en": "Fire?"
+        },
+        {
+          "fi": "Ei, tulli!",
+          "en": "No, customs!"
+        },
+        {
+          "fi": "Tuuli!",
+          "en": "Wind!"
+        }
+      ],
+      "compare": "*tuli* (fire) – *tuuli* (wind) – *tulli* (customs).",
+      "practice": {
+        "question": "Which word is on the airport sign: tuli or tulli?",
+        "answer": "tulli (customs)"
+      }
+    },
+    {
+      "lessonId": "k0-l3",
+      "conceptIds": [
+        "c-length"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l3-breakdown",
+      "title": "Ei, tulli!",
+      "meaning": "“No, customs!” (In natural English: “No, I said customs!”)",
+      "why": "Finnish can answer with very few words. Here *ei* means “no”. You will learn *ei* properly later.",
+      "wordByWord": [
+        {
+          "fi": "Ei",
+          "en": "no"
+        },
+        {
+          "fi": "tulli",
+          "en": "customs",
+          "note": "tul-li: the syllables split between the two l letters."
+        }
+      ],
+      "simpler": [
+        "Sara uses two words to correct Rahim: “No, customs!”",
+        "Look at the middle of *tulli*: two l letters, so you stop a tiny moment on the l."
+      ],
+      "examples": [
+        {
+          "fi": "Ei, tulli!",
+          "en": "No, customs!"
+        },
+        {
+          "fi": "Ei, kissa!",
+          "en": "No, cat!"
+        }
+      ],
+      "practice": {
+        "question": "Where do the syllables split in “tulli”?",
+        "answer": "tul-li (between the two l letters)"
+      }
+    },
+    {
+      "lessonId": "k0-l3",
+      "conceptIds": [
+        "c-length"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l3-rule",
+      "title": "Double letter = longer sound",
+      "meaning": "When a letter is written twice, you say that sound longer. It is not a stronger or louder sound, just longer.",
+      "why": "Length changes the meaning. *kisa* (race) and *kissa* (cat) are different words. So in writing, the double letter is never optional.",
+      "simpler": [
+        "Think of time: one letter = one beat of time, two letters = two beats. *tu-li* is quick; in *tuu-li* the u lasts two beats.",
+        "For long consonants (kissa, matto), make a tiny pause or “hold” before you finish: kis… sa, mat… to. Like when you say “hot tea” in English: the t is held.",
+        "Clap the beats: *ki-sa* has two short claps. *kis-sa* has two claps with a little stop in the middle."
+      ],
+      "examples": [
+        {
+          "fi": "tuli – tuuli",
+          "en": "fire – wind",
+          "note": "long vowel uu"
+        },
+        {
+          "fi": "kisa – kissa",
+          "en": "race – cat",
+          "note": "long consonant ss"
+        },
+        {
+          "fi": "mato – matto",
+          "en": "worm – rug",
+          "note": "long consonant tt"
+        }
+      ],
+      "compare": "Long vowel: *tuuli* (uu). Long consonant: *tulli* (ll). Both are “long”, but in different places in the word.",
+      "practice": {
+        "question": "Write the Finnish word for “cat”. How many s letters?",
+        "answer": "kissa – two s letters."
+      }
+    },
+    {
+      "lessonId": "k0-l3",
+      "conceptIds": [
+        "c-length"
+      ],
+      "reviewStatus": "ai-reviewed",
+      "id": "h-k0-l3-pairs",
+      "title": "Sound pairs: short or long",
+      "meaning": "Each group has the same letters, but one sound is short or long. Every word means something different.",
+      "why": "Listening to pairs trains your ear to notice length. This also helps later with grammar endings.",
+      "simpler": [
+        "Play two words and ask yourself: which one is “slower” in the middle?",
+        "Watch the bars in the picture: an orange bar is a held sound."
+      ],
+      "examples": [
+        {
+          "fi": "tuli",
+          "en": "fire"
+        },
+        {
+          "fi": "tuuli",
+          "en": "wind"
+        },
+        {
+          "fi": "tulli",
+          "en": "customs"
+        }
+      ],
+      "compare": "*mato* (worm) vs *matto* (rug): a worm on a rug is a funny way to remember them.",
+      "practice": {
+        "question": "Which word has a long t: mato or matto?",
+        "answer": "matto"
+      }
+    }
+  ],
+  "practiseNext": [
+    "Say tuli – tuuli – tulli three times. Hold the double letters a little longer.",
+    "Next lesson: the people words minä, sinä, hän (k0-l4)."
+  ],
+  "reviewStatus": "ai-reviewed"
+}

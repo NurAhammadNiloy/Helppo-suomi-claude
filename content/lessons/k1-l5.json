@@ -1,0 +1,1359 @@
+{
+  "id": "k1-l5",
+  "unitId": "k1",
+  "order": 5,
+  "titleFi": "Oletko sinä opiskelija?",
+  "titleEn": "Are you a student? Yes/no questions",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k1-l3"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k1-yesno-ask",
+      "canDo": "I can ask simple yes/no questions with olla (Oletko sinä …? Onko hän …?).",
+      "cefr": "A1 (aligned): Information exchange"
+    },
+    {
+      "id": "obj-k1-yesno-answer",
+      "canDo": "I can answer with Olen. / En ole., and understand joo / ei in speech.",
+      "cefr": "A1 (aligned): Overall spoken interaction"
+    }
+  ],
+  "authorNotes": "En ole / Ei ole appear here only as fixed short answers (CURRICULUM k1-l5); the full negative paradigm is taught in k1-l6. Ymmärrätkö/Ymmärrän are chunks (gradation not explained).",
+  "pages": [
+    {
+      "id": "k1-l5-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1700,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b1",
+          "type": "heading",
+          "text": "Oletko sinä opiskelija? — Are you a student?",
+          "level": 1
+        },
+        {
+          "id": "k1-l5-b2",
+          "type": "goals",
+          "items": [
+            "Ask yes/no questions: Oletko sinä …? Onko hän …?",
+            "Answer with Olen. / En ole., and understand joo in speech."
+          ]
+        },
+        {
+          "id": "k1-l5-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Sinä olet opiskelija.",
+              "en": "You are a student."
+            },
+            {
+              "fi": "Hän on kotona.",
+              "en": "He is at home."
+            },
+            {
+              "fi": "En ymmärrä.",
+              "en": "I don’t understand."
+            }
+          ]
+        },
+        {
+          "id": "k1-l5-b4",
+          "type": "dialogue",
+          "title": "Coffee break",
+          "situation": "A break between classes. Rahim and Sara have coffee at the university café.",
+          "illustrationId": "il-k1-coffee-break",
+          "helpIds": [
+            "h-k1-l5-ko-question",
+            "h-k1-l5-short-answers"
+          ],
+          "lines": [
+            {
+              "fi": "Rahim, oletko sinä opiskelija yliopistossa?",
+              "en": "Rahim, are you a student at the university?",
+              "speaker": "Sara",
+              "spoken": "Rahim, ootsä opiskelija yliopistossa?"
+            },
+            {
+              "fi": "Olen. Entä sinä?",
+              "en": "Yes, I am. And you?",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Olen.",
+              "en": "Yes, I am.",
+              "speaker": "Sara",
+              "spoken": "Joo, oon."
+            },
+            {
+              "fi": "Onko Jussi opiskelija?",
+              "en": "Is Jussi a student?",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Ei ole. Hän on opettaja.",
+              "en": "No, he isn’t. He is a teacher.",
+              "speaker": "Sara"
+            }
+          ]
+        },
+        {
+          "id": "k1-l5-b5",
+          "type": "dialogue",
+          "title": "Back in class",
+          "situation": "Laura explains something. Then she checks.",
+          "helpIds": [
+            "h-k1-l5-ymmarratko"
+          ],
+          "lines": [
+            {
+              "fi": "Ymmärrätkö, Rahim?",
+              "en": "Do you understand, Rahim?",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "Ymmärrän.",
+              "en": "Yes, I understand.",
+              "speaker": "Rahim"
+            },
+            {
+              "fi": "Entä sinä, Sara? Ymmärrätkö?",
+              "en": "And you, Sara? Do you understand?",
+              "speaker": "Laura"
+            },
+            {
+              "fi": "En ymmärrä. Vielä kerran, kiitos.",
+              "en": "I don’t understand. Once more, please.",
+              "speaker": "Sara"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1700,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b6",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k1-l5-b7",
+          "type": "vocab",
+          "title": "Yes, no and questions (6)",
+          "vocabIds": [
+            "v-k1-kylla",
+            "v-k1-ei",
+            "v-k1-oletko",
+            "v-k1-onko",
+            "v-k1-ymmarratko",
+            "v-k1-ymmarran"
+          ]
+        },
+        {
+          "id": "k1-l5-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l5-ko-question"
+          ],
+          "sentence": {
+            "fi": "{Ole|t}{?ko} sinä opiskelija?",
+            "en": "Are you a student?"
+          },
+          "parts": [
+            {
+              "fi": "{Ole|t}{?ko}",
+              "en": "are (you)?",
+              "role": "verb olet + question ending -ko"
+            },
+            {
+              "fi": "sinä",
+              "en": "you",
+              "role": "pronoun"
+            },
+            {
+              "fi": "opiskelija",
+              "en": "a student",
+              "role": "noun"
+            }
+          ],
+          "explanation": "English puts “are” first. Finnish puts the verb first too, and adds -ko to it. There is no word for “a”."
+        },
+        {
+          "id": "k1-l5-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k1-l5-short-answers"
+          ],
+          "sentence": {
+            "fi": "On{?ko} hän kotona? – On.",
+            "en": "Is he at home? – Yes, he is."
+          },
+          "parts": [
+            {
+              "fi": "On{?ko}",
+              "en": "is (he)?",
+              "role": "verb on + -ko"
+            },
+            {
+              "fi": "hän",
+              "en": "he / she",
+              "role": "pronoun"
+            },
+            {
+              "fi": "kotona",
+              "en": "at home",
+              "role": "place word"
+            },
+            {
+              "fi": "On.",
+              "en": "Yes, he is.",
+              "role": "short answer: the verb"
+            }
+          ],
+          "explanation": "The short answer On. does not match English one to one: it means “Yes, he is.”"
+        },
+        {
+          "id": "k1-l5-b10",
+          "type": "image",
+          "illustrationId": "il-k1-question-diagram",
+          "caption": "Sinä olet. → Oletko sinä? The verb moves to the front and gets -ko.",
+          "width": 440,
+          "helpIds": [
+            "h-k1-l5-ko-question"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b11",
+          "type": "rule",
+          "title": "Yes/no questions: verb first + -ko / -kö",
+          "helpIds": [
+            "h-k1-l5-ko-question",
+            "h-k1-l5-ko-ko"
+          ],
+          "conceptIds": [
+            "c-ko-question",
+            "c-vowel-harmony"
+          ],
+          "explanation": "1) Take the verb: *olet*. 2) Put it first. 3) Add {?ko}: {Ole|t}{?ko} sinä …? Choose by the vowels of the verb: a word with *a, o* or *u* takes {?ko}. A word with none of them takes {?kö}: Ymmärrät{?kö}? (e and i do not decide.)",
+          "table": {
+            "headers": [
+              "Statement",
+              "Question",
+              "Short answer (yes)"
+            ],
+            "rows": [
+              [
+                "Sinä {ole|t} kotona.",
+                "{Ole|t}{?ko} sinä kotona?",
+                "Olen."
+              ],
+              [
+                "Hän on luokassa.",
+                "On{?ko} hän luokassa?",
+                "On."
+              ],
+              [
+                "Te {ole|tte} Suomessa.",
+                "{Ole|tte}{?ko} te Suomessa?",
+                "Olemme."
+              ],
+              [
+                "He ovat kahvilassa.",
+                "Ovat{?ko} he kahvilassa?",
+                "Ovat."
+              ],
+              [
+                "Sinä ymmärrät.",
+                "Ymmärrät{?kö}?",
+                "Ymmärrän."
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Sinä {ole|t} opiskelija.",
+              "en": "You are a student. (statement)"
+            },
+            {
+              "fi": "{Ole|t}{?ko} sinä opiskelija?",
+              "en": "Are you a student? (question)"
+            },
+            {
+              "fi": "Ymmärrät{?kö}? – Ymmärrän.",
+              "en": "Do you understand? – Yes, I do."
+            }
+          ]
+        },
+        {
+          "id": "k1-l5-b12",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Answer with the verb",
+          "text": "Finns usually answer with the verb: *Oletko sinä opiskelija? – Olen.* (Yes, I am.) or *En ole.* (No, I’m not.) For hän: *On.* / *Ei ole.* *Kyllä* (yes) and *ei* (no) are also correct. The full “not” pattern comes in the next lesson.",
+          "helpIds": [
+            "h-k1-l5-short-answers"
+          ]
+        },
+        {
+          "id": "k1-l5-b13",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken Finnish",
+          "text": "*joo* = yeah (very common). *Ootsä opiskelija?* = *Oletko sinä opiskelija?* These are common in everyday speech; usage varies by region. Understand them; write the standard forms."
+        },
+        {
+          "id": "k1-l5-b14",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k1-l5-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-1"
+        },
+        {
+          "id": "k1-l5-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-2"
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-3"
+        },
+        {
+          "id": "k1-l5-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-4"
+        },
+        {
+          "id": "k1-l5-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-5"
+        },
+        {
+          "id": "k1-l5-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-6"
+        },
+        {
+          "id": "k1-l5-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-7"
+        },
+        {
+          "id": "k1-l5-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-8"
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-9"
+        },
+        {
+          "id": "k1-l5-b24",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k1-l5-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-10"
+        },
+        {
+          "id": "k1-l5-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-11"
+        },
+        {
+          "id": "k1-l5-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-12"
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-13"
+        },
+        {
+          "id": "k1-l5-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-14"
+        },
+        {
+          "id": "k1-l5-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-15"
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k1-l5-b31",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k1-l5-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-16"
+        },
+        {
+          "id": "k1-l5-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-17"
+        },
+        {
+          "id": "k1-l5-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k1-l5-18"
+        },
+        {
+          "id": "k1-l5-b35",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "Question: verb first + -ko/-kö: {Ole|t}{?ko} sinä …? On{?ko} hän …?",
+            "a, o, u → -ko · no a, o, u → -kö (Ymmärrät{?kö}?)",
+            "Answer with the verb: Olen. / En ole. · On. / Ei ole."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k1-kylla",
+      "fi": "kyllä",
+      "en": "yes",
+      "pos": "particle",
+      "syllables": "kyl-lä",
+      "example": {
+        "fi": "Oletko sinä opiskelija? – Kyllä, olen.",
+        "en": "Are you a student? – Yes, I am."
+      },
+      "spoken": "joo",
+      "bn": "হ্যাঁ",
+      "lessonId": "k1-l5"
+    },
+    {
+      "id": "v-k1-ei",
+      "fi": "ei",
+      "en": "no",
+      "pos": "particle",
+      "syllables": "ei",
+      "example": {
+        "fi": "Onko hän kotona? – Ei ole.",
+        "en": "Is he at home? – No, he isn’t."
+      },
+      "bn": "না",
+      "note": "ei is also the no-verb for hän (ei ole). More in the next lesson.",
+      "lessonId": "k1-l5"
+    },
+    {
+      "id": "v-k1-oletko",
+      "fi": "Oletko …?",
+      "en": "Are you …?",
+      "pos": "phrase",
+      "syllables": "o-let-ko",
+      "example": {
+        "fi": "Oletko sinä opiskelija?",
+        "en": "Are you a student?"
+      },
+      "spoken": "Ootsä …?",
+      "note": "olet + -ko (question ending).",
+      "lessonId": "k1-l5"
+    },
+    {
+      "id": "v-k1-onko",
+      "fi": "Onko …?",
+      "en": "Is … ? (he / she / it)",
+      "pos": "phrase",
+      "syllables": "on-ko",
+      "example": {
+        "fi": "Onko Laura täällä?",
+        "en": "Is Laura here?"
+      },
+      "note": "on + -ko.",
+      "lessonId": "k1-l5"
+    },
+    {
+      "id": "v-k1-ymmarratko",
+      "fi": "Ymmärrätkö?",
+      "en": "Do you understand?",
+      "pos": "phrase",
+      "syllables": "ym-mär-rät-kö",
+      "example": {
+        "fi": "Ymmärrätkö, Rahim?",
+        "en": "Do you understand, Rahim?"
+      },
+      "note": "Learn this as one piece for now. It ends in -kö, not -ko.",
+      "lessonId": "k1-l5"
+    },
+    {
+      "id": "v-k1-ymmarran",
+      "fi": "Ymmärrän.",
+      "en": "I understand.",
+      "pos": "phrase",
+      "syllables": "ym-mär-rän",
+      "example": {
+        "fi": "Ymmärrätkö? – Ymmärrän.",
+        "en": "Do you understand? – Yes, I do."
+      },
+      "note": "Learn this as one piece for now. No: En ymmärrä. (from K0)",
+      "lessonId": "k1-l5"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k1-l5-1",
+      "lessonId": "k1-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Worked example: make a question from “Sinä olet kotona.”",
+      "hints": [
+        "Verb first + -ko"
+      ],
+      "explanation": "Step 1: the verb is olet. Step 2: put it first. Step 3: olet has o → add -ko. → Oletko sinä kotona?",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "olet",
+      "cue": "question (-ko / -kö)",
+      "sentence": "___ sinä kotona?",
+      "acceptedAnswers": [
+        "Oletko"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-2",
+      "lessonId": "k1-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Add the question ending.",
+      "hints": [
+        "on has the vowel o.",
+        "on + ko"
+      ],
+      "explanation": "on has o → -ko: Onko hän luokassa?",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Onkö",
+          "feedback": "on has o, so it takes -ko: Onko."
+        },
+        {
+          "match": "On",
+          "feedback": "Good verb! Now add the question ending -ko: Onko."
+        }
+      ],
+      "base": "on",
+      "cue": "question (-ko / -kö)",
+      "sentence": "___ hän luokassa?",
+      "acceptedAnswers": [
+        "Onko"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-3",
+      "lessonId": "k1-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-vowel-harmony",
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Choose the right question ending.",
+      "hints": [
+        "Does ymmärrät have a, o or u?"
+      ],
+      "explanation": "ymmärrät has no a, o or u (only y and ä) → -kö: Ymmärrätkö?",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "question": "ymmärrät + question ending = ?",
+      "options": [
+        "Ymmärrätko?",
+        "Ymmärrätkö?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k1-l5-4",
+      "lessonId": "k1-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question",
+        "sk-vowel-harmony"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Write the question verb for te. (Hints are hidden.)",
+      "hints": [
+        "olette has o.",
+        "olette + ko"
+      ],
+      "explanation": "olette has o → -ko: Oletteko te Suomessa?",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Olettekö",
+          "feedback": "olette has o, so it takes -ko: Oletteko."
+        },
+        {
+          "match": "Oletko",
+          "feedback": "Oletko is for sinä. For te: Oletteko."
+        }
+      ],
+      "base": "olette",
+      "cue": "question (-ko / -kö)",
+      "sentence": "___ te Suomessa?",
+      "acceptedAnswers": [
+        "Oletteko"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-5",
+      "lessonId": "k1-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Verb first + -ko: Oletko sinä opiskelija? (sinä can be left out.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Sinä oletko opiskelija?",
+          "feedback": "Put the verb first: Oletko sinä opiskelija?"
+        },
+        {
+          "match": "Oletkö sinä opiskelija?",
+          "feedback": "Look at the vowels: olet has o, so it takes -ko (not -kö)."
+        },
+        {
+          "match": "Sinä olet opiskelija?",
+          "feedback": "That is a statement. For a question, move the verb first and add -ko: Oletko sinä opiskelija?"
+        },
+        {
+          "match": "Oletko sinä opiskelen?",
+          "feedback": "opiskelen = I study (a verb). A student is opiskelija (a noun): Oletko sinä opiskelija?"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Are you a student?",
+      "acceptedAnswers": [
+        "Oletko sinä opiskelija?",
+        "Oletko opiskelija?"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-6",
+      "lessonId": "k1-l5",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Put the words in order to make a question.",
+      "hints": [
+        "The question verb comes first."
+      ],
+      "explanation": "The verb with -ko comes first: Onko Laura opettaja?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Onko",
+        "Laura",
+        "opettaja?"
+      ],
+      "translation": "Is Laura a teacher?",
+      "acceptedAnswers": [
+        "Onko Laura opettaja?"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-7",
+      "lessonId": "k1-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Choose the correct YES answer.",
+      "hints": [],
+      "explanation": "The question is about you (oletko), so you answer about yourself: Olen. (= Yes, I am.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Oletko sinä kotona?",
+      "options": [
+        "Olen.",
+        "Olet.",
+        "On."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l5-8",
+      "lessonId": "k1-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Choose the correct NO answer.",
+      "hints": [],
+      "explanation": "Onko …? – No: Ei ole. After ei use ole (never on).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Onko Sara luokassa?",
+      "options": [
+        "Ei ole.",
+        "Ei on.",
+        "Ole."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l5-9",
+      "lessonId": "k1-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question",
+        "sk-vowel-harmony"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "New combination: write the question in Finnish.",
+      "hints": [],
+      "explanation": "he → ovat. ovat has o and a → -ko: Ovatko he kotona?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Onko he kotona?",
+          "feedback": "he (they) uses ovat: Ovatko he kotona?"
+        },
+        {
+          "match": "Ovatkö he kotona?",
+          "feedback": "ovat has a and o → -ko: Ovatko."
+        },
+        {
+          "match": "He ovatko kotona?",
+          "feedback": "Put the verb first: Ovatko he kotona?"
+        }
+      ],
+      "direction": "en-fi",
+      "source": "Are they at home?",
+      "acceptedAnswers": [
+        "Ovatko he kotona?"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-10",
+      "lessonId": "k1-l5",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Listen to the phone call. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "En ole = No, I’m not. On = Yes, he is. Hän on täällä = He is here.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei Sara! Oletko sinä kotona?",
+          "en": "Hi Sara! Are you at home?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "En ole. Minä olen kahvilassa.",
+          "en": "No, I’m not. I’m at the café.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Onko Rahim kahvilassa?",
+          "en": "Is Rahim at the café?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "On. Hän on täällä.",
+          "en": "Yes, he is. He is here.",
+          "speaker": "Sara"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Is Sara at home?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Where is Sara?",
+          "options": [
+            "At the café",
+            "In the classroom",
+            "At home"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Is Rahim at the café?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k1-l5-11",
+      "lessonId": "k1-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-spoken-recognition",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Listen to the spoken question. Choose the best answer.",
+      "hints": [],
+      "explanation": "Ootsä opiskelija? = Oletko sinä opiskelija? (spoken). Answer about yourself: Olen.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Ootsä opiskelija?",
+      "question": "Spoken question. What is the best answer?",
+      "options": [
+        "Olen.",
+        "On.",
+        "Kiitos, hyvää."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k1-l5-12",
+      "lessonId": "k1-l5",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-vowel-harmony"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Listen and write the question.",
+      "hints": [],
+      "explanation": "Ymmärrätkö: double m, double r, and -kö at the end.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mistakes": [
+        {
+          "match": "Ymmärrätko",
+          "feedback": "ymmärrät has no a, o or u → -kö: Ymmärrätkö."
+        }
+      ],
+      "audioFi": "Ymmärrätkö?",
+      "acceptedAnswers": [
+        "Ymmärrätkö?"
+      ],
+      "translation": "Do you understand?"
+    },
+    {
+      "id": "ex-k1-l5-13",
+      "lessonId": "k1-l5",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Write three yes/no questions to a classmate (sinä) and your own true answers.",
+      "hints": [],
+      "explanation": "Check: verb first, -ko or -kö, and an answer with the verb.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Oletko sinä opiskelija? – Olen.\nOletko sinä kotona? – En ole.\nYmmärrätkö? – Ymmärrän.",
+      "rubric": [
+        "Each question starts with the verb + -ko/-kö.",
+        "I answered with the verb (Olen / En ole / Ymmärrän).",
+        "I wrote ö and ä with dots."
+      ],
+      "height": 240
+    },
+    {
+      "id": "ex-k1-l5-14",
+      "lessonId": "k1-l5",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Listen to the question. Answer out loud with the verb.",
+      "hints": [],
+      "explanation": "Answer with the verb: Olen. (Yes, I am.) or En ole. (No, I’m not.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Oletko sinä opiskelija?",
+      "questionEn": "Are you a student?",
+      "modelAnswers": [
+        "Olen.",
+        "Olen. Olen opiskelija.",
+        "Kyllä, olen opiskelija.",
+        "En ole."
+      ],
+      "rubric": [
+        "I answered with Olen or En ole.",
+        "I answered quickly, without reading."
+      ]
+    },
+    {
+      "id": "ex-k1-l5-15",
+      "lessonId": "k1-l5",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Your teacher asks. Answer out loud.",
+      "hints": [],
+      "explanation": "Both answers are useful. Say En ymmärrä when you really don’t understand.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Ymmärrätkö?",
+      "questionEn": "Do you understand?",
+      "modelAnswers": [
+        "Ymmärrän.",
+        "En ymmärrä. Vielä kerran, kiitos."
+      ],
+      "rubric": [
+        "I answered Ymmärrän or En ymmärrä.",
+        "If I said En ymmärrä, I asked for help (Vielä kerran / Hitaasti, kiitos)."
+      ]
+    },
+    {
+      "id": "ex-k1-l5-16",
+      "lessonId": "k1-l5",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Check: write the missing word.",
+      "hints": [],
+      "explanation": "The answer On tells you the question is about hän: Onko hän kotona?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "mistakes": [
+        {
+          "match": "Oletko",
+          "feedback": "Oletko is for sinä. For hän: Onko."
+        },
+        {
+          "match": "Onkö",
+          "feedback": "on has o → -ko: Onko."
+        }
+      ],
+      "sentence": "___ hän kotona? – On.",
+      "translation": "Is he at home? – Yes, he is.",
+      "acceptedAnswers": [
+        "Onko"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-17",
+      "lessonId": "k1-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Check: what does it mean in English?",
+      "hints": [],
+      "explanation": "Onko …? = Is …? Onko Laura opettaja? = Is Laura a teacher?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "fi-en",
+      "source": "Onko Laura opettaja?",
+      "acceptedAnswers": [
+        "Is Laura a teacher?",
+        "Is Laura a teacher",
+        "Is Laura the teacher?"
+      ]
+    },
+    {
+      "id": "ex-k1-l5-18",
+      "lessonId": "k1-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question",
+        "sk-vowel-harmony"
+      ],
+      "prerequisiteIds": [
+        "k1-l3"
+      ],
+      "prompt": "Check: choose the correct question.",
+      "hints": [],
+      "explanation": "Verb first, and olet has o → -ko: Oletko sinä Suomessa?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which question is correct?",
+      "options": [
+        "Oletko sinä Suomessa?",
+        "Oletkö sinä Suomessa?",
+        "Sinä oletko Suomessa?"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k1-l5-ko-question",
+      "lessonId": "k1-l5",
+      "conceptIds": [
+        "c-ko-question",
+        "c-olla"
+      ],
+      "title": "Yes/no questions with -ko",
+      "meaning": "*Oletko sinä opiskelija?* = Are you a student? *Onko hän kotona?* = Is he/she at home?",
+      "why": "English moves “are” to the front. Finnish moves the verb to the front too, and adds the question ending {?ko}: Ole{|t}{?ko}. Without -ko it is not a question.",
+      "wordByWord": [
+        {
+          "fi": "{Ole|t}{?ko}",
+          "en": "are you …?",
+          "note": "olet + -ko"
+        },
+        {
+          "fi": "sinä",
+          "en": "you"
+        },
+        {
+          "fi": "opiskelija",
+          "en": "a student"
+        }
+      ],
+      "simpler": [
+        "Two steps: 1) verb first, 2) glue -ko to it. *Sinä olet* → *Oletko sinä?*",
+        "Think of -ko as a spoken question mark that sits on the verb.",
+        "Copy the pattern from a statement: *Hän on kotona.* → *Onko hän kotona?*"
+      ],
+      "examples": [
+        {
+          "fi": "Sinä {ole|t} kotona.",
+          "en": "You are at home."
+        },
+        {
+          "fi": "{Ole|t}{?ko} sinä kotona?",
+          "en": "Are you at home?"
+        },
+        {
+          "fi": "On{?ko} Laura opettaja?",
+          "en": "Is Laura a teacher?"
+        }
+      ],
+      "compare": "*Sinä olet opiskelija.* (statement: you are) vs *Oletko sinä opiskelija?* (question: are you?).",
+      "practice": {
+        "question": "Make a question: Hän on luokassa.",
+        "answer": "Onko hän luokassa?"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l5-ko-ko",
+      "lessonId": "k1-l5",
+      "conceptIds": [
+        "c-vowel-harmony"
+      ],
+      "title": "-ko or -kö?",
+      "meaning": "The question ending is {?ko} or {?kö}. *Oletko? Onko?* but *Ymmärrätkö?*",
+      "why": "Finnish likes vowels that match inside one word (*vowel harmony*). If the word has *a, o* or *u*, use -ko. If it has none of them (only e, i, ä, ö, y), use -kö.",
+      "wordByWord": [
+        {
+          "fi": "{Ole|t}{?ko}",
+          "en": "o → -ko"
+        },
+        {
+          "fi": "ymmärrät{?kö}",
+          "en": "y, ä → -kö"
+        }
+      ],
+      "simpler": [
+        "Look for a, o, u. Found one? → -ko. None? → -kö.",
+        "Back of the mouth (a, o, u) → ko. Front of the mouth (ä, ö, y) → kö. Say them and feel your tongue."
+      ],
+      "examples": [
+        {
+          "fi": "Oletko sinä Suomessa?",
+          "en": "Are you in Finland?"
+        },
+        {
+          "fi": "Ovatko he kotona?",
+          "en": "Are they at home?"
+        },
+        {
+          "fi": "Ymmärrätkö?",
+          "en": "Do you understand?"
+        }
+      ],
+      "compare": "*Oletko* (o → ko) vs *Ymmärrätkö* (no a/o/u → kö). The letters e and i do not decide anything.",
+      "practice": {
+        "question": "olette + question ending = ?",
+        "answer": "Oletteko"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l5-short-answers",
+      "lessonId": "k1-l5",
+      "conceptIds": [
+        "c-yes-no-answers"
+      ],
+      "title": "Answering: Olen. / En ole.",
+      "meaning": "*Oletko sinä opiskelija? – Olen.* = Yes, I am. *– En ole.* = No, I’m not. *Onko hän kotona? – On.* / *Ei ole.*",
+      "why": "Finns usually answer yes/no questions by repeating the verb in the right person. The question says “you” (olet), so the answer says “I” (olen). *Kyllä* (yes) and *ei* (no) are also correct.",
+      "wordByWord": [
+        {
+          "fi": "Olen.",
+          "en": "Yes, I am.",
+          "note": "literally “I am.”"
+        },
+        {
+          "fi": "En ole.",
+          "en": "No, I’m not.",
+          "note": "en = no-verb for minä"
+        }
+      ],
+      "simpler": [
+        "Copy the verb from the question, but change it to *you* → *I*: oletko? → olen.",
+        "Yes = the verb. No = *en/ei* + *ole*."
+      ],
+      "examples": [
+        {
+          "fi": "Oletko sinä kotona? – Olen.",
+          "en": "Are you at home? – Yes, I am."
+        },
+        {
+          "fi": "Onko Jussi opiskelija? – Ei ole.",
+          "en": "Is Jussi a student? – No, he isn’t."
+        },
+        {
+          "fi": "Oletko sinä opettaja? – Kyllä, olen.",
+          "en": "Are you a teacher? – Yes, I am."
+        }
+      ],
+      "compare": "*kyllä* (yes, standard) vs *joo* (yeah, spoken, very common). Both are fine in speech.",
+      "practice": {
+        "question": "Answer YES: Oletko sinä Suomessa?",
+        "answer": "Olen."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k1-l5-ymmarratko",
+      "lessonId": "k1-l5",
+      "conceptIds": [
+        "c-ko-question",
+        "c-vowel-harmony"
+      ],
+      "title": "Ymmärrätkö? – Ymmärrän. / En ymmärrä.",
+      "meaning": "*Ymmärrätkö?* = Do you understand? *Ymmärrän.* = I understand. *En ymmärrä.* = I don’t understand.",
+      "why": "This is the same question pattern: the verb *ymmärrät* (you understand) + {?kö}. It takes -kö because the word has no a, o or u.",
+      "wordByWord": [
+        {
+          "fi": "Ymmärrät{?kö}",
+          "en": "do you understand?"
+        },
+        {
+          "fi": "Ymmärrän",
+          "en": "I understand"
+        }
+      ],
+      "simpler": [
+        "Teacher asks *Ymmärrätkö?* You say *Ymmärrän* (yes) or *En ymmärrä* (no).",
+        "Same ending idea as olen/olet: ymmärrä-n = I, ymmärrä-t = you."
+      ],
+      "examples": [
+        {
+          "fi": "Ymmärrätkö, Sara? – En ymmärrä. Vielä kerran, kiitos.",
+          "en": "Do you understand, Sara? – I don’t understand. Once more, please."
+        },
+        {
+          "fi": "Ymmärrätkö? – Ymmärrän.",
+          "en": "Do you understand? – Yes, I do."
+        }
+      ],
+      "compare": "*Ymmärrätkö?* (-kö) vs *Oletko?* (-ko): the vowels decide.",
+      "practice": {
+        "question": "Laura asks Ymmärrätkö? You understand. What do you say?",
+        "answer": "Ymmärrän."
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Ask yourself three questions out loud (Oletko sinä kotona? Oletko sinä opiskelija? Ymmärrätkö?) and answer each one with the verb."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

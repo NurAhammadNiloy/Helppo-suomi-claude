@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img">
+<rect width="640" height="300" fill="#eef3f7"/>
+<rect x="60" y="60" width="260" height="70" fill="#2f6db5" rx="10"/>
+<text x="190" y="106" font-family="Verdana, Arial, sans-serif" font-size="32" fill="#ffffff" text-anchor="middle" >opiskele</text>
+<rect x="330" y="60" width="70" height="70" fill="#e0893a" rx="10"/>
+<text x="365" y="106" font-family="Verdana, Arial, sans-serif" font-size="32" fill="#ffffff" text-anchor="middle" >n</text>
+<text x="190" y="160" font-family="Verdana, Arial, sans-serif" font-size="16" fill="#2b2b33" text-anchor="middle" >stem: the meaning (study)</text>
+<text x="365" y="160" font-family="Verdana, Arial, sans-serif" font-size="16" fill="#2b2b33" text-anchor="middle" >ending</text>
+<polyline points="400,95 470,95" fill="none" stroke="#e0893a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" /><path d="M470 95 L458 101 L458 89Z" fill="#e0893a" />
+<rect x="476" y="64" width="120" height="62" fill="#ffffff" rx="10" stroke="#1f3a5f" stroke-width="3"/>
+<text x="536" y="104" font-family="Verdana, Arial, sans-serif" font-size="26" fill="#1f3a5f" text-anchor="middle" >minä</text>
+<text x="536" y="160" font-family="Verdana, Arial, sans-serif" font-size="16" fill="#2b2b33" text-anchor="middle" >-n = I</text>
+<rect x="60" y="210" width="340" height="56" fill="#e9ecef" rx="10"/>
+<text x="230" y="248" font-family="Verdana, Arial, sans-serif" font-size="28" fill="#4b5563" text-anchor="middle" >opiskella</text>
+<text x="500" y="246" font-family="Verdana, Arial, sans-serif" font-size="16" fill="#2b2b33" text-anchor="middle" >dictionary form</text>
+</svg>
