@@ -222,8 +222,11 @@ export function createHandler(deps: Deps) {
 }
 
 let instance: ((req: Request) => Promise<Response>) | null = null;
-export default async function handler(req: Request): Promise<Response> {
+async function handler(req: Request): Promise<Response> {
   if (!instance) instance = createHandler({ env: process.env as Env });
   return instance(req);
 }
+// Vercel web-standard function signature: a default *object* with fetch (a default *function* would be
+// treated as a Node (req, res) handler and crash on req.json()).
 export const POST = handler;
+export default { fetch: handler };
