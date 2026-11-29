@@ -32,6 +32,8 @@ None of this is verified on hardware, and no physical iPad test has been done.
 | Data | IndexedDB, versioned migrations, backup export/import (validated, preview, pre-restore backup) | Done (synthetic) |
 | PWA | Service worker precache, offline-ready indicator, update waits while ink is unsaved | Built. Offline reload **pending device** (Playwright WebKit cannot test it) |
 
+**Deployment:** https://helppo-suomi-claude.vercel.app is live on Vercel Hobby, linked to GitHub `main`. Its service worker and manifest are served (HTTP 200). The learner opened it on an iPad on 2026-11-29 and Today plus the K0/K1 chapter list rendered. The structured device checks in IPAD_TEST.md have not been done yet.
+
 **Latest automated results:**
 - Unit tests: 277/277 pass.
 - E2E: 40 pass and 2 skipped (offline), on the iPad portrait and landscape profiles.

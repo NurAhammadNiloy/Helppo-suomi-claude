@@ -3,7 +3,7 @@
  * Relative imports only (this file is also bundled by the serverless function).
  */
 import { z } from 'zod';
-import { HelpAction } from '../contracts/content';
+import { HelpAction } from '../contracts/content.js';
 
 export const PROMPT_VERSION = 'helppo-tutor-2026-11-v1';
 

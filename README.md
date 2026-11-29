@@ -3,6 +3,7 @@
 A Finnish textbook and Apple Pencil notebook in one iPad web app. It is for one adult absolute beginner, taught in simple English with optional Bengali.
 
 **Target:** iPad Safari 18.2+ and the installed Home Screen app. Phones, Android and desktop are not supported product targets.
+**Live:** https://helppo-suomi-claude.vercel.app (Vercel; every push to `main` redeploys).  
 **Status:** this is a working pilot. Units K0 and K1 are complete and AI-reviewed, and nothing has been tested on a physical iPad yet. See the [feature status](docs/STATUS.md) before relying on anything.
 
 ## Run it

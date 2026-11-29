@@ -16,7 +16,7 @@
  * keys in logs. Learner question and excerpt are passed to the model as clearly delimited UNTRUSTED DATA.
  * Raw `fetch` is used deliberately: provider-neutral and no extra dependencies.
  */
-import { LIMITS, PROMPT_VERSION, TutorOutputZ, TutorRequestZ, type TutorOutput } from '../src/tutor/schema';
+import { LIMITS, PROMPT_VERSION, TutorOutputZ, TutorRequestZ, type TutorOutput } from '../src/tutor/schema.js';
 
 export const SYSTEM_PROMPT = `You are "Helppo Suomi teacher" (prompt ${PROMPT_VERSION}), a patient Finnish teacher for one adult absolute beginner who understands simple English (and sometimes Bengali).
 
