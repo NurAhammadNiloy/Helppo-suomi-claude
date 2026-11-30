@@ -671,5 +671,275 @@
     "answer": "En ymmärrän.",
     "expected": false,
     "note": "Ending after en is never correct."
+  },
+  {
+    "exerciseId": "ex-k2-l1-1",
+    "answer": "bangladeshista",
+    "expected": true,
+    "note": "K2: capitals never change the score."
+  },
+  {
+    "exerciseId": "ex-k2-l1-2",
+    "answer": "Suomessa",
+    "expected": false,
+    "note": "K2: -ssa (in) is not -sta (from)."
+  },
+  {
+    "exerciseId": "ex-k2-l1-3",
+    "answer": "Intiassa",
+    "expected": false,
+    "note": "K2: in India ≠ from India."
+  },
+  {
+    "exerciseId": "ex-k2-l1-10",
+    "answer": "Mistä olet kotoisin",
+    "expected": true,
+    "note": "K2: pronoun drop accepted; final ? optional."
+  },
+  {
+    "exerciseId": "ex-k2-l1-10",
+    "answer": "Missä sinä olet kotoisin?",
+    "expected": false,
+    "note": "K2: Missä (where) cannot replace Mistä (from where)."
+  },
+  {
+    "exerciseId": "ex-k2-l1-11",
+    "answer": "Olen Bangladeshilainen.",
+    "expected": true,
+    "note": "K2: capital B is not scored (capitals never score); feedback only."
+  },
+  {
+    "exerciseId": "ex-k2-l1-11",
+    "answer": "Olen Bangladeshista.",
+    "expected": false,
+    "note": "K2: valid Finnish, but the task asks for the nationality word."
+  },
+  {
+    "exerciseId": "ex-k2-l1-12",
+    "answer": "Laura's Finnish",
+    "expected": true,
+    "note": "K2R-012: contraction accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l1-17",
+    "answer": "On kotoisin Suomesta.",
+    "expected": false,
+    "note": "K2: with hän the pronoun is kept."
+  },
+  {
+    "exerciseId": "ex-k2-l1-19",
+    "answer": "Olen kotoisin Bangladeshista",
+    "expected": true,
+    "note": "K2: dictation exact form."
+  },
+  {
+    "exerciseId": "ex-k2-l2-4",
+    "answer": "asutaan",
+    "expected": false,
+    "note": "K2: spoken me asutaan is not accepted in writing."
+  },
+  {
+    "exerciseId": "ex-k2-l2-4",
+    "answer": "asume",
+    "expected": false,
+    "note": "K2: double mm required."
+  },
+  {
+    "exerciseId": "ex-k2-l2-6",
+    "answer": "asuvat",
+    "expected": true,
+    "note": "K2: he-form."
+  },
+  {
+    "exerciseId": "ex-k2-l2-11",
+    "answer": "Missä asutte?",
+    "expected": true,
+    "note": "K2: polite/plural te-form accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l2-11",
+    "answer": "Mistä sinä asut?",
+    "expected": false,
+    "note": "K2: Mistä = from where."
+  },
+  {
+    "exerciseId": "ex-k2-l2-13",
+    "answer": "She lives in Helsinki",
+    "expected": true,
+    "note": "K2: hän = he or she."
+  },
+  {
+    "exerciseId": "ex-k2-l2-18",
+    "answer": "Asuvat Dhakassa.",
+    "expected": false,
+    "note": "K2: he (they) is kept."
+  },
+  {
+    "exerciseId": "ex-k2-l3-7",
+    "answer": "bengali",
+    "expected": false,
+    "note": "K2: language after puhua needs -a."
+  },
+  {
+    "exerciseId": "ex-k2-l3-8",
+    "answer": "Ruotsia",
+    "expected": true,
+    "note": "K2: capital letter not scored."
+  },
+  {
+    "exerciseId": "ex-k2-l3-13",
+    "answer": "Puhumme suomea vähän.",
+    "expected": true,
+    "note": "K2: vähän after the object accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l3-13",
+    "answer": "Me puhumme vahan suomea.",
+    "expected": false,
+    "note": "K2: ä ≠ a."
+  },
+  {
+    "exerciseId": "ex-k2-l3-19",
+    "answer": "He puhuu bengalia.",
+    "expected": false,
+    "note": "K2: he needs puhuvat."
+  },
+  {
+    "exerciseId": "ex-k2-l4-2",
+    "answer": "opiskelija",
+    "expected": false,
+    "note": "K2: noun is not the verb."
+  },
+  {
+    "exerciseId": "ex-k2-l4-4",
+    "answer": "opiskellaan",
+    "expected": false,
+    "note": "K2: spoken passive not accepted in writing."
+  },
+  {
+    "exerciseId": "ex-k2-l4-12",
+    "answer": "Minä olen opiskelen tietotekniikkaa.",
+    "expected": false,
+    "note": "K2: olen + verb is wrong."
+  },
+  {
+    "exerciseId": "ex-k2-l4-12",
+    "answer": "Opiskelen tietotekniikkaa",
+    "expected": true,
+    "note": "K2: pronoun drop accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l4-13",
+    "answer": "Sara's studying Finnish.",
+    "expected": true,
+    "note": "K2R-012: contraction accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l5-2",
+    "answer": "asuu",
+    "expected": false,
+    "note": "K2: after ei, no double vowel."
+  },
+  {
+    "exerciseId": "ex-k2-l5-5",
+    "answer": "eivat",
+    "expected": false,
+    "note": "K2: dots required."
+  },
+  {
+    "exerciseId": "ex-k2-l5-12",
+    "answer": "En asun Helsingissä.",
+    "expected": false,
+    "note": "K2: ending after en is never correct."
+  },
+  {
+    "exerciseId": "ex-k2-l5-13",
+    "answer": "Hän ei puhu ruotsia mutta puhuu englantia",
+    "expected": true,
+    "note": "K2: missing comma and second hän accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l5-14",
+    "answer": "We don’t live in Kokkola.",
+    "expected": true,
+    "note": "K2: typographic apostrophe unified."
+  },
+  {
+    "exerciseId": "ex-k2-l5-20",
+    "answer": "He ei opiskele suomea.",
+    "expected": false,
+    "note": "K2: he needs eivät."
+  },
+  {
+    "exerciseId": "ex-k2-l6-2",
+    "answer": "Puhutkö",
+    "expected": false,
+    "note": "K2: vowel harmony: puhut takes -ko."
+  },
+  {
+    "exerciseId": "ex-k2-l6-4",
+    "answer": "Asutko",
+    "expected": false,
+    "note": "K2: Laura is hän: Asuuko."
+  },
+  {
+    "exerciseId": "ex-k2-l6-13",
+    "answer": "Asutteko Helsingissä?",
+    "expected": true,
+    "note": "K2: polite/plural question accepted."
+  },
+  {
+    "exerciseId": "ex-k2-l6-13",
+    "answer": "Sinä asutko Helsingissä?",
+    "expected": false,
+    "note": "K2: -ko verb must come first."
+  },
+  {
+    "exerciseId": "ex-k2-l6-14",
+    "answer": "Opiskeletko Sara suomea?",
+    "expected": false,
+    "note": "K2: Sara is hän: Opiskeleeko."
+  },
+  {
+    "exerciseId": "ex-k2-l6-15",
+    "answer": "Can you speak Bangla?",
+    "expected": true,
+    "note": "K2: Bangla accepted for bengali."
+  },
+  {
+    "exerciseId": "ex-k2-test-10",
+    "answer": "ymmärämme",
+    "expected": false,
+    "note": "K2 transfer: rr kept."
+  },
+  {
+    "exerciseId": "ex-k2-test-12",
+    "answer": "ymmärrä",
+    "expected": true,
+    "note": "K2 transfer: stem after eivät."
+  },
+  {
+    "exerciseId": "ex-k2-test-12",
+    "answer": "ymmärrävät",
+    "expected": false,
+    "note": "K2 transfer: no ending after eivät."
+  },
+  {
+    "exerciseId": "ex-k2-test-13",
+    "answer": "asuvatko",
+    "expected": true,
+    "note": "K2 transfer: he-question; capital not scored."
+  },
+  {
+    "exerciseId": "ex-k2-test-16",
+    "answer": "Emme opiskele ruotsia",
+    "expected": true,
+    "note": "K2: pronoun drop accepted."
+  },
+  {
+    "exerciseId": "ex-k2-test-21",
+    "answer": "Puhutko Laura ruotsia?",
+    "expected": false,
+    "note": "K2: Laura is hän: Puhuuko."
   }
 ]

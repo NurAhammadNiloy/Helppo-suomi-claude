@@ -1,0 +1,162 @@
+[
+  {
+    "id": "il-k2-world-map",
+    "file": "k2-world-map.svg",
+    "alt": "A simple map of Europe and Asia. Country shapes have no names; Finland is in the north, India and Bangladesh in the south-east.",
+    "altNeutral": "A map with several country shapes",
+    "concept": "country (maa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-map-from-bangladesh",
+    "file": "k2-map-from-bangladesh.svg",
+    "alt": "A map. Bangladesh is orange. A dashed arrow starts in Bangladesh and goes to Finland.",
+    "altNeutral": "A map: an arrow starts in the orange country, a small country east of the big South Asian country",
+    "concept": "from Bangladesh (Bangladeshista)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-map-from-india",
+    "file": "k2-map-from-india.svg",
+    "alt": "A map. India is orange. A dashed arrow starts in India and goes to Finland.",
+    "altNeutral": "A map: an arrow starts in the orange country, a big country in South Asia",
+    "concept": "from India (Intiasta)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-map-from-finland",
+    "file": "k2-map-from-finland.svg",
+    "alt": "A map. Finland is orange. A dashed arrow starts in Finland and goes south-east to Bangladesh.",
+    "altNeutral": "A map: an arrow starts in the orange country, in the far north of Europe",
+    "concept": "from Finland (Suomesta)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-city",
+    "file": "k2-city.svg",
+    "alt": "A city: tall buildings with many windows, a street and a car.",
+    "altNeutral": "Tall buildings and a street",
+    "concept": "city (kaupunki)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-kokkola",
+    "file": "k2-kokkola.svg",
+    "alt": "A small coastal town: red and yellow wooden houses near the sea, and a sailing boat.",
+    "altNeutral": "Small wooden houses by the sea",
+    "concept": "Kokkola, a small Finnish coastal town (Kokkolassa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-helsinki",
+    "file": "k2-helsinki.svg",
+    "alt": "A big white church with green domes on wide steps by the sea, like the cathedral in Helsinki.",
+    "altNeutral": "A white church with green domes by the sea",
+    "concept": "Helsinki (Helsingissä)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-dhaka",
+    "file": "k2-dhaka.svg",
+    "alt": "A busy hot city with many buildings, a palm tree, a bright sun and a cycle rickshaw, like Dhaka.",
+    "altNeutral": "Many buildings, a palm tree and a rickshaw",
+    "concept": "Dhaka (Dhakassa)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-video-call",
+    "file": "k2-video-call.svg",
+    "alt": "Rahim sits in front of a laptop. Laura, his teacher, is on the screen in a video call.",
+    "altNeutral": "A video call on a laptop",
+    "concept": "video call: where do you live?",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-talking",
+    "file": "k2-talking.svg",
+    "alt": "Rahim and Sara talk. Each has a speech bubble in a different colour, with lines but no words.",
+    "altNeutral": "Two people with speech bubbles",
+    "concept": "speaking languages (puhua)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-speak-little",
+    "file": "k2-speak-little.svg",
+    "alt": "Sara tries to speak. Her speech bubble is small with three dots, and there is a question mark: she speaks only a little.",
+    "altNeutral": "A small speech bubble with three dots",
+    "concept": "a little (vähän)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-speak-well",
+    "file": "k2-speak-well.svg",
+    "alt": "Laura speaks easily. Her speech bubble is big and full of lines: she speaks well.",
+    "altNeutral": "A big speech bubble full of lines",
+    "concept": "well (hyvin)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-laptop",
+    "file": "k2-laptop.svg",
+    "alt": "A laptop with computer code on the screen. Rahim stands next to the desk.",
+    "altNeutral": "A laptop with lines of code",
+    "concept": "information technology (tietotekniikka)",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-interview",
+    "file": "k2-interview.svg",
+    "alt": "An office. Laura sits at a desk with a form and asks Rahim questions. A speech bubble shows a question mark.",
+    "altNeutral": "Two people at a desk; a question mark",
+    "concept": "interview, questions",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-negative-diagram",
+    "file": "k2-negative-diagram.svg",
+    "alt": "Diagram: puhu + n. The ending n moves to the no-word: en puhu.",
+    "altNeutral": "Diagram of the no-word and the verb",
+    "concept": "negative verb + stem",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  },
+  {
+    "id": "il-k2-question-diagram",
+    "file": "k2-question-diagram.svg",
+    "alt": "Diagram: puhu + t + ko becomes Puhutko, with the verb first.",
+    "altNeutral": "Diagram of a question verb",
+    "concept": "verb question with -ko",
+    "provenance": "original-svg",
+    "author": "Helppo Suomi project (AI-authored SVG)",
+    "license": "Project original"
+  }
+]

@@ -1,0 +1,1398 @@
+{
+  "id": "k2-l5",
+  "unitId": "k2",
+  "order": 5,
+  "titleFi": "En puhu ruotsia",
+  "titleEn": "I don’t speak Swedish",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l4",
+    "k1-l6"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-negative-verbs",
+      "canDo": "I can say what I and others do not do: en puhu, et asu, ei opiskele …, and join ideas with mutta and myös.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "Same negative verb as k1-l6 (en ole). New: it works with every verb; the verb keeps only the stem (no ending, no doubled vowel: asuu → ei asu).",
+    "Asutko / Puhutko in the dialogue are chunks (glossed); the question rule is k2-l6. hyvä is glossed.",
+    "Spoken me ei puhuta is recognition only."
+  ],
+  "pages": [
+    {
+      "id": "k2-l5-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b1",
+          "type": "heading",
+          "text": "En puhu ruotsia — I don’t speak Swedish",
+          "level": 1
+        },
+        {
+          "id": "k2-l5-b2",
+          "type": "goals",
+          "items": [
+            "Say what you don’t do: en puhu, en asu, en opiskele.",
+            "Join ideas with mutta (but) and myös (also)."
+          ]
+        },
+        {
+          "id": "k2-l5-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "En ole opettaja.",
+              "en": "I am not a teacher."
+            },
+            {
+              "fi": "He eivät ole kotona.",
+              "en": "They are not at home."
+            },
+            {
+              "fi": "Opiskelen tietotekniikkaa.",
+              "en": "I study IT."
+            }
+          ]
+        },
+        {
+          "id": "k2-l5-b4",
+          "type": "dialogue",
+          "title": "Jussi meets Sara",
+          "situation": "Jussi meets Sara at the café and asks her some questions.",
+          "illustrationId": "il-k1-cafe",
+          "helpIds": [
+            "h-k2-l5-negative",
+            "h-k2-l5-ei-asu",
+            "h-k2-l5-mutta-myos"
+          ],
+          "lines": [
+            {
+              "speaker": "Jussi",
+              "fi": "Sara, asutko sinä Helsingissä?",
+              "en": "Sara, do you live in Helsinki?",
+              "gloss": [
+                {
+                  "fi": "asutko",
+                  "en": "do you live"
+                }
+              ]
+            },
+            {
+              "speaker": "Sara",
+              "fi": "En asu. Asun Kokkolassa.",
+              "en": "No, I don’t. I live in Kokkola.",
+              "gloss": [
+                {
+                  "fi": "En",
+                  "en": "I … not / no"
+                },
+                {
+                  "fi": "asu",
+                  "en": "live (stem)"
+                }
+              ]
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Puhutko suomea?",
+              "en": "Do you speak Finnish?"
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Puhun vähän. En puhu hyvin, mutta opiskelen.",
+              "en": "A little. I don’t speak well, but I’m studying.",
+              "gloss": [
+                {
+                  "fi": "puhu",
+                  "en": "speak (stem)"
+                },
+                {
+                  "fi": "mutta",
+                  "en": "but"
+                }
+              ]
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Minä en puhu ruotsia, mutta puhun englantia.",
+              "en": "I don’t speak Swedish, but I speak English.",
+              "spoken": "Mä en puhu ruotsii, mut puhun englantii."
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Hyvä! Minä puhun myös englantia.",
+              "en": "Good! I speak English too.",
+              "gloss": [
+                {
+                  "fi": "Hyvä",
+                  "en": "good"
+                },
+                {
+                  "fi": "myös",
+                  "en": "also, too"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k2-l5-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l5-b6",
+          "type": "vocab",
+          "title": "Joining words (2)",
+          "vocabIds": [
+            "v-k2-mutta",
+            "v-k2-myos"
+          ]
+        },
+        {
+          "id": "k2-l5-b7",
+          "type": "image",
+          "illustrationId": "il-k2-negative-diagram",
+          "caption": "The ending jumps from the verb to the no-word: puhun → en puhu.",
+          "width": 420
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1950,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l5-negative"
+          ],
+          "sentence": {
+            "fi": "{!En} puhu ruotsia.",
+            "en": "I don’t speak Swedish."
+          },
+          "parts": [
+            {
+              "fi": "{!En}",
+              "en": "I … not",
+              "role": "no-word with the I-ending"
+            },
+            {
+              "fi": "puhu",
+              "en": "speak",
+              "role": "verb stem (no ending)"
+            },
+            {
+              "fi": "ruotsia",
+              "en": "Swedish",
+              "role": "language"
+            }
+          ],
+          "explanation": "English needs “don’t” + “speak”. Finnish puts the person on the no-word (en) and leaves the verb bare (puhu)."
+        },
+        {
+          "id": "k2-l5-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l5-mutta-myos"
+          ],
+          "sentence": {
+            "fi": "{!En} puhu hyvin, mutta opiskelen.",
+            "en": "I don’t speak well, but I’m studying."
+          },
+          "parts": [
+            {
+              "fi": "{!En} puhu",
+              "en": "I don’t speak",
+              "role": "negative"
+            },
+            {
+              "fi": "hyvin",
+              "en": "well",
+              "role": "how"
+            },
+            {
+              "fi": "mutta",
+              "en": "but",
+              "role": "joins two ideas"
+            },
+            {
+              "fi": "opiskelen",
+              "en": "I study / I’m studying",
+              "role": "verb with -n"
+            }
+          ],
+          "explanation": "The second part is positive again, so opiskelen keeps its ending."
+        },
+        {
+          "id": "k2-l5-b10",
+          "type": "rule",
+          "title": "No-word + verb stem",
+          "helpIds": [
+            "h-k2-l5-negative",
+            "h-k2-l5-ei-asu"
+          ],
+          "conceptIds": [
+            "c-verb-negative"
+          ],
+          "explanation": "To say “not”, use the no-word for the person: {!en}, {!et}, {!ei}, {!emme}, {!ette}, {!eivät}. The main verb loses its ending and keeps only the stem: *asu, puhu, opiskele*. This is the same as *en ole* in K1. Never *en puhun* or *ei asuu*.",
+          "table": {
+            "headers": [
+              "Person",
+              "asua",
+              "puhua",
+              "opiskella"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{!en} asu",
+                "{!en} puhu",
+                "{!en} opiskele"
+              ],
+              [
+                "sinä",
+                "{!et} asu",
+                "{!et} puhu",
+                "{!et} opiskele"
+              ],
+              [
+                "hän",
+                "{!ei} asu",
+                "{!ei} puhu",
+                "{!ei} opiskele"
+              ],
+              [
+                "me",
+                "{!emme} asu",
+                "{!emme} puhu",
+                "{!emme} opiskele"
+              ],
+              [
+                "te",
+                "{!ette} asu",
+                "{!ette} puhu",
+                "{!ette} opiskele"
+              ],
+              [
+                "he",
+                "{!eivät} asu",
+                "{!eivät} puhu",
+                "{!eivät} opiskele"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "{Puhu|n} ruotsia. → {!En} puhu ruotsia.",
+              "en": "I speak Swedish. → I don’t speak Swedish."
+            },
+            {
+              "fi": "Laura {asu|u} Helsingissä. → Jussi {!ei} asu Helsingissä.",
+              "en": "Laura lives in Helsinki. → Jussi doesn’t live in Helsinki."
+            },
+            {
+              "fi": "Me {!emme} opiskele ruotsia.",
+              "en": "We don’t study Swedish."
+            }
+          ]
+        },
+        {
+          "id": "k2-l5-b11",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Never these",
+          "text": "*En puhun* ✗ → {!En} puhu ✓. *Hän ei asuu* ✗ → Hän {!ei} asu ✓. *Me emme opiskelemme* ✗ → Me {!emme} opiskele ✓.",
+          "helpIds": [
+            "h-k2-l5-negative",
+            "h-k2-l5-ei-asu"
+          ]
+        },
+        {
+          "id": "k2-l5-b12",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken (for listening)",
+          "text": "In everyday speech: *mä en puhu* (minä en puhu), *me ei puhuta* (me emme puhu). Common in everyday speech; varies by region. Write the standard forms."
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p3",
+      "revision": 2,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b13",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l5-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-1"
+        },
+        {
+          "id": "k2-l5-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-2"
+        },
+        {
+          "id": "k2-l5-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-3"
+        },
+        {
+          "id": "k2-l5-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-4"
+        },
+        {
+          "id": "k2-l5-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-5"
+        },
+        {
+          "id": "k2-l5-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-6"
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-7"
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p4",
+      "revision": 2,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-8"
+        },
+        {
+          "id": "k2-l5-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-9"
+        },
+        {
+          "id": "k2-l5-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-10"
+        },
+        {
+          "id": "k2-l5-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-11"
+        },
+        {
+          "id": "k2-l5-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-12"
+        },
+        {
+          "id": "k2-l5-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-13"
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-14"
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-15"
+        },
+        {
+          "id": "k2-l5-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-16"
+        },
+        {
+          "id": "k2-l5-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-17"
+        },
+        {
+          "id": "k2-l5-b31",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-18"
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1550,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l5-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-19"
+        },
+        {
+          "id": "k2-l5-b34",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l5-b35",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-20"
+        },
+        {
+          "id": "k2-l5-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l5-21"
+        },
+        {
+          "id": "k2-l5-b37",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{!en} {!et} {!ei} {!emme} {!ette} {!eivät} + stem: *asu, puhu, opiskele*",
+            "Never *en puhun* or *ei asuu*.",
+            "*mutta* = but · *myös* = also"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-mutta",
+      "fi": "mutta",
+      "en": "but",
+      "pos": "particle",
+      "syllables": "mut-ta",
+      "example": {
+        "fi": "En puhu ruotsia, mutta puhun englantia.",
+        "en": "I don’t speak Swedish, but I speak English."
+      },
+      "spoken": "mut",
+      "lessonId": "k2-l5"
+    },
+    {
+      "id": "v-k2-myos",
+      "fi": "myös",
+      "en": "also, too",
+      "pos": "adverb",
+      "syllables": "my-ös",
+      "example": {
+        "fi": "Sara puhuu myös englantia.",
+        "en": "Sara also speaks English."
+      },
+      "lessonId": "k2-l5"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l5-1",
+      "lessonId": "k2-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Worked example: after en, write the verb puhua.",
+      "hints": [
+        "en + stem puhu (no ending)"
+      ],
+      "explanation": "Step 1: puhun has the I-ending -n. Step 2: the -n moves to the no-word: en. Step 3: the verb keeps only the stem: en puhu.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "minä, negative (en …)",
+      "sentence": "Minä en ___ ruotsia.",
+      "acceptedAnswers": [
+        "puhu"
+      ]
+    },
+    {
+      "id": "ex-k2-l5-2",
+      "lessonId": "k2-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "After ei, write the verb asua.",
+      "hints": [
+        "After a no-word, use only the stem.",
+        "asu (no double vowel)"
+      ],
+      "explanation": "ei + stem: ei asu.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "hän, negative (ei …)",
+      "sentence": "Hän ei ___ Helsingissä.",
+      "acceptedAnswers": [
+        "asu"
+      ],
+      "mistakes": [
+        {
+          "match": "asuu",
+          "feedback": "Good verb! But after ei the double vowel goes: ei asu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-3",
+      "lessonId": "k2-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "After emme, write the verb opiskella. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "The stem of opiskella is opiskele-.",
+        "opiskele"
+      ],
+      "explanation": "emme + stem: emme opiskele.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "me, negative (emme …)",
+      "sentence": "Me emme ___ tietotekniikkaa.",
+      "acceptedAnswers": [
+        "opiskele"
+      ],
+      "mistakes": [
+        {
+          "match": "opiskelemme",
+          "feedback": "The -mme already moved to emme. The verb keeps only the stem: emme opiskele."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-4",
+      "lessonId": "k2-l5",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write the no-word for sinä.",
+      "hints": [],
+      "explanation": "sinä → et: Sinä et puhu bengalia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Sinä ___ puhu bengalia.",
+      "translation": "You don’t speak Bengali.",
+      "acceptedAnswers": [
+        "et"
+      ],
+      "mistakes": [
+        {
+          "match": "en",
+          "feedback": "en is for minä. sinä → et."
+        },
+        {
+          "match": "ei",
+          "feedback": "ei is for hän. sinä → et."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-5",
+      "lessonId": "k2-l5",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write the no-word for he.",
+      "hints": [],
+      "explanation": "he → eivät.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "sentence": "He ___ asu Dhakassa.",
+      "translation": "They don’t live in Dhaka.",
+      "acceptedAnswers": [
+        "eivät"
+      ],
+      "mistakes": [
+        {
+          "match": "ei",
+          "feedback": "ei is for one person. he (they) → eivät."
+        },
+        {
+          "match": "eivat",
+          "feedback": "Remember the dots: eivät."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-6",
+      "lessonId": "k2-l5",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write the no-word for te.",
+      "hints": [],
+      "explanation": "te → ette.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Te ___ opiskele ruotsia.",
+      "translation": "You (many) don’t study Swedish.",
+      "acceptedAnswers": [
+        "ette"
+      ],
+      "mistakes": [
+        {
+          "match": "et",
+          "feedback": "et is for sinä. te → ette."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-7",
+      "lessonId": "k2-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Choose the correct sentence.",
+      "hints": [],
+      "explanation": "en + stem: En puhu ruotsia. (En puhun is wrong; Ei puhu is for hän.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which sentence means “I don’t speak Swedish”?",
+      "options": [
+        "En puhun ruotsia.",
+        "En puhu ruotsia.",
+        "Ei puhu ruotsia."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-l5-8",
+      "lessonId": "k2-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-mutta-myos"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Choose the word that fits.",
+      "hints": [],
+      "explanation": "mutta (but) joins a yes and a no.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Puhun suomea, ___ en puhu ruotsia.",
+      "options": [
+        "mutta",
+        "myös",
+        "hyvin"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l5-9",
+      "lessonId": "k2-l5",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-mutta-myos"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write the missing word (also).",
+      "hints": [
+        "also = myös"
+      ],
+      "explanation": "myös = also, too.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Rahim puhuu englantia. Sara puhuu ___ englantia.",
+      "translation": "Rahim speaks English. Sara also speaks English.",
+      "acceptedAnswers": [
+        "myös"
+      ],
+      "mistakes": [
+        {
+          "match": "mutta",
+          "feedback": "mutta = but. Here you need “also”: myös."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-10",
+      "lessonId": "k2-l5",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "No-word + verb + place."
+      ],
+      "explanation": "En asu Helsingissä. (Helsingissä en asu is also possible, for emphasis.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "En",
+        "asu",
+        "Helsingissä"
+      ],
+      "translation": "I don’t live in Helsinki.",
+      "acceptedAnswers": [
+        "En asu Helsingissä.",
+        "Helsingissä en asu."
+      ]
+    },
+    {
+      "id": "ex-k2-l5-11",
+      "lessonId": "k2-l5",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Person + no-word + verb + language."
+      ],
+      "explanation": "Hän ei opiskele ruotsia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Hän",
+        "ei",
+        "opiskele",
+        "ruotsia"
+      ],
+      "translation": "She doesn’t study Swedish.",
+      "acceptedAnswers": [
+        "Hän ei opiskele ruotsia."
+      ]
+    },
+    {
+      "id": "ex-k2-l5-12",
+      "lessonId": "k2-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "en + asu. You can leave out minä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "I don’t live in Helsinki.",
+      "acceptedAnswers": [
+        "Minä en asu Helsingissä.",
+        "En asu Helsingissä."
+      ],
+      "mistakes": [
+        {
+          "match": "En asun Helsingissä.",
+          "feedback": "After en, cut the ending: En asu Helsingissä."
+        },
+        {
+          "match": "Minä en asun Helsingissä.",
+          "feedback": "After en, cut the ending: Minä en asu Helsingissä."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-13",
+      "lessonId": "k2-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative",
+        "sk-mutta-myos"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "Hän ei puhu ruotsia, mutta hän puhuu englantia. The second hän can be left out.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "She doesn’t speak Swedish, but she speaks English.",
+      "acceptedAnswers": [
+        "Hän ei puhu ruotsia, mutta hän puhuu englantia.",
+        "Hän ei puhu ruotsia, mutta puhuu englantia."
+      ],
+      "mistakes": [
+        {
+          "match": "Hän ei puhuu ruotsia, mutta hän puhuu englantia.",
+          "feedback": "After ei, cut the double vowel: ei puhu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-14",
+      "lessonId": "k2-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "emme = we … not. asu = live.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Emme asu Kokkolassa.",
+      "acceptedAnswers": [
+        "We don't live in Kokkola.",
+        "We do not live in Kokkola.",
+        "We aren't living in Kokkola.",
+        "We are not living in Kokkola.",
+        "We're not living in Kokkola."
+      ]
+    },
+    {
+      "id": "ex-k2-l5-15",
+      "lessonId": "k2-l5",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Make the sentence negative. Write the whole sentence.",
+      "hints": [],
+      "explanation": "Puhun → En puhu: En puhu englantia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "Puhun englantia.",
+      "cue": "make it negative",
+      "acceptedAnswers": [
+        "En puhu englantia.",
+        "Minä en puhu englantia."
+      ],
+      "mistakes": [
+        {
+          "match": "En puhun englantia.",
+          "feedback": "After en, cut the ending: En puhu englantia."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-16",
+      "lessonId": "k2-l5",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "me ei puhuta = me emme puhu (spoken).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me ei puhuta ruotsia.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Me emme puhu ruotsia.",
+        "Me puhumme ruotsia.",
+        "He eivät puhu ruotsia."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l5-17",
+      "lessonId": "k2-l5",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Write three sentences with your Pencil: a language you speak, a language you don’t speak (use mutta), and one thing with myös.",
+      "hints": [],
+      "explanation": "Check: no-word + stem, and a comma before mutta.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Puhun bengalia ja englantia.\nEn puhu ruotsia, mutta puhun vähän suomea.\nLaura puhuu myös englantia.",
+      "rubric": [
+        "After en/ei I wrote only the stem (puhu, asu, opiskele).",
+        "I used mutta and myös correctly.",
+        "Each language ends in -a."
+      ],
+      "height": 240
+    },
+    {
+      "id": "ex-k2-l5-18",
+      "lessonId": "k2-l5",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Listen to Rahim. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "En asu Helsingissä. En puhu ruotsia. Sara ei opiskele tietotekniikkaa, hän opiskelee suomea.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Minä en asu Helsingissä. Asun Kokkolassa.",
+          "en": "I don’t live in Helsinki. I live in Kokkola.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "En puhu ruotsia, mutta puhun englantia.",
+          "en": "I don’t speak Swedish, but I speak English.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Sara ei opiskele tietotekniikkaa. Hän opiskelee suomea.",
+          "en": "Sara doesn’t study IT. She studies Finnish.",
+          "speaker": "Rahim"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does Rahim live in Helsinki?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Which language does Rahim NOT speak?",
+          "options": [
+            "English",
+            "Swedish",
+            "Bengali"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "What does Sara study?",
+          "options": [
+            "Finnish",
+            "Information technology",
+            "Swedish"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-19",
+      "lessonId": "k2-l5",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Listen. Then answer out loud. Say no, and add what you do speak.",
+      "hints": [],
+      "explanation": "En puhu ruotsia, mutta puhun …",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Puhutko ruotsia?",
+      "questionEn": "Do you speak Swedish?",
+      "modelAnswers": [
+        "En puhu ruotsia.",
+        "En puhu, mutta puhun englantia.",
+        "En. Puhun bengalia ja englantia."
+      ],
+      "rubric": [
+        "I used en + puhu (no ending).",
+        "I added a second sentence or mutta.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l5-20",
+      "lessonId": "k2-l5",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "he → eivät + opiskele.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "They don’t study Finnish.",
+      "acceptedAnswers": [
+        "He eivät opiskele suomea."
+      ],
+      "mistakes": [
+        {
+          "match": "He eivät opiskelevat suomea.",
+          "feedback": "After eivät, use only the stem: He eivät opiskele suomea."
+        },
+        {
+          "match": "He ei opiskele suomea.",
+          "feedback": "ei is for one person. he → eivät."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l5-21",
+      "lessonId": "k2-l5",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-verb-negative",
+        "sk-mutta-myos"
+      ],
+      "prerequisiteIds": [
+        "k2-l4",
+        "k1-l6"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "En puhu ruotsia, mutta puhun englantia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "En puhu ruotsia, mutta puhun englantia.",
+      "acceptedAnswers": [
+        "En puhu ruotsia, mutta puhun englantia."
+      ],
+      "translation": "I don’t speak Swedish, but I speak English."
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l5-negative",
+      "lessonId": "k2-l5",
+      "title": "en puhu, et asu, ei opiskele",
+      "conceptIds": [
+        "c-verb-negative",
+        "c-stem-ending"
+      ],
+      "meaning": "*En puhu* = I don’t speak. *Et asu* = you don’t live. *Ei opiskele* = he/she doesn’t study.",
+      "why": "Finnish says “not” with a small verb that changes for each person: en, et, ei, emme, ette, eivät. The personal ending moves onto that no-word. The main verb keeps only its stem: puhu-, asu-, opiskele-.",
+      "wordByWord": [
+        {
+          "fi": "En",
+          "en": "I … not",
+          "note": "e + n (the I-ending moved here)"
+        },
+        {
+          "fi": "puhu",
+          "en": "speak",
+          "note": "stem only"
+        },
+        {
+          "fi": "ruotsia",
+          "en": "Swedish"
+        }
+      ],
+      "simpler": [
+        "Two steps: 1) pick the no-word for the person (en, et, ei …), 2) take the verb and cut off the ending.",
+        "The ending jumps: puhu-n → e-n puhu. It moves from the verb to the no-word.",
+        "Same as K1: olen → en ole. Now: puhun → en puhu, asun → en asu, opiskelen → en opiskele."
+      ],
+      "examples": [
+        {
+          "fi": "{!En} puhu ruotsia.",
+          "en": "I don’t speak Swedish."
+        },
+        {
+          "fi": "Hän {!ei} asu Helsingissä.",
+          "en": "He doesn’t live in Helsinki."
+        },
+        {
+          "fi": "He {!eivät} opiskele tietotekniikkaa.",
+          "en": "They don’t study IT."
+        }
+      ],
+      "compare": "*Puhun ruotsia.* (I speak Swedish.) vs *En puhu ruotsia.* (I don’t speak Swedish.) Never *En puhun*.",
+      "practice": {
+        "question": "Make it negative: Asun Helsingissä.",
+        "answer": "En asu Helsingissä."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l5-ei-asu",
+      "lessonId": "k2-l5",
+      "title": "Hän ei asu — no double vowel",
+      "conceptIds": [
+        "c-verb-negative"
+      ],
+      "meaning": "*Hän asuu* = he/she lives. *Hän ei asu* = he/she doesn’t live.",
+      "why": "The double vowel in *asuu* is the hän-ending. In the negative, the ending goes away, so only the stem is left: *ei asu*, *ei puhu*, *ei opiskele*.",
+      "wordByWord": [
+        {
+          "fi": "ei",
+          "en": "not (he / she)"
+        },
+        {
+          "fi": "asu",
+          "en": "live (stem)"
+        }
+      ],
+      "simpler": [
+        "Short again: asuu → ei asu. puhuu → ei puhu. opiskelee → ei opiskele.",
+        "After any no-word, the verb looks the same for every person: en asu, et asu, ei asu, emme asu, ette asu, eivät asu."
+      ],
+      "examples": [
+        {
+          "fi": "Laura {!ei} asu Kokkolassa.",
+          "en": "Laura doesn’t live in Kokkola."
+        },
+        {
+          "fi": "Sara {!ei} puhu bengalia.",
+          "en": "Sara doesn’t speak Bengali."
+        }
+      ],
+      "compare": "*Hän ei asu* (correct) vs *Hän ei asuu* (wrong: the double vowel must go).",
+      "practice": {
+        "question": "Make it negative: Rahim puhuu ruotsia.",
+        "answer": "Rahim ei puhu ruotsia."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l5-mutta-myos",
+      "lessonId": "k2-l5",
+      "title": "mutta and myös",
+      "conceptIds": [
+        "c-mutta-myos"
+      ],
+      "meaning": "*mutta* = but. *myös* = also, too.",
+      "why": "*mutta* joins two ideas that are different: *En puhu ruotsia, mutta puhun englantia.* *myös* adds one more thing: *Puhun myös englantia.* = I also speak English.",
+      "wordByWord": [
+        {
+          "fi": "mutta",
+          "en": "but"
+        },
+        {
+          "fi": "myös",
+          "en": "also, too"
+        }
+      ],
+      "simpler": [
+        "mutta = a turn in the road (no → yes). myös = one more on the list.",
+        "Put a comma before mutta: …, mutta …"
+      ],
+      "examples": [
+        {
+          "fi": "En puhu hyvin, mutta opiskelen.",
+          "en": "I don’t speak well, but I am studying."
+        },
+        {
+          "fi": "Sara puhuu myös englantia.",
+          "en": "Sara also speaks English."
+        }
+      ],
+      "compare": "*ja* (and) adds similar things; *mutta* (but) shows a contrast; *myös* (also) says “this too”.",
+      "practice": {
+        "question": "Say: I speak Bengali, but I don’t speak Swedish.",
+        "answer": "Puhun bengalia, mutta en puhu ruotsia."
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say three things you do and three things you don’t do, with en + stem. Use mutta once."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

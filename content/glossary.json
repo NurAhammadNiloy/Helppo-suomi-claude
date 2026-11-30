@@ -9,5 +9,15 @@
   { "fi": "laura", "en": "Laura: a name (a woman's name)" },
   { "fi": "jussi", "en": "Jussi: a name (a man's name)" },
   { "fi": "rahim", "en": "Rahim: a name (a man's name)" },
-  { "fi": "sara", "en": "Sara: a name (a woman's name)" }
+  { "fi": "sara", "en": "Sara: a name (a woman's name)" },
+  { "fi": "dhaka", "en": "Dhaka: the capital city of Bangladesh" },
+  { "fi": "kokkola", "en": "Kokkola: a town on the west coast of Finland" },
+  { "fi": "helsinki", "en": "Helsinki: the capital city of Finland" },
+  { "fi": "ruotsista", "en": "from Sweden (Ruotsi = Sweden; recognise only)" },
+  { "fi": "ruotsalainen", "en": "Swedish / a Swedish person (recognise only)" },
+  { "fi": "intialainen", "en": "Indian / a person from India (recognise only)" },
+  { "fi": "perheeni", "en": "my family (perhe = family; recognise only)" },
+  { "fi": "iso", "en": "big (recognise only)" },
+  { "fi": "kiva", "en": "nice (recognise only)" },
+  { "fi": "yhdessä", "en": "together (recognise only)" }
 ]

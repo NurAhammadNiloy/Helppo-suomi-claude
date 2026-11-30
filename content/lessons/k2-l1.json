@@ -1,0 +1,1421 @@
+{
+  "id": "k2-l1",
+  "unitId": "k2",
+  "order": 1,
+  "titleFi": "Mistä sinä olet kotoisin?",
+  "titleEn": "Where are you from?",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k1-l6"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-origin",
+      "canDo": "I can ask and say where someone is from.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    },
+    {
+      "id": "obj-k2-nationality",
+      "canDo": "I can say my nationality.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "-sta/-stä is taught as part of country chunks (Bangladeshista, Suomesta, Intiasta), not as a full case rule. The -ssa (in) / -sta (from) contrast links to k1-l3.",
+    "Ruotsista / ruotsalainen appear in the dialogue and the rule table only (glossed); they are not graded in this lesson.",
+    "Bangladeshista and bangladeshilainen checked on fi.wiktionary (bangladeshilainen entry uses Bangladeshista)."
+  ],
+  "pages": [
+    {
+      "id": "k2-l1-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1450,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b1",
+          "type": "heading",
+          "text": "Mistä sinä olet kotoisin? — Where are you from?",
+          "level": 1
+        },
+        {
+          "id": "k2-l1-b2",
+          "type": "goals",
+          "items": [
+            "Ask and say where someone is from.",
+            "Say your nationality: suomalainen, bangladeshilainen."
+          ]
+        },
+        {
+          "id": "k2-l1-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Minä olen opiskelija.",
+              "en": "I am a student."
+            },
+            {
+              "fi": "En ole opettaja.",
+              "en": "I am not a teacher."
+            },
+            {
+              "fi": "Rahim on Suomessa.",
+              "en": "Rahim is in Finland."
+            }
+          ]
+        },
+        {
+          "id": "k2-l1-b4",
+          "type": "dialogue",
+          "title": "On the stairs",
+          "situation": "Rahim meets his neighbour Jussi on the stairs. Jussi wants to know more about him.",
+          "illustrationId": "il-k1-evening-stairs",
+          "helpIds": [
+            "h-k2-l1-mista",
+            "h-k2-l1-sta",
+            "h-k2-l1-nationality"
+          ],
+          "lines": [
+            {
+              "speaker": "Jussi",
+              "fi": "Hei Rahim! Mistä sinä olet kotoisin?",
+              "en": "Hi Rahim! Where are you from?",
+              "spoken": "Moi Rahim! Mistä sä oot kotoisin?",
+              "gloss": [
+                {
+                  "fi": "Mistä",
+                  "en": "from where"
+                },
+                {
+                  "fi": "kotoisin",
+                  "en": "originally (from)"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Olen kotoisin Bangladeshista. Olen bangladeshilainen.",
+              "en": "I’m from Bangladesh. I’m Bangladeshi.",
+              "gloss": [
+                {
+                  "fi": "Bangladeshista",
+                  "en": "from Bangladesh"
+                },
+                {
+                  "fi": "bangladeshilainen",
+                  "en": "Bangladeshi (person)"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Entä sinä? Oletko sinä suomalainen?",
+              "en": "And you? Are you Finnish?",
+              "gloss": [
+                {
+                  "fi": "Entä",
+                  "en": "and … ? / what about …?"
+                },
+                {
+                  "fi": "suomalainen",
+                  "en": "Finnish (person)"
+                }
+              ]
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Olen. Olen kotoisin Suomesta.",
+              "en": "Yes, I am. I’m from Finland.",
+              "gloss": [
+                {
+                  "fi": "Suomesta",
+                  "en": "from Finland"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Sara on ruotsalainen. Hän on kotoisin Ruotsista.",
+              "en": "Sara is Swedish. She is from Sweden.",
+              "gloss": [
+                {
+                  "fi": "ruotsalainen",
+                  "en": "Swedish (person)"
+                },
+                {
+                  "fi": "Ruotsista",
+                  "en": "from Sweden"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1450,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l1-b6",
+          "type": "vocab",
+          "title": "Where from? (8)",
+          "vocabIds": [
+            "v-k2-mista",
+            "v-k2-kotoisin",
+            "v-k2-maa",
+            "v-k2-bangladeshista",
+            "v-k2-suomesta",
+            "v-k2-intiasta",
+            "v-k2-bangladeshilainen",
+            "v-k2-suomalainen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p3",
+      "revision": 2,
+      "width": 768,
+      "height": 1850,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b7",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l1-sta"
+          ],
+          "sentence": {
+            "fi": "Olen kotoisin {Bangladesh|ista}.",
+            "en": "I am from Bangladesh."
+          },
+          "parts": [
+            {
+              "fi": "Olen",
+              "en": "I am",
+              "role": "verb (minä is left out)"
+            },
+            {
+              "fi": "kotoisin",
+              "en": "originally",
+              "role": "shows “where I come from”"
+            },
+            {
+              "fi": "{Bangladesh|ista}",
+              "en": "from Bangladesh",
+              "role": "country + -ista (from)"
+            }
+          ],
+          "explanation": "English: from + Bangladesh. Finnish: Bangladesh + ista. The word for “from” is an ending."
+        },
+        {
+          "id": "k2-l1-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l1-mista"
+          ],
+          "sentence": {
+            "fi": "Mistä sinä olet kotoisin?",
+            "en": "Where are you from?"
+          },
+          "parts": [
+            {
+              "fi": "Mistä",
+              "en": "from where",
+              "role": "question word"
+            },
+            {
+              "fi": "sinä",
+              "en": "you",
+              "role": "pronoun"
+            },
+            {
+              "fi": "olet",
+              "en": "are",
+              "role": "verb"
+            },
+            {
+              "fi": "kotoisin",
+              "en": "originally (from)",
+              "role": ""
+            }
+          ],
+          "explanation": "Finnish word order: From-where you are originally? There is no extra “do” word."
+        },
+        {
+          "id": "k2-l1-b9",
+          "type": "rule",
+          "title": "-sta / -stä = from",
+          "helpIds": [
+            "h-k2-l1-sta",
+            "h-k2-l1-nationality"
+          ],
+          "conceptIds": [
+            "c-origin-sta",
+            "c-nationality"
+          ],
+          "explanation": "The ending {|sta} means “from”. Compare K1: *Suome·ssa* = in Finland, *Suome·sta* = from Finland. If the word has no a, o or u (for example it has ä, ö, y, or only e and i), the ending is {|stä}, as in *Mistä?* After a consonant, Finnish adds -i-: *Bangladesh·ista*. For now, learn each country word whole. Nationality words start with a small letter.",
+          "table": {
+            "headers": [
+              "Country",
+              "from …",
+              "person"
+            ],
+            "rows": [
+              [
+                "Suomi",
+                "{Suome|sta}",
+                "suomalainen"
+              ],
+              [
+                "Bangladesh",
+                "{Bangladesh|ista}",
+                "bangladeshilainen"
+              ],
+              [
+                "Intia",
+                "{Intia|sta}",
+                "intialainen"
+              ],
+              [
+                "Ruotsi (Sweden)",
+                "{Ruotsi|sta}",
+                "ruotsalainen"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Rahim on {Suome|ssa}.",
+              "en": "Rahim is in Finland."
+            },
+            {
+              "fi": "Rahim on kotoisin {Bangladesh|ista}.",
+              "en": "Rahim is from Bangladesh."
+            },
+            {
+              "fi": "Jussi on kotoisin {Suome|sta}. Hän on suomalainen.",
+              "en": "Jussi is from Finland. He is Finnish."
+            }
+          ]
+        },
+        {
+          "id": "k2-l1-b10",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Capital or small letter?",
+          "text": "Countries: capital letter — *Suomi, Bangladesh, Suomesta*. People (nationality): small letter — *suomalainen, bangladeshilainen*.",
+          "helpIds": [
+            "h-k2-l1-nationality"
+          ]
+        },
+        {
+          "id": "k2-l1-b11",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken (for listening)",
+          "text": "In everyday speech you may hear *Mistä sä oot kotoisin?* = Mistä sinä olet kotoisin? Common in everyday speech; varies by region."
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l1-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-1"
+        },
+        {
+          "id": "k2-l1-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-2"
+        },
+        {
+          "id": "k2-l1-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-3"
+        },
+        {
+          "id": "k2-l1-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-4"
+        },
+        {
+          "id": "k2-l1-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-5"
+        },
+        {
+          "id": "k2-l1-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-6"
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-7"
+        },
+        {
+          "id": "k2-l1-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-8"
+        },
+        {
+          "id": "k2-l1-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-9"
+        },
+        {
+          "id": "k2-l1-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-10"
+        },
+        {
+          "id": "k2-l1-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-11"
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-12"
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p6",
+      "revision": 2,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-13"
+        },
+        {
+          "id": "k2-l1-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-14"
+        },
+        {
+          "id": "k2-l1-b27",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k2-l1-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-15"
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-16"
+        }
+      ]
+    },
+    {
+      "id": "k2-l1-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l1-b30",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l1-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-17"
+        },
+        {
+          "id": "k2-l1-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-18"
+        },
+        {
+          "id": "k2-l1-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l1-19"
+        },
+        {
+          "id": "k2-l1-b34",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "Mistä sinä olet kotoisin? – Olen kotoisin {Bangladesh|ista}.",
+            "-ssa = in (*Suomessa*), -sta = from (*Suomesta*).",
+            "Nationality: *suomalainen, bangladeshilainen* (small letter)."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-mista",
+      "fi": "Mistä?",
+      "en": "From where? / Where … from?",
+      "pos": "question-word",
+      "syllables": "mis-tä",
+      "example": {
+        "fi": "Mistä sinä olet kotoisin?",
+        "en": "Where are you from?"
+      },
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-kotoisin",
+      "fi": "kotoisin",
+      "en": "originally (from) — used in “I am from …”",
+      "pos": "adverb",
+      "syllables": "ko-toi-sin",
+      "example": {
+        "fi": "Laura on kotoisin Suomesta.",
+        "en": "Laura is from Finland."
+      },
+      "note": "Olen kotoisin … = I am from … (where I was born or grew up).",
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-maa",
+      "fi": "maa",
+      "en": "country",
+      "pos": "noun",
+      "syllables": "maa",
+      "illustrationId": "il-k2-world-map",
+      "example": {
+        "fi": "Bangladesh on maa.",
+        "en": "Bangladesh is a country."
+      },
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-bangladeshista",
+      "fi": "Bangladeshista",
+      "en": "from Bangladesh",
+      "pos": "phrase",
+      "syllables": "bang-la-desh-is-ta",
+      "illustrationId": "il-k2-map-from-bangladesh",
+      "chunk": true,
+      "example": {
+        "fi": "Rahim on kotoisin Bangladeshista.",
+        "en": "Rahim is from Bangladesh."
+      },
+      "note": "Learn this as one piece for now. -ista = from.",
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-suomesta",
+      "fi": "Suomesta",
+      "en": "from Finland",
+      "pos": "phrase",
+      "syllables": "suo-mes-ta",
+      "illustrationId": "il-k2-map-from-finland",
+      "chunk": true,
+      "example": {
+        "fi": "Jussi on kotoisin Suomesta.",
+        "en": "Jussi is from Finland."
+      },
+      "note": "Suomessa = in Finland, Suomesta = from Finland.",
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-intiasta",
+      "fi": "Intiasta",
+      "en": "from India",
+      "pos": "phrase",
+      "syllables": "in-ti-as-ta",
+      "illustrationId": "il-k2-map-from-india",
+      "chunk": true,
+      "example": {
+        "fi": "Hän on kotoisin Intiasta.",
+        "en": "He is from India."
+      },
+      "note": "Intia = India. Learn this as one piece for now.",
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-bangladeshilainen",
+      "fi": "bangladeshilainen",
+      "en": "Bangladeshi (a person from Bangladesh)",
+      "pos": "adjective",
+      "syllables": "bang-la-desh-i-lai-nen",
+      "example": {
+        "fi": "Rahim on bangladeshilainen.",
+        "en": "Rahim is Bangladeshi."
+      },
+      "note": "Small letter b: nationality words are not capitalised in Finnish.",
+      "lessonId": "k2-l1"
+    },
+    {
+      "id": "v-k2-suomalainen",
+      "fi": "suomalainen",
+      "en": "Finnish / a Finn",
+      "pos": "adjective",
+      "syllables": "suo-ma-lai-nen",
+      "example": {
+        "fi": "Laura on suomalainen.",
+        "en": "Laura is Finnish."
+      },
+      "note": "Small letter s. (Suomi = Finland has a capital S.)",
+      "lessonId": "k2-l1"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l1-1",
+      "lessonId": "k2-l1",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Worked example: read the steps, then type the word.",
+      "hints": [
+        "Bangladesh + ista"
+      ],
+      "explanation": "Step 1: the country is Bangladesh. Step 2: “from” is the ending -sta; after a consonant add i: -ista. Step 3: Bangladeshista.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Rahim on kotoisin ___.",
+      "translation": "Rahim is from Bangladesh.",
+      "acceptedAnswers": [
+        "Bangladeshista"
+      ]
+    },
+    {
+      "id": "ex-k2-l1-2",
+      "lessonId": "k2-l1",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Write “from Finland”.",
+      "hints": [
+        "Suomessa = in Finland. Change -ssa to “from”.",
+        "Suome__ (the from-ending is -sta)",
+        "Suomesta"
+      ],
+      "explanation": "Suome + sta = Suomesta (from Finland).",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Laura on kotoisin ___.",
+      "translation": "Laura is from Finland.",
+      "acceptedAnswers": [
+        "Suomesta"
+      ],
+      "mistakes": [
+        {
+          "match": "Suomessa",
+          "feedback": "Good start! But Suomessa = in Finland. “From” is -sta: Suomesta."
+        },
+        {
+          "match": "Suomi",
+          "feedback": "Suomi is Finland. For “from Finland” add the ending: Suomesta."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-3",
+      "lessonId": "k2-l1",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Write “from India”. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "India = Intia.",
+        "Intia + sta"
+      ],
+      "explanation": "Intia + sta = Intiasta.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Hän on kotoisin ___.",
+      "translation": "She is from India.",
+      "acceptedAnswers": [
+        "Intiasta"
+      ],
+      "mistakes": [
+        {
+          "match": "Intiassa",
+          "feedback": "Intiassa = in India. For “from” use -sta: Intiasta."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-4",
+      "lessonId": "k2-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Choose the correct sentence.",
+      "hints": [],
+      "explanation": "“From” = -sta. Bangladeshissa would mean “in Bangladesh”, and Rahim is from Bangladesh, not from Finland.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Rahim was born in Bangladesh. Which sentence is correct?",
+      "options": [
+        "Rahim on kotoisin Suomesta.",
+        "Rahim on kotoisin Bangladeshista.",
+        "Rahim on kotoisin Bangladeshissa."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-l1-5",
+      "lessonId": "k2-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "In or from? Choose.",
+      "hints": [],
+      "explanation": "-ssa = in (Suomessa). -sta = from (Suomesta).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Which sentence means “I am in Finland”?",
+      "options": [
+        "Olen Suomessa.",
+        "Olen Suomesta."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l1-6",
+      "lessonId": "k2-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-nationality"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Choose the word that fits.",
+      "hints": [],
+      "explanation": "suomalainen = a Finnish person. Suomesta = from Finland; Suomessa = in Finland.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Jussi on ___ . (= a Finnish person)",
+      "options": [
+        "suomalainen",
+        "bangladeshilainen",
+        "Suomessa"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l1-7",
+      "lessonId": "k2-l1",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "The arrow starts in the orange country. Where is the person from? Write the from-word.",
+      "hints": [
+        "Bangladesh, Finland or India?",
+        "All three end in -sta."
+      ],
+      "explanation": "Bangladeshista = from Bangladesh · Suomesta = from Finland · Intiasta = from India.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "items": [
+        {
+          "illustrationId": "il-k2-map-from-bangladesh",
+          "answer": "Bangladeshista"
+        },
+        {
+          "illustrationId": "il-k2-map-from-finland",
+          "answer": "Suomesta"
+        },
+        {
+          "illustrationId": "il-k2-map-from-india",
+          "answer": "Intiasta"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-8",
+      "lessonId": "k2-l1",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Put the words in order to make the question.",
+      "hints": [
+        "Start with the question word."
+      ],
+      "explanation": "Question word (Mistä) + sinä + olet + kotoisin.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Mistä",
+        "sinä",
+        "olet",
+        "kotoisin"
+      ],
+      "translation": "Where are you from?",
+      "acceptedAnswers": [
+        "Mistä sinä olet kotoisin?"
+      ]
+    },
+    {
+      "id": "ex-k2-l1-9",
+      "lessonId": "k2-l1",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Verb + kotoisin + country."
+      ],
+      "explanation": "Olen kotoisin Bangladeshista. (Other orders are possible for emphasis.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Olen",
+        "kotoisin",
+        "Bangladeshista"
+      ],
+      "translation": "I am from Bangladesh.",
+      "acceptedAnswers": [
+        "Olen kotoisin Bangladeshista.",
+        "Bangladeshista olen kotoisin.",
+        "Olen Bangladeshista kotoisin."
+      ]
+    },
+    {
+      "id": "ex-k2-l1-10",
+      "lessonId": "k2-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Mistä sinä olet kotoisin? You can leave out sinä, and kotoisin is optional.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "Where are you from?",
+      "acceptedAnswers": [
+        "Mistä sinä olet kotoisin?",
+        "Mistä olet kotoisin?",
+        "Mistä sinä olet?",
+        "Mistä olet?",
+        "Mistä te olette kotoisin?",
+        "Mistä olette kotoisin?",
+        "Mistä te olette?",
+        "Mistä olette?",
+        "Mistä maasta sinä olet?",
+        "Mistä maasta olet?",
+        "Mistä maasta olet kotoisin?",
+        "Mistä maasta sinä olet kotoisin?"
+      ],
+      "mistakes": [
+        {
+          "match": "Missä sinä olet kotoisin?",
+          "feedback": "Close! Use Mistä (from where) with kotoisin: Mistä sinä olet kotoisin?"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-11",
+      "lessonId": "k2-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-nationality"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Write it in Finnish. Use the nationality word (…lainen).",
+      "hints": [],
+      "explanation": "bangladeshilainen, with a small b. You can leave out minä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "I am Bangladeshi.",
+      "acceptedAnswers": [
+        "Minä olen bangladeshilainen.",
+        "Olen bangladeshilainen."
+      ],
+      "mistakes": [
+        {
+          "match": "Minä olen Bangladeshista.",
+          "feedback": "That is good Finnish for “I am from Bangladesh”. Here use the nationality word: Minä olen bangladeshilainen."
+        },
+        {
+          "match": "Olen Bangladeshista.",
+          "feedback": "That is good Finnish for “I am from Bangladesh”. Here use the nationality word: Olen bangladeshilainen."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-12",
+      "lessonId": "k2-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-nationality"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "suomalainen = Finnish / a Finn.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Laura on suomalainen.",
+      "acceptedAnswers": [
+        "Laura is Finnish.",
+        "Laura is a Finn.",
+        "Laura is a Finnish person.",
+        "Laura is a Finnish woman.",
+        "Laura's Finnish."
+      ]
+    },
+    {
+      "id": "ex-k2-l1-13",
+      "lessonId": "k2-l1",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Listen to the spoken question. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "sä oot = sinä olet (spoken). Mistä sä oot kotoisin? = Mistä sinä olet kotoisin?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mistä sä oot kotoisin?",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Mistä sinä olet kotoisin?",
+        "Kuka sinä olet?",
+        "Oletko sinä suomalainen?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l1-14",
+      "lessonId": "k2-l1",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Write three sentences with your Pencil: where you are from, your nationality, and where Laura is from.",
+      "hints": [],
+      "explanation": "Check -sta in the country word and a small letter in the nationality word.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä olen kotoisin Bangladeshista.\nOlen bangladeshilainen.\nLaura on kotoisin Suomesta.",
+      "rubric": [
+        "I used kotoisin + a from-word (-sta).",
+        "I wrote the nationality with a small letter.",
+        "I wrote a capital letter for the country."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k2-l1-15",
+      "lessonId": "k2-l1",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Listen to Laura. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Rahim on kotoisin Bangladeshista (from) — Hän on Suomessa (in Finland now).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei! Minä olen Laura. Olen suomalainen.",
+          "en": "Hi! I am Laura. I am Finnish.",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Rahim on kotoisin Bangladeshista.",
+          "en": "Rahim is from Bangladesh.",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Hän on bangladeshilainen. Hän on Suomessa.",
+          "en": "He is Bangladeshi. He is in Finland.",
+          "speaker": "Laura"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Rahim from?",
+          "options": [
+            "Finland",
+            "Bangladesh",
+            "India"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Is Laura Finnish?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Where is Rahim now?",
+          "options": [
+            "In Bangladesh",
+            "In India",
+            "In Finland"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-16",
+      "lessonId": "k2-l1",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Listen. Then answer out loud about yourself.",
+      "hints": [],
+      "explanation": "Answer with Olen kotoisin + a from-word, or Olen + nationality.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mistä sinä olet kotoisin?",
+      "questionEn": "Where are you from?",
+      "modelAnswers": [
+        "Olen kotoisin Bangladeshista.",
+        "Minä olen Bangladeshista.",
+        "Olen bangladeshilainen."
+      ],
+      "rubric": [
+        "I used a from-word (-sta).",
+        "I said a full sentence.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l1-17",
+      "lessonId": "k2-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "Hän on kotoisin Suomesta. Keep hän. kotoisin is optional.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "She is from Finland.",
+      "acceptedAnswers": [
+        "Hän on kotoisin Suomesta.",
+        "Hän on Suomesta."
+      ],
+      "mistakes": [
+        {
+          "match": "Hän on Suomessa.",
+          "feedback": "Suomessa = in Finland. “From” is -sta: Hän on kotoisin Suomesta."
+        },
+        {
+          "match": "On kotoisin Suomesta.",
+          "feedback": "With hän, keep the pronoun: Hän on kotoisin Suomesta."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l1-18",
+      "lessonId": "k2-l1",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Check: what does it mean in English?",
+      "hints": [],
+      "explanation": "Mistä = from where. Mistä Sara on kotoisin? = Where is Sara from?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Mistä Sara on kotoisin?",
+      "acceptedAnswers": [
+        "Where is Sara from?",
+        "Where's Sara from?",
+        "Where does Sara come from?",
+        "Where is Sara originally from?",
+        "Where does Sara come from originally?",
+        "Where is Sara from originally?"
+      ]
+    },
+    {
+      "id": "ex-k2-l1-19",
+      "lessonId": "k2-l1",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k1-l6",
+        "k1-l3"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Olen kotoisin Bangladeshista. Bangladesh has a capital B.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Olen kotoisin Bangladeshista.",
+      "acceptedAnswers": [
+        "Olen kotoisin Bangladeshista."
+      ],
+      "translation": "I am from Bangladesh."
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l1-sta",
+      "lessonId": "k2-l1",
+      "title": "From: Bangladeshista, Suomesta",
+      "conceptIds": [
+        "c-origin-sta"
+      ],
+      "meaning": "*Bangladeshista* = from Bangladesh. *Suomesta* = from Finland. *Intiasta* = from India. The end of the word, {|sta}, means “from”.",
+      "why": "Finnish has no separate word for “from”. The ending -sta (or -stä) does that job. You know -ssa (in) from K1: *Suomessa* = in Finland. Change one sound and you get *Suomesta* = from Finland. After a consonant, like the *h* in Bangladesh, Finnish adds an *i*: Bangladesh·ista.",
+      "wordByWord": [
+        {
+          "fi": "Suomesta",
+          "en": "from Finland",
+          "note": "Suome + sta"
+        },
+        {
+          "fi": "Bangladeshista",
+          "en": "from Bangladesh",
+          "note": "Bangladesh + ista"
+        },
+        {
+          "fi": "Intiasta",
+          "en": "from India",
+          "note": "Intia + sta"
+        }
+      ],
+      "simpler": [
+        "-ssa = inside. -sta = coming out. Think of a box: *Suomessa* = in the box, *Suomesta* = out of the box.",
+        "English puts “from” in front: from Finland. Finnish puts it at the end: Suome-*sta*.",
+        "Just learn the three words as they are for now: Bangladeshista, Suomesta, Intiasta. The rule comes later."
+      ],
+      "examples": [
+        {
+          "fi": "Rahim on kotoisin {Bangladesh|ista}.",
+          "en": "Rahim is from Bangladesh."
+        },
+        {
+          "fi": "Laura on kotoisin {Suome|sta}.",
+          "en": "Laura is from Finland."
+        },
+        {
+          "fi": "Hän on kotoisin {Intia|sta}.",
+          "en": "She is from India."
+        }
+      ],
+      "compare": "*Olen Suomessa.* = I am in Finland (now). *Olen kotoisin Suomesta.* = I am from Finland (I was born or grew up there). Rahim is *Suomessa*, but he is *kotoisin Bangladeshista*.",
+      "practice": {
+        "question": "How do you say “from India”?",
+        "answer": "Intiasta"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l1-nationality",
+      "lessonId": "k2-l1",
+      "title": "suomalainen, bangladeshilainen",
+      "conceptIds": [
+        "c-nationality"
+      ],
+      "meaning": "*suomalainen* = Finnish / a Finnish person. *bangladeshilainen* = Bangladeshi / a Bangladeshi person.",
+      "why": "Many nationality words end in -lainen. They start with a small letter in Finnish, unlike English (Finnish, Bangladeshi). Country names start with a capital letter: Suomi, Bangladesh, Suomesta.",
+      "wordByWord": [
+        {
+          "fi": "suomalainen",
+          "en": "Finnish (person)",
+          "note": "Suomi → suoma + lainen"
+        },
+        {
+          "fi": "bangladeshilainen",
+          "en": "Bangladeshi (person)",
+          "note": "Bangladesh + i + lainen"
+        }
+      ],
+      "simpler": [
+        "Country + -lainen = a person from that country.",
+        "Two ways to say the same idea: *Olen kotoisin Bangladeshista* (where from) and *Olen bangladeshilainen* (what I am)."
+      ],
+      "examples": [
+        {
+          "fi": "Rahim on bangladeshilainen.",
+          "en": "Rahim is Bangladeshi."
+        },
+        {
+          "fi": "Laura on suomalainen.",
+          "en": "Laura is Finnish."
+        },
+        {
+          "fi": "Sara on ruotsalainen.",
+          "en": "Sara is Swedish."
+        }
+      ],
+      "compare": "*Suomi* (Finland, capital S) vs *suomalainen* (Finnish person, small s).",
+      "practice": {
+        "question": "Laura is from Finland. Finish the sentence: Laura on …",
+        "answer": "suomalainen"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l1-mista",
+      "lessonId": "k2-l1",
+      "title": "Mistä sinä olet kotoisin?",
+      "conceptIds": [
+        "c-origin-sta",
+        "c-question-words"
+      ],
+      "meaning": "*Mistä sinä olet kotoisin?* = Where are you from?",
+      "why": "*Mistä* = from where. It has the same “from” ending -stä. *kotoisin* = originally (from). Finnish says: “From-where you are originally?”",
+      "wordByWord": [
+        {
+          "fi": "Mistä",
+          "en": "from where"
+        },
+        {
+          "fi": "sinä",
+          "en": "you"
+        },
+        {
+          "fi": "olet",
+          "en": "are"
+        },
+        {
+          "fi": "kotoisin",
+          "en": "originally (from)"
+        }
+      ],
+      "simpler": [
+        "Learn the question as one piece: *Mistä sinä olet kotoisin?* Answer with *Olen kotoisin* + a from-word.",
+        "Question word *Mistä* and answer word *Suomesta* share the same end: -stä / -sta."
+      ],
+      "examples": [
+        {
+          "fi": "Mistä sinä olet kotoisin? – Olen kotoisin Bangladeshista.",
+          "en": "Where are you from? – I am from Bangladesh."
+        },
+        {
+          "fi": "Mistä Laura on kotoisin? – Suomesta.",
+          "en": "Where is Laura from? – From Finland."
+        }
+      ],
+      "compare": "You can also ask shorter: *Mistä sinä olet?* It means the same. *kotoisin* makes it clear you mean “originally”.",
+      "practice": {
+        "question": "Ask Sara where she is from.",
+        "answer": "Mistä sinä olet kotoisin?"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say where you, Laura and Rahim are from. Then say your nationality."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

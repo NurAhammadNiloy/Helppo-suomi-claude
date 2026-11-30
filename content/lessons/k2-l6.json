@@ -1,0 +1,1509 @@
+{
+  "id": "k2-l6",
+  "unitId": "k2",
+  "order": 6,
+  "titleFi": "Haastattelu",
+  "titleEn": "Interview: questions",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l5",
+    "k1-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-questions",
+      "canDo": "I can ask yes/no questions with verbs (Asutko? Puhutko? Opiskeletko?) and choose the right question word.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "-ko on verbs reuses the k1-l5 rule (Oletko, Onko). All three K2 verbs have back vowels, so they take -ko; -kö is revisited with Ymmärrätkö (K1).",
+    "Question words table is review/compare (mikä, kuka, missä, mistä, mitä), not a second pattern.",
+    "Spoken puhutsä / asutsä are recognition only."
+  ],
+  "pages": [
+    {
+      "id": "k2-l6-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1700,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b1",
+          "type": "heading",
+          "text": "Haastattelu — Interview: questions",
+          "level": 1
+        },
+        {
+          "id": "k2-l6-b2",
+          "type": "goals",
+          "items": [
+            "Ask yes/no questions with verbs: Asutko? Puhutko? Opiskeletko?",
+            "Choose the right question word: kuka, mikä, missä, mistä, mitä."
+          ]
+        },
+        {
+          "id": "k2-l6-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Oletko sinä opiskelija?",
+              "en": "Are you a student?"
+            },
+            {
+              "fi": "En puhu ruotsia.",
+              "en": "I don’t speak Swedish."
+            },
+            {
+              "fi": "Mistä sinä olet kotoisin?",
+              "en": "Where are you from?"
+            }
+          ]
+        },
+        {
+          "id": "k2-l6-b4",
+          "type": "dialogue",
+          "title": "An interview for the course page",
+          "situation": "Laura interviews Rahim for the Finnish course web page.",
+          "illustrationId": "il-k2-interview",
+          "helpIds": [
+            "h-k2-l6-ko-verbs",
+            "h-k2-l6-answers",
+            "h-k2-l6-question-words"
+          ],
+          "lines": [
+            {
+              "speaker": "Laura",
+              "fi": "Mistä sinä olet kotoisin?",
+              "en": "Where are you from?"
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Olen kotoisin Bangladeshista.",
+              "en": "I’m from Bangladesh."
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Asutko sinä Kokkolassa?",
+              "en": "Do you live in Kokkola?",
+              "spoken": "Asutsä Kokkolassa?",
+              "gloss": [
+                {
+                  "fi": "Asutko",
+                  "en": "do you live"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Asun.",
+              "en": "Yes, I do.",
+              "gloss": [
+                {
+                  "fi": "Asun",
+                  "en": "I live (= yes)"
+                }
+              ]
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Mitä kieltä sinä puhut?",
+              "en": "What language do you speak?",
+              "gloss": [
+                {
+                  "fi": "kieltä",
+                  "en": "language (after Mitä)"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Puhun bengalia ja englantia. Puhun myös vähän suomea.",
+              "en": "I speak Bengali and English. I also speak a little Finnish."
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Opiskeletko sinä tietotekniikkaa?",
+              "en": "Do you study information technology?",
+              "gloss": [
+                {
+                  "fi": "Opiskeletko",
+                  "en": "do you study"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Opiskelen.",
+              "en": "Yes, I do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l6-b6",
+          "type": "vocab",
+          "title": "Questions (4)",
+          "vocabIds": [
+            "v-k2-mita-kielta",
+            "v-k2-asutko",
+            "v-k2-puhutko",
+            "v-k2-opiskeletko"
+          ]
+        },
+        {
+          "id": "k2-l6-b7",
+          "type": "image",
+          "illustrationId": "il-k2-question-diagram",
+          "caption": "Verb + -ko, and the verb goes first: puhut → Puhutko …?",
+          "width": 420
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p3",
+      "revision": 2,
+      "width": 768,
+      "height": 2100,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l6-ko-verbs"
+          ],
+          "sentence": {
+            "fi": "{Asu|t}{?ko} sinä Kokkolassa?",
+            "en": "Do you live in Kokkola?"
+          },
+          "parts": [
+            {
+              "fi": "{Asu|t}{?ko}",
+              "en": "do you live",
+              "role": "asu + t (you) + ko (question)"
+            },
+            {
+              "fi": "sinä",
+              "en": "you",
+              "role": "pronoun (can be left out)"
+            },
+            {
+              "fi": "Kokkolassa",
+              "en": "in Kokkola",
+              "role": "place word"
+            }
+          ],
+          "explanation": "English adds “do” at the start. Finnish moves the verb to the start and adds -ko."
+        },
+        {
+          "id": "k2-l6-b9",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l6-question-words"
+          ],
+          "sentence": {
+            "fi": "Mitä kieltä sinä {puhu|t}?",
+            "en": "What language do you speak?"
+          },
+          "parts": [
+            {
+              "fi": "Mitä kieltä",
+              "en": "what language",
+              "role": "question words (chunk)"
+            },
+            {
+              "fi": "sinä",
+              "en": "you",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{puhu|t}",
+              "en": "speak",
+              "role": "verb (no -ko: there is a question word)"
+            }
+          ],
+          "explanation": "A question word at the start already makes a question, so no -ko."
+        },
+        {
+          "id": "k2-l6-b10",
+          "type": "rule",
+          "title": "Questions with verbs: -ko / -kö",
+          "helpIds": [
+            "h-k2-l6-ko-verbs",
+            "h-k2-l6-answers"
+          ],
+          "conceptIds": [
+            "c-verb-question",
+            "c-vowel-harmony"
+          ],
+          "explanation": "Take the verb form for the person, add {?ko}, and put it first. Words with a, o, u take -ko (all three verbs here). Words with only ä, ö, y (and e, i) take -kö, as in *Ymmärrätkö?* from K1. Answer yes by repeating the verb (*Asun.*), no with the no-word (*En asu.*).",
+          "table": {
+            "headers": [
+              "Statement",
+              "Question",
+              "English"
+            ],
+            "rows": [
+              [
+                "sinä {asu|t}",
+                "{Asu|t}{?ko} sinä …?",
+                "Do you live …?"
+              ],
+              [
+                "sinä {puhu|t}",
+                "{Puhu|t}{?ko} sinä …?",
+                "Do you speak …?"
+              ],
+              [
+                "sinä {opiskele|t}",
+                "{Opiskele|t}{?ko} sinä …?",
+                "Do you study …?"
+              ],
+              [
+                "hän {puhu|u}",
+                "{Puhu|u}{?ko} hän …?",
+                "Does he / she speak …?"
+              ],
+              [
+                "te {asu|tte}",
+                "{Asu|tte}{?ko} te …?",
+                "Do you (many) live …?"
+              ],
+              [
+                "sinä {ymmärrä|t}",
+                "{Ymmärrä|t}{?kö} sinä?",
+                "Do you understand?"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Sinä {puhu|t} suomea. → {Puhu|t}{?ko} sinä suomea?",
+              "en": "You speak Finnish. → Do you speak Finnish?"
+            },
+            {
+              "fi": "{Opiskele|e}{?ko} Sara suomea? – Opiskelee.",
+              "en": "Does Sara study Finnish? – Yes, she does."
+            },
+            {
+              "fi": "{Asu|t}{?ko} sinä Helsingissä? – {!En} asu.",
+              "en": "Do you live in Helsinki? – No, I don’t."
+            }
+          ]
+        },
+        {
+          "id": "k2-l6-b11",
+          "type": "table",
+          "title": "Question words compared",
+          "headers": [
+            "Question word",
+            "English",
+            "Example",
+            "Answer"
+          ],
+          "rows": [
+            [
+              "Kuka?",
+              "who?",
+              "Kuka hän on?",
+              "Hän on Laura."
+            ],
+            [
+              "Mikä?",
+              "what? which?",
+              "Mikä sinun nimesi on?",
+              "Minun nimeni on Rahim."
+            ],
+            [
+              "Missä?",
+              "where?",
+              "Missä sinä asut?",
+              "Kokkolassa."
+            ],
+            [
+              "Mistä?",
+              "from where?",
+              "Mistä sinä olet kotoisin?",
+              "Bangladeshista."
+            ],
+            [
+              "Mitä?",
+              "what? (with verbs)",
+              "Mitä sinä opiskelet?",
+              "Tietotekniikkaa."
+            ]
+          ],
+          "fiColumns": [
+            0,
+            2,
+            3
+          ],
+          "enColumns": [
+            1
+          ],
+          "helpIds": [
+            "h-k2-l6-question-words"
+          ]
+        },
+        {
+          "id": "k2-l6-b12",
+          "type": "callout",
+          "variant": "spoken",
+          "title": "Spoken questions (for listening)",
+          "text": "In everyday speech, *-tko sinä* often becomes *-tsä* (puhu-t-ko sinä → puhu-tsä): *Puhutsä suomee?* = Puhutko sinä suomea? *Asutsä täällä?* = Asutko sinä täällä? Common in everyday speech; varies by region."
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p4",
+      "revision": 2,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b13",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l6-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-1"
+        },
+        {
+          "id": "k2-l6-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-2"
+        },
+        {
+          "id": "k2-l6-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-3"
+        },
+        {
+          "id": "k2-l6-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-4"
+        },
+        {
+          "id": "k2-l6-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-5"
+        },
+        {
+          "id": "k2-l6-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-6"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-7"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-8"
+        },
+        {
+          "id": "k2-l6-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-9"
+        },
+        {
+          "id": "k2-l6-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-10"
+        },
+        {
+          "id": "k2-l6-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-11"
+        },
+        {
+          "id": "k2-l6-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-12"
+        },
+        {
+          "id": "k2-l6-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-13"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-14"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-15"
+        },
+        {
+          "id": "k2-l6-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-16"
+        },
+        {
+          "id": "k2-l6-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-17"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b31",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k2-l6-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-18"
+        },
+        {
+          "id": "k2-l6-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-19"
+        },
+        {
+          "id": "k2-l6-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-20"
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p8",
+      "revision": 1,
+      "width": 768,
+      "height": 1000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l6-b35",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l6-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-21"
+        },
+        {
+          "id": "k2-l6-b37",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l6-22"
+        },
+        {
+          "id": "k2-l6-b38",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{Asu|t}{?ko}? {Puhu|t}{?ko}? {Opiskele|t}{?ko}? – verb first + -ko",
+            "Answer: *Asun.* / {!En} asu.",
+            "Kuka? Mikä? Missä? Mistä? Mitä? – no -ko with a question word"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-mita-kielta",
+      "fi": "Mitä kieltä?",
+      "en": "What language? / Which language?",
+      "pos": "phrase",
+      "chunk": true,
+      "example": {
+        "fi": "Mitä kieltä sinä puhut?",
+        "en": "What language do you speak?"
+      },
+      "note": "kieli = language. Learn Mitä kieltä? as one piece.",
+      "lessonId": "k2-l6"
+    },
+    {
+      "id": "v-k2-asutko",
+      "fi": "Asutko …?",
+      "en": "Do you live …?",
+      "pos": "phrase",
+      "syllables": "a-sut-ko",
+      "example": {
+        "fi": "Asutko sinä Kokkolassa?",
+        "en": "Do you live in Kokkola?"
+      },
+      "spoken": "Asutsä …?",
+      "lessonId": "k2-l6"
+    },
+    {
+      "id": "v-k2-puhutko",
+      "fi": "Puhutko …?",
+      "en": "Do you speak …?",
+      "pos": "phrase",
+      "syllables": "pu-hut-ko",
+      "example": {
+        "fi": "Puhutko suomea?",
+        "en": "Do you speak Finnish?"
+      },
+      "spoken": "Puhutsä …?",
+      "lessonId": "k2-l6"
+    },
+    {
+      "id": "v-k2-opiskeletko",
+      "fi": "Opiskeletko …?",
+      "en": "Do you study …?",
+      "pos": "phrase",
+      "syllables": "o-pis-ke-let-ko",
+      "example": {
+        "fi": "Opiskeletko sinä yliopistossa?",
+        "en": "Do you study at the university?"
+      },
+      "lessonId": "k2-l6"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l6-1",
+      "lessonId": "k2-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Worked example: make a question from asut.",
+      "hints": [
+        "asut + ko, verb first"
+      ],
+      "explanation": "Step 1: the you-form is asut. Step 2: a, u → -ko. Step 3: Asutko, at the start of the question.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "asut",
+      "cue": "make a question",
+      "sentence": "___ sinä Kokkolassa?",
+      "acceptedAnswers": [
+        "Asutko"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-2",
+      "lessonId": "k2-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Make a question from puhut.",
+      "hints": [
+        "Add -ko to the verb.",
+        "puhut + ko"
+      ],
+      "explanation": "puhut + ko = Puhutko.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "puhut",
+      "cue": "make a question",
+      "sentence": "___ sinä suomea?",
+      "acceptedAnswers": [
+        "Puhutko"
+      ],
+      "mistakes": [
+        {
+          "match": "Puhutkö",
+          "feedback": "puhut has u: use -ko, not -kö. Puhutko."
+        },
+        {
+          "match": "Puhunko",
+          "feedback": "Use the you-form puhut: Puhutko."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-3",
+      "lessonId": "k2-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Make a question from opiskelet. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "opiskelet has o → -ko",
+        "opiskelet + ko"
+      ],
+      "explanation": "opiskelet + ko = Opiskeletko.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskelet",
+      "cue": "make a question",
+      "sentence": "___ sinä tietotekniikkaa?",
+      "acceptedAnswers": [
+        "Opiskeletko"
+      ],
+      "mistakes": [
+        {
+          "match": "Opiskeletkö",
+          "feedback": "opiskelet has o: use -ko. Opiskeletko."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-4",
+      "lessonId": "k2-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Make a question about Laura (hän).",
+      "hints": [],
+      "explanation": "hän → asuu; asuu + ko = Asuuko.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "base": "asuu",
+      "cue": "make a question",
+      "sentence": "___ Laura Helsingissä?",
+      "acceptedAnswers": [
+        "Asuuko"
+      ],
+      "mistakes": [
+        {
+          "match": "Asutko",
+          "feedback": "Asutko asks “you”. Laura is hän: Asuuko."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-5",
+      "lessonId": "k2-l6",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Make a question for te.",
+      "hints": [],
+      "explanation": "te → puhutte; puhutte + ko = Puhutteko.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "puhutte",
+      "cue": "make a question",
+      "sentence": "___ te ruotsia?",
+      "acceptedAnswers": [
+        "Puhutteko"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-6",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Choose the question word.",
+      "hints": [],
+      "explanation": "The answer Kokkolassa (in Kokkola) answers Missä? (where).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "___ sinä asut? – Kokkolassa.",
+      "options": [
+        "Missä",
+        "Mistä",
+        "Kuka"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l6-7",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Choose the question word.",
+      "hints": [],
+      "explanation": "Bangladeshista (from Bangladesh) answers Mistä? (from where).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "___ sinä olet kotoisin? – Bangladeshista.",
+      "options": [
+        "Missä",
+        "Mistä",
+        "Mikä"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-l6-8",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Choose the question word.",
+      "hints": [],
+      "explanation": "A name answers Kuka? (who).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "___ hän on? – Hän on Laura.",
+      "options": [
+        "Kuka",
+        "Missä",
+        "Mistä"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l6-9",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-vowel-harmony",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Which question is correct?",
+      "hints": [],
+      "explanation": "ymmärrät has y and ä and no a, o or u → -kö: Ymmärrätkö?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Choose the correct spelling.",
+      "options": [
+        "Ymmärrätkö suomea?",
+        "Ymmärrätko suomea?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l6-10",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Choose the best answer.",
+      "hints": [],
+      "explanation": "Answer yes by repeating the verb: Asun.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Asutko sinä Kokkolassa? (You want to say yes.)",
+      "options": [
+        "Asun.",
+        "Olen.",
+        "Asutko."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l6-11",
+      "lessonId": "k2-l6",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Put the words in order to make the question.",
+      "hints": [
+        "The -ko verb goes first."
+      ],
+      "explanation": "Puhutko + sinä + englantia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Puhutko",
+        "sinä",
+        "englantia"
+      ],
+      "translation": "Do you speak English?",
+      "acceptedAnswers": [
+        "Puhutko sinä englantia?"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-12",
+      "lessonId": "k2-l6",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Put the words in order to make the question.",
+      "hints": [
+        "Question words first."
+      ],
+      "explanation": "Mitä kieltä + sinä + puhut.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Mitä",
+        "kieltä",
+        "sinä",
+        "puhut"
+      ],
+      "translation": "What language do you speak?",
+      "acceptedAnswers": [
+        "Mitä kieltä sinä puhut?"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-13",
+      "lessonId": "k2-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Asutko sinä Helsingissä? (sinä can be left out; Asutteko te …? is plural or polite.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "Do you live in Helsinki?",
+      "acceptedAnswers": [
+        "Asutko sinä Helsingissä?",
+        "Asutko Helsingissä?",
+        "Asutteko te Helsingissä?",
+        "Asutteko Helsingissä?"
+      ],
+      "mistakes": [
+        {
+          "match": "Sinä asutko Helsingissä?",
+          "feedback": "Put the -ko verb first: Asutko sinä Helsingissä?"
+        },
+        {
+          "match": "Asut sinä Helsingissä?",
+          "feedback": "Add -ko to the verb: Asutko sinä Helsingissä?"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-14",
+      "lessonId": "k2-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Sara = hän → opiskelee + ko = Opiskeleeko.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "Does Sara study Finnish?",
+      "acceptedAnswers": [
+        "Opiskeleeko Sara suomea?"
+      ],
+      "mistakes": [
+        {
+          "match": "Opiskeletko Sara suomea?",
+          "feedback": "Opiskeletko is for sinä. Sara is hän: Opiskeleeko Sara suomea?"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-15",
+      "lessonId": "k2-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "Puhutko = do you speak.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Puhutko bengalia?",
+      "acceptedAnswers": [
+        "Do you speak Bengali?",
+        "Do you speak Bangla?",
+        "Can you speak Bengali?",
+        "Can you speak Bangla?"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-16",
+      "lessonId": "k2-l6",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Listen to the spoken question. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "Puhutsä suomee? = Puhutko sinä suomea? (spoken).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Puhutsä suomee?",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Puhutko sinä suomea?",
+        "Puhuuko hän suomea?",
+        "Puhutteko te suomea?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l6-17",
+      "lessonId": "k2-l6",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-verb-question",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Write four interview questions for a new classmate with your Pencil: where from, where they live, a language, and what they study (use -ko).",
+      "hints": [],
+      "explanation": "Two with a question word, two with -ko.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Mistä sinä olet kotoisin?\nMissä sinä asut?\nPuhutko suomea?\nOpiskeletko tietotekniikkaa?",
+      "rubric": [
+        "I used Mistä and Missä correctly.",
+        "My -ko questions start with the verb.",
+        "I wrote a question mark at the end."
+      ],
+      "height": 260
+    },
+    {
+      "id": "ex-k2-l6-18",
+      "lessonId": "k2-l6",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Listen to the interview. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "En asu (Helsinki: no) — Asun Kokkolassa — Puhun vähän — Opiskelen (yes).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Asutko sinä Helsingissä?",
+          "en": "Do you live in Helsinki?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "En asu. Asun Kokkolassa.",
+          "en": "No, I don’t. I live in Kokkola.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Puhutko suomea?",
+          "en": "Do you speak Finnish?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Puhun vähän.",
+          "en": "A little.",
+          "speaker": "Rahim"
+        },
+        {
+          "fi": "Opiskeletko tietotekniikkaa?",
+          "en": "Do you study IT?",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Opiskelen.",
+          "en": "Yes, I do.",
+          "speaker": "Rahim"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does Rahim live in Helsinki?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Where does he live?",
+          "options": [
+            "In Helsinki",
+            "In Kokkola",
+            "In Dhaka"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "How much Finnish does he speak?",
+          "options": [
+            "A little",
+            "Well",
+            "None"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Does he study IT?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l6-19",
+      "lessonId": "k2-l6",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Listen. Then answer out loud with the verb (yes) or en + verb (no).",
+      "hints": [],
+      "explanation": "Asun. / En asu.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Asutko sinä Suomessa?",
+      "questionEn": "Do you live in Finland?",
+      "modelAnswers": [
+        "Asun. Asun Kokkolassa.",
+        "Asun. Asun Helsingissä.",
+        "En asu."
+      ],
+      "rubric": [
+        "I answered with the verb (Asun / En asu).",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l6-20",
+      "lessonId": "k2-l6",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Now you ask. Ask Laura out loud if she speaks English.",
+      "hints": [],
+      "explanation": "Puhutko (sinä) englantia? Polite: Puhutteko (te) englantia?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Puhutko …?",
+      "questionEn": "Ask Laura: does she speak English? Start with Puhutko.",
+      "modelAnswers": [
+        "Puhutko englantia?",
+        "Puhutko sinä englantia?",
+        "Puhutteko englantia?",
+        "Puhutteko te englantia?"
+      ],
+      "rubric": [
+        "I started with the -ko verb.",
+        "I said englantia with -a.",
+        "My voice sounded like a question."
+      ]
+    },
+    {
+      "id": "ex-k2-l6-21",
+      "lessonId": "k2-l6",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Check: write the question in Finnish.",
+      "hints": [],
+      "explanation": "Opiskeletko (sinä) yliopistossa?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "Do you study at the university?",
+      "acceptedAnswers": [
+        "Opiskeletko sinä yliopistossa?",
+        "Opiskeletko yliopistossa?",
+        "Opiskeletteko te yliopistossa?",
+        "Opiskeletteko yliopistossa?"
+      ]
+    },
+    {
+      "id": "ex-k2-l6-22",
+      "lessonId": "k2-l6",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l5",
+        "k1-l5"
+      ],
+      "prompt": "Check: listen and write the question.",
+      "hints": [],
+      "explanation": "Asutko sinä Kokkolassa?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Asutko sinä Kokkolassa?",
+      "acceptedAnswers": [
+        "Asutko sinä Kokkolassa?"
+      ],
+      "translation": "Do you live in Kokkola?"
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l6-ko-verbs",
+      "lessonId": "k2-l6",
+      "title": "Asutko? Puhutko? Opiskeletko?",
+      "conceptIds": [
+        "c-verb-question",
+        "c-vowel-harmony"
+      ],
+      "meaning": "*Asutko?* = Do you live? *Puhutko?* = Do you speak? *Opiskeletko?* = Do you study?",
+      "why": "You know *Oletko?* from K1. It works for every verb: take the form for the person (asut, puhut, opiskelet), add -ko, and put the verb first. There is no “do” word in Finnish.",
+      "wordByWord": [
+        {
+          "fi": "Asutko",
+          "en": "do you live",
+          "note": "asu + t + ko"
+        },
+        {
+          "fi": "Puhutko",
+          "en": "do you speak",
+          "note": "puhu + t + ko"
+        },
+        {
+          "fi": "Opiskeletko",
+          "en": "do you study",
+          "note": "opiskele + t + ko"
+        }
+      ],
+      "simpler": [
+        "Statement → question: Sinä puhut. → Puhutko sinä? Move the verb to the front and add -ko.",
+        "The -ko is like a spoken question mark glued to the verb.",
+        "Same as K1: olet → Oletko. Now: asut → Asutko, puhut → Puhutko."
+      ],
+      "examples": [
+        {
+          "fi": "{Asu|t}{?ko} sinä Kokkolassa?",
+          "en": "Do you live in Kokkola?"
+        },
+        {
+          "fi": "{Puhu|u}{?ko} Laura ruotsia?",
+          "en": "Does Laura speak Swedish?"
+        },
+        {
+          "fi": "{Opiskele|tte}{?ko} te suomea?",
+          "en": "Do you (many) study Finnish?"
+        }
+      ],
+      "compare": "*Sinä asut Kokkolassa.* (statement) vs *Asutko sinä Kokkolassa?* (question).",
+      "practice": {
+        "question": "Make a question: sinä opiskelet suomea.",
+        "answer": "Opiskeletko sinä suomea?"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l6-answers",
+      "lessonId": "k2-l6",
+      "title": "Answering: Asun. / En asu.",
+      "conceptIds": [
+        "c-verb-question",
+        "c-verb-negative"
+      ],
+      "meaning": "To answer yes, repeat the verb: *Asutko Kokkolassa? – Asun.* To answer no: *En asu.*",
+      "why": "Finnish often says “yes” by repeating the verb with the right ending. *Kyllä* is also possible, but the verb answer is very common.",
+      "wordByWord": [
+        {
+          "fi": "Asun",
+          "en": "yes, I do (I live)"
+        },
+        {
+          "fi": "En asu",
+          "en": "no, I don’t (I don’t live)"
+        }
+      ],
+      "simpler": [
+        "Echo the verb: Puhutko? – Puhun. Opiskeletko? – Opiskelen.",
+        "Yes = verb with -n. No = en + stem."
+      ],
+      "examples": [
+        {
+          "fi": "Puhutko suomea? – Puhun. / En puhu.",
+          "en": "Do you speak Finnish? – Yes, I do. / No, I don’t."
+        },
+        {
+          "fi": "Opiskeletko tietotekniikkaa? – Opiskelen.",
+          "en": "Do you study IT? – Yes, I do."
+        }
+      ],
+      "compare": "K1: *Oletko opiskelija? – Olen.* K2: *Asutko Kokkolassa? – Asun.* Same idea.",
+      "practice": {
+        "question": "Answer yes: Puhutko englantia?",
+        "answer": "Puhun."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l6-question-words",
+      "lessonId": "k2-l6",
+      "title": "Kuka? Mikä? Missä? Mistä? Mitä?",
+      "conceptIds": [
+        "c-question-words"
+      ],
+      "meaning": "*Kuka?* = who? *Mikä?* = what? (which thing) *Missä?* = where? *Mistä?* = from where? *Mitä?* = what? (with verbs like puhua, opiskella)",
+      "why": "Questions with a question word do not need -ko: the question word already makes it a question. *Missä sinä asut?* (not *Missäko*).",
+      "wordByWord": [
+        {
+          "fi": "Kuka",
+          "en": "who"
+        },
+        {
+          "fi": "Mikä",
+          "en": "what, which"
+        },
+        {
+          "fi": "Missä",
+          "en": "where (in)"
+        },
+        {
+          "fi": "Mistä",
+          "en": "from where"
+        },
+        {
+          "fi": "Mitä",
+          "en": "what (with verbs)"
+        }
+      ],
+      "simpler": [
+        "Question word first, then the normal sentence: Missä + sinä asut?",
+        "Either a question word OR -ko. Not both."
+      ],
+      "examples": [
+        {
+          "fi": "Kuka hän on? – Hän on Laura.",
+          "en": "Who is she? – She is Laura."
+        },
+        {
+          "fi": "Mitä kieltä sinä puhut? – Puhun bengalia.",
+          "en": "What language do you speak? – I speak Bengali."
+        }
+      ],
+      "compare": "*Missä sinä asut?* (question word, no -ko) vs *Asutko sinä Kokkolassa?* (no question word, -ko).",
+      "practice": {
+        "question": "Which word? ___ sinä olet kotoisin? – Intiasta.",
+        "answer": "Mistä"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Ask four interview questions out loud: Mistä …? Missä …? Puhutko …? Opiskeletko …? Then answer them."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

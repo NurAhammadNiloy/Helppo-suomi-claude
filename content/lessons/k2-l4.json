@@ -1,0 +1,1401 @@
+{
+  "id": "k2-l4",
+  "unitId": "k2",
+  "order": 4,
+  "titleFi": "Opiskelen suomea",
+  "titleEn": "I study Finnish",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l3",
+    "k0-l5"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-studies",
+      "canDo": "I can say what and where I and others study, using all forms of opiskella.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "Subject chunk: tietotekniikkaa (tietotekniikka = information technology, fi.wiktionary; partitive -kkaa like tekniikka → tekniikkaa).",
+    "opiskella and opiskelen are review from k0-l5 (not re-listed). The new item is the full table with stem opiskele-, and the opiskelija/opiskelee contrast.",
+    "kiva and yhdessä appear only in the dialogue (glossed)."
+  ],
+  "pages": [
+    {
+      "id": "k2-l4-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b1",
+          "type": "heading",
+          "text": "Opiskelen suomea — I study Finnish",
+          "level": 1
+        },
+        {
+          "id": "k2-l4-b2",
+          "type": "goals",
+          "items": [
+            "Say what and where you study.",
+            "Use all six forms of opiskella, and keep opiskelija (student) apart from opiskelee (studies)."
+          ]
+        },
+        {
+          "id": "k2-l4-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Puhun vähän suomea.",
+              "en": "I speak a little Finnish."
+            },
+            {
+              "fi": "Laura puhuu suomea hyvin.",
+              "en": "Laura speaks Finnish well."
+            },
+            {
+              "fi": "Minä olen opiskelija.",
+              "en": "I am a student."
+            }
+          ]
+        },
+        {
+          "id": "k2-l4-b4",
+          "type": "dialogue",
+          "title": "What do you study?",
+          "situation": "Jussi meets Rahim outside their building. Rahim has a laptop bag.",
+          "illustrationId": "il-k2-laptop",
+          "helpIds": [
+            "h-k2-l4-mita",
+            "h-k2-l4-opiskella",
+            "h-k2-l4-noun-verb"
+          ],
+          "lines": [
+            {
+              "speaker": "Jussi",
+              "fi": "Rahim, mitä sinä opiskelet?",
+              "en": "Rahim, what do you study?",
+              "spoken": "Rahim, mitä sä opiskelet?",
+              "gloss": [
+                {
+                  "fi": "mitä",
+                  "en": "what"
+                },
+                {
+                  "fi": "opiskelet",
+                  "en": "you study"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Opiskelen tietotekniikkaa yliopistossa.",
+              "en": "I study information technology at the university.",
+              "gloss": [
+                {
+                  "fi": "Opiskelen",
+                  "en": "I study"
+                },
+                {
+                  "fi": "tietotekniikkaa",
+                  "en": "information technology"
+                },
+                {
+                  "fi": "yliopistossa",
+                  "en": "at the university"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Ja opiskelen suomea. Kurssi on kiva.",
+              "en": "And I study Finnish. The course is nice.",
+              "gloss": [
+                {
+                  "fi": "Kurssi",
+                  "en": "course"
+                },
+                {
+                  "fi": "kiva",
+                  "en": "nice"
+                }
+              ]
+            },
+            {
+              "speaker": "Jussi",
+              "fi": "Sara on opiskelija. Mitä hän opiskelee?",
+              "en": "Sara is a student. What does she study?",
+              "gloss": [
+                {
+                  "fi": "opiskelija",
+                  "en": "student"
+                },
+                {
+                  "fi": "opiskelee",
+                  "en": "studies"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Hän opiskelee suomea. Me opiskelemme yhdessä.",
+              "en": "She studies Finnish. We study together.",
+              "gloss": [
+                {
+                  "fi": "opiskelemme",
+                  "en": "we study"
+                },
+                {
+                  "fi": "yhdessä",
+                  "en": "together"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "k2-l4-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l4-b6",
+          "type": "vocab",
+          "title": "Studying (5)",
+          "vocabIds": [
+            "v-k2-mita",
+            "v-k2-opiskelee",
+            "v-k2-yliopisto",
+            "v-k2-kurssi",
+            "v-k2-tietotekniikkaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b7",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l4-opiskella"
+          ],
+          "sentence": {
+            "fi": "{Opiskele|n} tietotekniikkaa yliopistossa.",
+            "en": "I study IT at the university."
+          },
+          "parts": [
+            {
+              "fi": "{Opiskele|n}",
+              "en": "I study",
+              "role": "verb: opiskele + -n"
+            },
+            {
+              "fi": "tietotekniikkaa",
+              "en": "information technology",
+              "role": "subject (form after opiskelen)"
+            },
+            {
+              "fi": "yliopistossa",
+              "en": "at the university",
+              "role": "place word"
+            }
+          ],
+          "explanation": "Three Finnish words, six English words. Word order is like English: verb – what – where."
+        },
+        {
+          "id": "k2-l4-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l4-noun-verb"
+          ],
+          "sentence": {
+            "fi": "Sara on opiskelija. Hän {opiskele|e} suomea.",
+            "en": "Sara is a student. She studies Finnish."
+          },
+          "parts": [
+            {
+              "fi": "on opiskelija",
+              "en": "is a student",
+              "role": "olla + noun (what she is)"
+            },
+            {
+              "fi": "{opiskele|e}",
+              "en": "studies",
+              "role": "verb (what she does)"
+            },
+            {
+              "fi": "suomea",
+              "en": "Finnish",
+              "role": "language"
+            }
+          ],
+          "explanation": "One sentence with the noun, one with the verb. Both are correct and both are useful."
+        },
+        {
+          "id": "k2-l4-b9",
+          "type": "rule",
+          "title": "The verb opiskella (to study)",
+          "helpIds": [
+            "h-k2-l4-opiskella",
+            "h-k2-l4-noun-verb"
+          ],
+          "conceptIds": [
+            "c-opiskella",
+            "c-stem-ending",
+            "c-noun-verb"
+          ],
+          "explanation": "The dictionary form is *opiskella*, but the stem is *opiskele-*. Add the endings you know from *asua* and *puhua*. For *hän* the last vowel doubles: {opiskele|e}. Do not mix it up with the noun *opiskelija* (a student).",
+          "table": {
+            "headers": [
+              "Person",
+              "opiskella",
+              "English"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{opiskele|n}",
+                "I study"
+              ],
+              [
+                "sinä",
+                "{opiskele|t}",
+                "you study"
+              ],
+              [
+                "hän",
+                "{opiskele|e}",
+                "he / she studies"
+              ],
+              [
+                "me",
+                "{opiskele|mme}",
+                "we study"
+              ],
+              [
+                "te",
+                "{opiskele|tte}",
+                "you study (many / polite)"
+              ],
+              [
+                "he",
+                "{opiskele|vat}",
+                "they study"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {opiskele|n} suomea.",
+              "en": "I study Finnish."
+            },
+            {
+              "fi": "Rahim {opiskele|e} yliopistossa.",
+              "en": "Rahim studies at the university."
+            },
+            {
+              "fi": "Me {opiskele|mme} yhdessä.",
+              "en": "We study together."
+            },
+            {
+              "fi": "Rahim on opiskelija.",
+              "en": "Rahim is a student."
+            }
+          ]
+        },
+        {
+          "id": "k2-l4-b10",
+          "type": "callout",
+          "variant": "warning",
+          "title": "Noun or verb?",
+          "text": "Correct: *Minä olen opiskelija.* / *Minä opiskelen.* Wrong: *Minä olen opiskelen.* / *Minä opiskelija suomea.*",
+          "helpIds": [
+            "h-k2-l4-noun-verb"
+          ]
+        },
+        {
+          "id": "k2-l4-b11",
+          "type": "example",
+          "title": "Spoken forms (for listening; common in everyday speech, varies by region)",
+          "items": [
+            {
+              "fi": "minä opiskelen",
+              "en": "I study",
+              "spoken": "mä opiskelen"
+            },
+            {
+              "fi": "hän opiskelee",
+              "en": "he / she studies",
+              "spoken": "se opiskelee"
+            },
+            {
+              "fi": "me opiskelemme",
+              "en": "we study",
+              "spoken": "me opiskellaan"
+            },
+            {
+              "fi": "he opiskelevat",
+              "en": "they study",
+              "spoken": "ne opiskelee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p3",
+      "revision": 2,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l4-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-1"
+        },
+        {
+          "id": "k2-l4-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-2"
+        },
+        {
+          "id": "k2-l4-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-3"
+        },
+        {
+          "id": "k2-l4-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-4"
+        },
+        {
+          "id": "k2-l4-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-5"
+        },
+        {
+          "id": "k2-l4-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-6"
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-7"
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-8"
+        },
+        {
+          "id": "k2-l4-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-9"
+        },
+        {
+          "id": "k2-l4-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-10"
+        },
+        {
+          "id": "k2-l4-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-11"
+        },
+        {
+          "id": "k2-l4-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-12"
+        },
+        {
+          "id": "k2-l4-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-13"
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-14"
+        },
+        {
+          "id": "k2-l4-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-15"
+        },
+        {
+          "id": "k2-l4-b28",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k2-l4-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-16"
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-17"
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p6",
+      "revision": 1,
+      "width": 768,
+      "height": 1000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l4-b31",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l4-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-18"
+        },
+        {
+          "id": "k2-l4-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l4-19"
+        },
+        {
+          "id": "k2-l4-b34",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{opiskele|n} · {opiskele|t} · {opiskele|e} · {opiskele|mme} · {opiskele|tte} · {opiskele|vat}",
+            "*opiskelija* = a student (noun) · *opiskelee* = studies (verb)",
+            "Mitä sinä opiskelet? – Opiskelen tietotekniikkaa yliopistossa."
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-mita",
+      "fi": "Mitä?",
+      "en": "What? (with verbs like opiskella)",
+      "pos": "question-word",
+      "syllables": "mi-tä",
+      "example": {
+        "fi": "Mitä sinä opiskelet?",
+        "en": "What do you study?"
+      },
+      "lessonId": "k2-l4"
+    },
+    {
+      "id": "v-k2-opiskelee",
+      "fi": "opiskelee",
+      "en": "he / she studies",
+      "pos": "verb",
+      "syllables": "o-pis-ke-lee",
+      "example": {
+        "fi": "Sara opiskelee suomea.",
+        "en": "Sara studies Finnish."
+      },
+      "spoken": "se opiskelee",
+      "note": "Verb (V). Compare the noun opiskelija = student.",
+      "lessonId": "k2-l4"
+    },
+    {
+      "id": "v-k2-yliopisto",
+      "fi": "yliopisto",
+      "en": "university",
+      "pos": "noun",
+      "syllables": "y-li-o-pis-to",
+      "illustrationId": "il-k1-university",
+      "example": {
+        "fi": "Yliopisto on Kokkolassa.",
+        "en": "The university is in Kokkola."
+      },
+      "note": "yliopisto = university; yliopistossa = at the university (K1).",
+      "lessonId": "k2-l4"
+    },
+    {
+      "id": "v-k2-kurssi",
+      "fi": "kurssi",
+      "en": "course (a class you take)",
+      "pos": "noun",
+      "syllables": "kurs-si",
+      "illustrationId": "il-k1-classroom",
+      "example": {
+        "fi": "Kurssi on kiva.",
+        "en": "The course is nice."
+      },
+      "lessonId": "k2-l4"
+    },
+    {
+      "id": "v-k2-tietotekniikkaa",
+      "fi": "tietotekniikkaa",
+      "en": "information technology, IT (after opiskella)",
+      "pos": "phrase",
+      "syllables": "tie-to-tek-niik-kaa",
+      "illustrationId": "il-k2-laptop",
+      "chunk": true,
+      "example": {
+        "fi": "Rahim opiskelee tietotekniikkaa.",
+        "en": "Rahim studies IT."
+      },
+      "note": "tietotekniikka = IT. After opiskelen add -a, like suomea. Learn it as one piece.",
+      "lessonId": "k2-l4"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l4-1",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Worked example: the verb opiskella for minä.",
+      "hints": [
+        "stem opiskele- + -n"
+      ],
+      "explanation": "Step 1: the stem is opiskele- (not opiskell-). Step 2: minä → -n. Step 3: opiskelen.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "minä",
+      "sentence": "Minä ___ suomea.",
+      "acceptedAnswers": [
+        "opiskelen"
+      ]
+    },
+    {
+      "id": "ex-k2-l4-2",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write opiskella for hän (Sara).",
+      "hints": [
+        "hän: double the last vowel.",
+        "opiskele + e"
+      ],
+      "explanation": "hän → opiskele + e = opiskelee.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "hän (Sara)",
+      "sentence": "Sara ___ suomea.",
+      "acceptedAnswers": [
+        "opiskelee"
+      ],
+      "mistakes": [
+        {
+          "match": "opiskele",
+          "feedback": "opiskele is only the stem. For hän double the e: opiskelee."
+        },
+        {
+          "match": "opiskelija",
+          "feedback": "opiskelija is a person (student). Here you need the verb: opiskelee."
+        },
+        {
+          "match": "opiskelen",
+          "feedback": "opiskelen is for minä. Sara is hän: opiskelee."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-3",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the whole verb for sinä. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "sinä → -t",
+        "opiskele + t"
+      ],
+      "explanation": "sinä → -t: opiskelet.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "sinä",
+      "sentence": "Sinä ___ tietotekniikkaa.",
+      "acceptedAnswers": [
+        "opiskelet"
+      ]
+    },
+    {
+      "id": "ex-k2-l4-4",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "me → -mme: opiskelemme.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "me",
+      "sentence": "Me ___ yliopistossa.",
+      "acceptedAnswers": [
+        "opiskelemme"
+      ],
+      "mistakes": [
+        {
+          "match": "opiskelleme",
+          "feedback": "Use the stem opiskele- (one l) and double m: opiskelemme."
+        },
+        {
+          "match": "opiskellaan",
+          "feedback": "opiskellaan is spoken Finnish. For writing: opiskelemme."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-5",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "te → -tte: opiskelette.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "te",
+      "sentence": "Te ___ suomea.",
+      "acceptedAnswers": [
+        "opiskelette"
+      ]
+    },
+    {
+      "id": "ex-k2-l4-6",
+      "lessonId": "k2-l4",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "he → -vat: opiskelevat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "base": "opiskella",
+      "cue": "he",
+      "sentence": "He ___ tietotekniikkaa.",
+      "acceptedAnswers": [
+        "opiskelevat"
+      ],
+      "mistakes": [
+        {
+          "match": "opiskelee",
+          "feedback": "opiskelee is for one person. he (they): opiskelevat."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-7",
+      "lessonId": "k2-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Noun or verb? Choose the word that fits.",
+      "hints": [],
+      "explanation": "After on we need a noun: Rahim on opiskelija.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Rahim on ___ .",
+      "options": [
+        "opiskelija",
+        "opiskelen",
+        "opiskelee"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l4-8",
+      "lessonId": "k2-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-noun-verb",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Noun or verb? Choose the word that fits.",
+      "hints": [],
+      "explanation": "Rahim = hän. The verb for hän: opiskelee.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Rahim ___ tietotekniikkaa.",
+      "options": [
+        "opiskelija",
+        "opiskelee",
+        "opiskelen"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-l4-9",
+      "lessonId": "k2-l4",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-vocab-k2-l4"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the word you learned for each picture.",
+      "hints": [
+        "A big building · a laptop with code"
+      ],
+      "explanation": "yliopisto = university · tietotekniikka(a) = information technology.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "items": [
+        {
+          "illustrationId": "il-k1-university",
+          "answer": "yliopisto",
+          "alsoAccept": [
+            "yliopistossa"
+          ]
+        },
+        {
+          "illustrationId": "il-k2-laptop",
+          "answer": "tietotekniikkaa",
+          "alsoAccept": [
+            "tietotekniikka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-10",
+      "lessonId": "k2-l4",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Verb + what + where."
+      ],
+      "explanation": "Opiskelen tietotekniikkaa yliopistossa. Other orders are possible.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Opiskelen",
+        "tietotekniikkaa",
+        "yliopistossa"
+      ],
+      "translation": "I study IT at the university.",
+      "acceptedAnswers": [
+        "Opiskelen tietotekniikkaa yliopistossa.",
+        "Opiskelen yliopistossa tietotekniikkaa.",
+        "Yliopistossa opiskelen tietotekniikkaa."
+      ]
+    },
+    {
+      "id": "ex-k2-l4-11",
+      "lessonId": "k2-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Mitä sinä opiskelet? You can leave out sinä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "What do you study?",
+      "acceptedAnswers": [
+        "Mitä sinä opiskelet?",
+        "Mitä opiskelet?",
+        "Mitä te opiskelette?",
+        "Mitä opiskelette?"
+      ],
+      "mistakes": [
+        {
+          "match": "Mikä sinä opiskelet?",
+          "feedback": "With opiskella use Mitä: Mitä sinä opiskelet?"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-12",
+      "lessonId": "k2-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "opiskelen + tietotekniikkaa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "I study information technology.",
+      "acceptedAnswers": [
+        "Minä opiskelen tietotekniikkaa.",
+        "Opiskelen tietotekniikkaa."
+      ],
+      "mistakes": [
+        {
+          "match": "Minä olen opiskelen tietotekniikkaa.",
+          "feedback": "Use only the verb: Minä opiskelen tietotekniikkaa. (No olen.)"
+        },
+        {
+          "match": "Minä opiskelija tietotekniikkaa.",
+          "feedback": "opiskelija is a person. “I study” is opiskelen: Minä opiskelen tietotekniikkaa."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-13",
+      "lessonId": "k2-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "opiskelee = studies / is studying.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Sara opiskelee suomea.",
+      "acceptedAnswers": [
+        "Sara studies Finnish.",
+        "Sara is studying Finnish.",
+        "Sara is learning Finnish.",
+        "Sara learns Finnish.",
+        "Sara's studying Finnish."
+      ]
+    },
+    {
+      "id": "ex-k2-l4-14",
+      "lessonId": "k2-l4",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "me opiskellaan = me opiskelemme (spoken).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me opiskellaan suomea.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Me opiskelemme suomea.",
+        "He opiskelevat suomea.",
+        "Te opiskelette suomea."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l4-15",
+      "lessonId": "k2-l4",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Write three sentences with your Pencil: what you study, where you study, and what Rahim studies.",
+      "hints": [],
+      "explanation": "Check: opiskelen for minä, opiskelee for Rahim.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä opiskelen tietotekniikkaa.\nOpiskelen yliopistossa.\nRahim opiskelee suomea.",
+      "rubric": [
+        "I used opiskelen with minä and opiskelee with Rahim.",
+        "I did not write olen + opiskelen together.",
+        "The school subject ends in -a (suomea, tietotekniikkaa)."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k2-l4-16",
+      "lessonId": "k2-l4",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Listen to Laura. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Laura on opettaja. Rahim opiskelee tietotekniikkaa. Sara on opiskelija.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei, olen Laura. Olen opettaja.",
+          "en": "Hi, I am Laura. I am a teacher.",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Rahim opiskelee tietotekniikkaa yliopistossa.",
+          "en": "Rahim studies IT at the university.",
+          "speaker": "Laura"
+        },
+        {
+          "fi": "Sara opiskelee suomea. Hän on opiskelija.",
+          "en": "Sara studies Finnish. She is a student.",
+          "speaker": "Laura"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Laura?",
+          "options": [
+            "A teacher",
+            "A student"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does Rahim study?",
+          "options": [
+            "Finnish",
+            "Information technology",
+            "Swedish"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Is Sara a student?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-17",
+      "lessonId": "k2-l4",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Listen. Then answer out loud about yourself.",
+      "hints": [],
+      "explanation": "Answer with Opiskelen + a subject (-a).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mitä sinä opiskelet?",
+      "questionEn": "What do you study?",
+      "modelAnswers": [
+        "Opiskelen suomea.",
+        "Minä opiskelen tietotekniikkaa.",
+        "Opiskelen tietotekniikkaa ja suomea."
+      ],
+      "rubric": [
+        "I used opiskelen.",
+        "I said a subject with -a.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l4-18",
+      "lessonId": "k2-l4",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "hän → opiskelee. Keep hän.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "She studies at the university.",
+      "acceptedAnswers": [
+        "Hän opiskelee yliopistossa."
+      ],
+      "mistakes": [
+        {
+          "match": "Hän on opiskelija yliopistossa.",
+          "feedback": "That says “she is a student at the university”. For “studies”, use the verb: Hän opiskelee yliopistossa."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l4-19",
+      "lessonId": "k2-l4",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l3",
+        "k0-l5"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Rahim opiskelee tietotekniikkaa. Double e, double kk, double i, double a.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Rahim opiskelee tietotekniikkaa.",
+      "acceptedAnswers": [
+        "Rahim opiskelee tietotekniikkaa."
+      ],
+      "translation": "Rahim studies information technology."
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l4-opiskella",
+      "lessonId": "k2-l4",
+      "title": "The verb opiskella (to study)",
+      "conceptIds": [
+        "c-opiskella",
+        "c-stem-ending"
+      ],
+      "meaning": "*opiskella* = to study. {opiskele|n} = I study, {opiskele|t} = you study, {opiskele|e} = he/she studies, {opiskele|mme} = we study, {opiskele|tte} = you (many) study, {opiskele|vat} = they study.",
+      "why": "The dictionary form *opiskella* looks different, but the stem is *opiskele-*. Put the same endings on it as on asu- and puhu-. For hän the last vowel doubles: opiskele → opiskelee.",
+      "wordByWord": [
+        {
+          "fi": "opiskelen",
+          "en": "I study",
+          "note": "opiskele + n"
+        },
+        {
+          "fi": "opiskelet",
+          "en": "you study",
+          "note": "opiskele + t"
+        },
+        {
+          "fi": "opiskelee",
+          "en": "he / she studies",
+          "note": "opiskele + e"
+        },
+        {
+          "fi": "opiskelemme",
+          "en": "we study",
+          "note": "opiskele + mme"
+        },
+        {
+          "fi": "opiskelette",
+          "en": "you (many) study",
+          "note": "opiskele + tte"
+        },
+        {
+          "fi": "opiskelevat",
+          "en": "they study",
+          "note": "opiskele + vat"
+        }
+      ],
+      "simpler": [
+        "Forget opiskella for a moment. Think *opiskele-* and add the endings you know: -n, -t, double vowel, -mme, -tte, -vat.",
+        "asun, puhun, opiskelen: three verbs, the same I-ending -n.",
+        "The dictionary form is the name of the verb. The stem is the part you actually use."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {opiskele|n} suomea.",
+          "en": "I study Finnish."
+        },
+        {
+          "fi": "Sara {opiskele|e} yliopistossa.",
+          "en": "Sara studies at the university."
+        },
+        {
+          "fi": "He {opiskele|vat} tietotekniikkaa.",
+          "en": "They study information technology."
+        }
+      ],
+      "compare": "*opiskelee* (he/she studies, verb) vs *opiskelija* (a student, noun). *Sara opiskelee. Sara on opiskelija.*",
+      "practice": {
+        "question": "Write opiskella for te.",
+        "answer": "opiskelette"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l4-noun-verb",
+      "lessonId": "k2-l4",
+      "title": "opiskelija or opiskelee?",
+      "conceptIds": [
+        "c-noun-verb",
+        "c-opiskella"
+      ],
+      "meaning": "*opiskelija* = a student (a person, noun). *opiskelee* = studies (an action, verb).",
+      "why": "They look alike, but they do different jobs. A noun comes after *on*: *Rahim on opiskelija.* A verb is the action itself: *Rahim opiskelee.* Never use both: not *Rahim on opiskelee*.",
+      "wordByWord": [
+        {
+          "fi": "opiskelija",
+          "en": "student",
+          "note": "what someone is"
+        },
+        {
+          "fi": "opiskelee",
+          "en": "studies",
+          "note": "what someone does"
+        }
+      ],
+      "simpler": [
+        "-ja at the end = a person who does it: opiskelija, opettaja.",
+        "Ask: is it a thing you ARE (opiskelija) or a thing you DO (opiskelen)?"
+      ],
+      "examples": [
+        {
+          "fi": "Rahim on opiskelija.",
+          "en": "Rahim is a student."
+        },
+        {
+          "fi": "Rahim opiskelee tietotekniikkaa.",
+          "en": "Rahim studies information technology."
+        }
+      ],
+      "compare": "*Minä olen opiskelija.* (I am a student.) vs *Minä opiskelen.* (I study.) — two correct sentences. *Minä olen opiskelen* is wrong.",
+      "practice": {
+        "question": "Fill in: Sara ___ suomea. (studies)",
+        "answer": "opiskelee"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l4-mita",
+      "lessonId": "k2-l4",
+      "title": "Mitä sinä opiskelet?",
+      "conceptIds": [
+        "c-question-words"
+      ],
+      "meaning": "*Mitä sinä opiskelet?* = What do you study? / What are you studying?",
+      "why": "*Mitä* = what. It is a form of *mikä* that is used with verbs like opiskella and puhua. For now, learn *Mitä opiskelet?* as one piece.",
+      "wordByWord": [
+        {
+          "fi": "Mitä",
+          "en": "what"
+        },
+        {
+          "fi": "sinä",
+          "en": "you"
+        },
+        {
+          "fi": "opiskelet",
+          "en": "study"
+        }
+      ],
+      "simpler": [
+        "Mitä + verb = what do you …? *Mitä opiskelet?* = What do you study? (You also know *Mitä kuuluu?* = How are you? from K1. There it is a fixed phrase.)",
+        "Answer with the verb + a subject: *Opiskelen tietotekniikkaa.*"
+      ],
+      "examples": [
+        {
+          "fi": "Mitä sinä opiskelet? – Opiskelen suomea.",
+          "en": "What do you study? – I study Finnish."
+        },
+        {
+          "fi": "Mitä Rahim opiskelee? – Tietotekniikkaa.",
+          "en": "What does Rahim study? – Information technology."
+        }
+      ],
+      "compare": "*Mitä?* (what) vs *Missä?* (where): *Mitä opiskelet?* – suomea. *Missä opiskelet?* – yliopistossa.",
+      "practice": {
+        "question": "Ask Sara what she studies.",
+        "answer": "Mitä sinä opiskelet?"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say the six forms of opiskella. Then say what and where you study."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

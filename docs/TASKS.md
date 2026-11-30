@@ -13,7 +13,7 @@ Development method: lead agent (A0) + specialist subagents with exclusive write 
 | T5 | A3 | Independent Finnish/pedagogy review of K0/K1 + grading fixtures | T4 | `docs/reviews/`, `tests/fixtures/` | Review: 33 defects (2 critical) → 31 fixed, R-028 deferred, R-030 partial; 111 grading fixtures pass; K0/K1 now ai-reviewed | done |
 | T6 | A0 | Integration: reader + ink + real content | T2,T3,T4 | integration files | Working vertical slice (PageHost→InkDocumentView, toolbar, notebook, print ink, update guard, SW injectManifest, 104 pages fit) | done |
 | T7 | A6 | Independent QA: e2e, ink, tutor, masking, persistence, iPad checklist | T6 | `tests/e2e/`, `docs/QA.md`, `docs/IPAD_TEST.md` | QA: 42 e2e (40 pass, 2 offline skips), QA-001/002/007 fixed | done |
-| T8 | A2/A3 | K2, K3 content + review | T5,T7 | `content/`, `docs/reviews/` | Reviewed units | NEXT |
+| T8 | A2/A3 | K2, K3 content + review | T5,T7 | `content/`, `docs/reviews/` | K2 done + reviewed (docs/reviews/K2-review.md); K3 NEXT | in progress |
 | T9 | A0 | Release candidate: lint/typecheck/test/build, README, status matrix | all | docs | README, docs/STATUS.md | done (pilot) |
 
 ## Notes

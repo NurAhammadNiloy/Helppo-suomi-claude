@@ -1,0 +1,1456 @@
+{
+  "id": "k2-l2",
+  "unitId": "k2",
+  "order": 2,
+  "titleFi": "Missä sinä asut?",
+  "titleEn": "Where do you live?",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l1"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-home",
+      "canDo": "I can ask and say where people live, using all forms of asua.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "City names in -ssa/-ssä are chunks (Kokkolassa, Helsingissä, Dhakassa). Helsinki → Helsingissä has a consonant change, so it is never built by rule here.",
+    "Rahim uses polite te (Missä te asutte?) to his teacher; this links to the k0 note that te is also polite for one person.",
+    "perheeni and iso appear only in the dialogue (glossed)."
+  ],
+  "pages": [
+    {
+      "id": "k2-l2-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1450,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b1",
+          "type": "heading",
+          "text": "Missä sinä asut? — Where do you live?",
+          "level": 1
+        },
+        {
+          "id": "k2-l2-b2",
+          "type": "goals",
+          "items": [
+            "Ask and say where people live.",
+            "Use all six forms of asua (to live)."
+          ]
+        },
+        {
+          "id": "k2-l2-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Mistä sinä olet kotoisin?",
+              "en": "Where are you from?"
+            },
+            {
+              "fi": "Olen kotoisin Bangladeshista.",
+              "en": "I am from Bangladesh."
+            },
+            {
+              "fi": "Laura on suomalainen.",
+              "en": "Laura is Finnish."
+            }
+          ]
+        },
+        {
+          "id": "k2-l2-b4",
+          "type": "dialogue",
+          "title": "After the online class",
+          "situation": "Laura teaches an online Finnish course. After class, she talks with Rahim on a video call.",
+          "illustrationId": "il-k2-video-call",
+          "helpIds": [
+            "h-k2-l2-asua",
+            "h-k2-l2-missa",
+            "h-k2-l2-cities"
+          ],
+          "lines": [
+            {
+              "speaker": "Laura",
+              "fi": "Missä sinä asut, Rahim?",
+              "en": "Where do you live, Rahim?",
+              "spoken": "Missä sä asut, Rahim?",
+              "gloss": [
+                {
+                  "fi": "Missä",
+                  "en": "where"
+                },
+                {
+                  "fi": "asut",
+                  "en": "you live"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Asun Kokkolassa. Missä te asutte?",
+              "en": "I live in Kokkola. Where do you live?",
+              "note": "Rahim says te to his teacher: te is also the polite “you” for one person.",
+              "gloss": [
+                {
+                  "fi": "Asun",
+                  "en": "I live"
+                },
+                {
+                  "fi": "Kokkolassa",
+                  "en": "in Kokkola"
+                },
+                {
+                  "fi": "asutte",
+                  "en": "you live (polite / many)"
+                }
+              ]
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Asun Helsingissä. Sara asuu Kokkolassa.",
+              "en": "I live in Helsinki. Sara lives in Kokkola.",
+              "gloss": [
+                {
+                  "fi": "Helsingissä",
+                  "en": "in Helsinki"
+                },
+                {
+                  "fi": "asuu",
+                  "en": "lives"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Perheeni asuu Dhakassa.",
+              "en": "My family lives in Dhaka.",
+              "gloss": [
+                {
+                  "fi": "Perheeni",
+                  "en": "my family"
+                },
+                {
+                  "fi": "Dhakassa",
+                  "en": "in Dhaka"
+                }
+              ]
+            },
+            {
+              "speaker": "Laura",
+              "fi": "Ai, Dhaka on iso kaupunki!",
+              "en": "Oh, Dhaka is a big city!",
+              "gloss": [
+                {
+                  "fi": "iso",
+                  "en": "big"
+                },
+                {
+                  "fi": "kaupunki",
+                  "en": "city"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l2-b6",
+          "type": "vocab",
+          "title": "Living (6)",
+          "vocabIds": [
+            "v-k2-asua",
+            "v-k2-missa",
+            "v-k2-kaupunki",
+            "v-k2-kokkolassa",
+            "v-k2-helsingissa",
+            "v-k2-dhakassa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b7",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l2-asua"
+          ],
+          "sentence": {
+            "fi": "{Asu|n} Kokkolassa.",
+            "en": "I live in Kokkola."
+          },
+          "parts": [
+            {
+              "fi": "{Asu|n}",
+              "en": "I live",
+              "role": "verb: asu + -n (= I)"
+            },
+            {
+              "fi": "Kokkolassa",
+              "en": "in Kokkola",
+              "role": "place word (-ssa = in)"
+            }
+          ],
+          "explanation": "Two Finnish words, four English words. The ending -n already says “I”, so minä is not needed."
+        },
+        {
+          "id": "k2-l2-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l2-missa"
+          ],
+          "sentence": {
+            "fi": "Missä sinä {asu|t}?",
+            "en": "Where do you live?"
+          },
+          "parts": [
+            {
+              "fi": "Missä",
+              "en": "where",
+              "role": "question word"
+            },
+            {
+              "fi": "sinä",
+              "en": "you",
+              "role": "pronoun"
+            },
+            {
+              "fi": "{asu|t}",
+              "en": "live",
+              "role": "verb: asu + -t (= you)"
+            }
+          ],
+          "explanation": "No “do” in Finnish: Where you live?"
+        },
+        {
+          "id": "k2-l2-b9",
+          "type": "rule",
+          "title": "The verb asua (to live)",
+          "helpIds": [
+            "h-k2-l2-asua"
+          ],
+          "conceptIds": [
+            "c-asua",
+            "c-stem-ending"
+          ],
+          "explanation": "The stem is *asu-*. Add the personal ending. You know {|n}, {|t}, {|mme}, {|tte} from olla. New: for *hän* the last vowel doubles ({asu|u}), and for *he* the ending is {|vat}.",
+          "table": {
+            "headers": [
+              "Person",
+              "asua",
+              "English"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{asu|n}",
+                "I live"
+              ],
+              [
+                "sinä",
+                "{asu|t}",
+                "you live"
+              ],
+              [
+                "hän",
+                "{asu|u}",
+                "he / she lives"
+              ],
+              [
+                "me",
+                "{asu|mme}",
+                "we live"
+              ],
+              [
+                "te",
+                "{asu|tte}",
+                "you live (many / polite)"
+              ],
+              [
+                "he",
+                "{asu|vat}",
+                "they live"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {asu|n} Kokkolassa.",
+              "en": "I live in Kokkola."
+            },
+            {
+              "fi": "Sara {asu|u} Kokkolassa.",
+              "en": "Sara lives in Kokkola."
+            },
+            {
+              "fi": "Me {asu|mme} Suomessa.",
+              "en": "We live in Finland."
+            },
+            {
+              "fi": "He {asu|vat} Dhakassa.",
+              "en": "They live in Dhaka."
+            }
+          ]
+        },
+        {
+          "id": "k2-l2-b10",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Missä or Mistä?",
+          "text": "*Missä?* = where (in)? → *Kokkolassa.* *Mistä?* = from where? → *Bangladeshista.*",
+          "helpIds": [
+            "h-k2-l2-missa"
+          ]
+        },
+        {
+          "id": "k2-l2-b11",
+          "type": "example",
+          "title": "Spoken forms (for listening; common in everyday speech, varies by region)",
+          "items": [
+            {
+              "fi": "minä asun",
+              "en": "I live",
+              "spoken": "mä asun"
+            },
+            {
+              "fi": "sinä asut",
+              "en": "you live",
+              "spoken": "sä asut"
+            },
+            {
+              "fi": "hän asuu",
+              "en": "he / she lives",
+              "spoken": "se asuu"
+            },
+            {
+              "fi": "me asumme",
+              "en": "we live",
+              "spoken": "me asutaan"
+            },
+            {
+              "fi": "te asutte",
+              "en": "you (many) live",
+              "spoken": "te asutte"
+            },
+            {
+              "fi": "he asuvat",
+              "en": "they live",
+              "spoken": "ne asuu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p4",
+      "revision": 2,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l2-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-1"
+        },
+        {
+          "id": "k2-l2-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-2"
+        },
+        {
+          "id": "k2-l2-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-3"
+        },
+        {
+          "id": "k2-l2-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-4"
+        },
+        {
+          "id": "k2-l2-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-5"
+        },
+        {
+          "id": "k2-l2-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-6"
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 650,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-7"
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p5",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-8"
+        },
+        {
+          "id": "k2-l2-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-9"
+        },
+        {
+          "id": "k2-l2-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-10"
+        },
+        {
+          "id": "k2-l2-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-11"
+        },
+        {
+          "id": "k2-l2-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-12"
+        },
+        {
+          "id": "k2-l2-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-13"
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p6",
+      "revision": 2,
+      "width": 768,
+      "height": 2200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-14"
+        },
+        {
+          "id": "k2-l2-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-15"
+        },
+        {
+          "id": "k2-l2-b28",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k2-l2-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-16"
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-17"
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l2-b31",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l2-b32",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-18"
+        },
+        {
+          "id": "k2-l2-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l2-19"
+        },
+        {
+          "id": "k2-l2-b34",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{asu|n} · {asu|t} · {asu|u} · {asu|mme} · {asu|tte} · {asu|vat}",
+            "Missä sinä asut? – Asun Kokkolassa.",
+            "Missä? = where (in) · Mistä? = from where"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-asua",
+      "fi": "asua",
+      "en": "to live (in a place)",
+      "pos": "verb",
+      "syllables": "a-su-a",
+      "example": {
+        "fi": "Minä asun Kokkolassa.",
+        "en": "I live in Kokkola."
+      },
+      "spoken": "mä asun",
+      "note": "Stem asu- + ending: asun, asut, asuu …",
+      "lessonId": "k2-l2"
+    },
+    {
+      "id": "v-k2-missa",
+      "fi": "Missä?",
+      "en": "Where?",
+      "pos": "question-word",
+      "syllables": "mis-sä",
+      "example": {
+        "fi": "Missä sinä asut?",
+        "en": "Where do you live?"
+      },
+      "lessonId": "k2-l2"
+    },
+    {
+      "id": "v-k2-kaupunki",
+      "fi": "kaupunki",
+      "en": "city, town",
+      "pos": "noun",
+      "syllables": "kau-pun-ki",
+      "illustrationId": "il-k2-city",
+      "example": {
+        "fi": "Dhaka on kaupunki.",
+        "en": "Dhaka is a city."
+      },
+      "lessonId": "k2-l2"
+    },
+    {
+      "id": "v-k2-kokkolassa",
+      "fi": "Kokkolassa",
+      "en": "in Kokkola",
+      "pos": "phrase",
+      "syllables": "kok-ko-las-sa",
+      "illustrationId": "il-k2-kokkola",
+      "chunk": true,
+      "example": {
+        "fi": "Rahim asuu Kokkolassa.",
+        "en": "Rahim lives in Kokkola."
+      },
+      "note": "Kokkola is a small town on the west coast of Finland.",
+      "lessonId": "k2-l2"
+    },
+    {
+      "id": "v-k2-helsingissa",
+      "fi": "Helsingissä",
+      "en": "in Helsinki",
+      "pos": "phrase",
+      "syllables": "hel-sin-gis-sä",
+      "illustrationId": "il-k2-helsinki",
+      "chunk": true,
+      "example": {
+        "fi": "Laura asuu Helsingissä.",
+        "en": "Laura lives in Helsinki."
+      },
+      "note": "Helsinki → Helsingissä. Learn it whole.",
+      "lessonId": "k2-l2"
+    },
+    {
+      "id": "v-k2-dhakassa",
+      "fi": "Dhakassa",
+      "en": "in Dhaka",
+      "pos": "phrase",
+      "syllables": "dha-kas-sa",
+      "illustrationId": "il-k2-dhaka",
+      "chunk": true,
+      "example": {
+        "fi": "Perheeni asuu Dhakassa.",
+        "en": "My family lives in Dhaka."
+      },
+      "lessonId": "k2-l2"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l2-1",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Worked example: the verb asua for minä.",
+      "hints": [
+        "stem asu- + I-ending -n"
+      ],
+      "explanation": "Step 1: stem asu-. Step 2: minä → -n. Step 3: asu + n = asun.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "minä",
+      "sentence": "Minä ___ Kokkolassa.",
+      "acceptedAnswers": [
+        "asun"
+      ]
+    },
+    {
+      "id": "ex-k2-l2-2",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Add the ending for sinä.",
+      "hints": [
+        "Which ending goes with sinä?",
+        "asu__ (the you-ending is -t)",
+        "asut"
+      ],
+      "explanation": "sinä → -t: asu + t = asut.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "sinä",
+      "sentence": "Sinä ___ Helsingissä.",
+      "acceptedAnswers": [
+        "asut"
+      ],
+      "mistakes": [
+        {
+          "match": "asun",
+          "feedback": "Good stem! But -n is for minä. With sinä: asut."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-3",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write asua for hän (Laura).",
+      "hints": [
+        "hän: the last vowel doubles.",
+        "asu + u"
+      ],
+      "explanation": "hän → double the last vowel: asu → asuu.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "hän (Laura)",
+      "sentence": "Laura ___ Helsingissä.",
+      "acceptedAnswers": [
+        "asuu"
+      ],
+      "mistakes": [
+        {
+          "match": "asu",
+          "feedback": "asu is only the stem. For hän, double the vowel: asuu."
+        },
+        {
+          "match": "asun",
+          "feedback": "asun is for minä. Laura is hän: asuu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-4",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write the whole verb for me. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "me = we",
+        "asu + mme"
+      ],
+      "explanation": "me → -mme: asumme.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "me",
+      "sentence": "Me ___ Suomessa.",
+      "acceptedAnswers": [
+        "asumme"
+      ],
+      "mistakes": [
+        {
+          "match": "asume",
+          "feedback": "The we-ending has double m: asumme."
+        },
+        {
+          "match": "asutaan",
+          "feedback": "asutaan is spoken Finnish (me asutaan). For writing, use asumme."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-5",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "te → -tte: asutte.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "te",
+      "sentence": "Te ___ Kokkolassa.",
+      "acceptedAnswers": [
+        "asutte"
+      ],
+      "mistakes": [
+        {
+          "match": "asut",
+          "feedback": "asut is for sinä (one person). te needs -tte: asutte."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-6",
+      "lessonId": "k2-l2",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "he → -vat: asuvat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "base": "asua",
+      "cue": "he",
+      "sentence": "He ___ Dhakassa.",
+      "acceptedAnswers": [
+        "asuvat"
+      ],
+      "mistakes": [
+        {
+          "match": "asuu",
+          "feedback": "asuu is for one person (hän). he (they) needs -vat: asuvat."
+        },
+        {
+          "match": "asuvaat",
+          "feedback": "One a only: asuvat."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-7",
+      "lessonId": "k2-l2",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Choose the correct sentence.",
+      "hints": [],
+      "explanation": "Sara = hän → asuu.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "question": "Which sentence is correct?",
+      "options": [
+        "Sara asun Kokkolassa.",
+        "Sara asuu Kokkolassa.",
+        "Sara asut Kokkolassa."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-l2-8",
+      "lessonId": "k2-l2",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Which city is it? Write “in …” for each picture.",
+      "hints": [
+        "Small wooden houses by the sea · a white church with green domes · a rickshaw and a palm tree",
+        "Kokkolassa, Helsingissä, Dhakassa"
+      ],
+      "explanation": "Kokkolassa = in Kokkola · Helsingissä = in Helsinki · Dhakassa = in Dhaka.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "items": [
+        {
+          "illustrationId": "il-k2-kokkola",
+          "answer": "Kokkolassa"
+        },
+        {
+          "illustrationId": "il-k2-helsinki",
+          "answer": "Helsingissä"
+        },
+        {
+          "illustrationId": "il-k2-dhaka",
+          "answer": "Dhakassa"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-9",
+      "lessonId": "k2-l2",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Put the words in order to make the question.",
+      "hints": [
+        "Start with the question word."
+      ],
+      "explanation": "Missä + sinä + asut.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Missä",
+        "sinä",
+        "asut"
+      ],
+      "translation": "Where do you live?",
+      "acceptedAnswers": [
+        "Missä sinä asut?"
+      ]
+    },
+    {
+      "id": "ex-k2-l2-10",
+      "lessonId": "k2-l2",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Person + verb + place."
+      ],
+      "explanation": "He asuvat Helsingissä. (Helsingissä he asuvat is also possible, for emphasis.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "He",
+        "asuvat",
+        "Helsingissä"
+      ],
+      "translation": "They live in Helsinki.",
+      "acceptedAnswers": [
+        "He asuvat Helsingissä.",
+        "Helsingissä he asuvat."
+      ]
+    },
+    {
+      "id": "ex-k2-l2-11",
+      "lessonId": "k2-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua",
+        "sk-question-words"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Missä sinä asut? (You can leave out sinä. Missä te asutte? is the polite or plural version.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "Where do you live?",
+      "acceptedAnswers": [
+        "Missä sinä asut?",
+        "Missä asut?",
+        "Missä te asutte?",
+        "Missä asutte?"
+      ],
+      "mistakes": [
+        {
+          "match": "Mistä sinä asut?",
+          "feedback": "Mistä = from where. For “where” use Missä: Missä sinä asut?"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-12",
+      "lessonId": "k2-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write a full sentence in Finnish.",
+      "hints": [],
+      "explanation": "me → asumme. You can leave out me.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "We live in Kokkola.",
+      "acceptedAnswers": [
+        "Me asumme Kokkolassa.",
+        "Asumme Kokkolassa."
+      ],
+      "mistakes": [
+        {
+          "match": "Me asuvat Kokkolassa.",
+          "feedback": "asuvat is for he (they). With me: asumme."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-13",
+      "lessonId": "k2-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "hän = he or she. asuu = lives.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Hän asuu Helsingissä.",
+      "acceptedAnswers": [
+        "He lives in Helsinki.",
+        "She lives in Helsinki.",
+        "He/she lives in Helsinki.",
+        "She/he lives in Helsinki.",
+        "He or she lives in Helsinki.",
+        "He is living in Helsinki.",
+        "She is living in Helsinki."
+      ]
+    },
+    {
+      "id": "ex-k2-l2-14",
+      "lessonId": "k2-l2",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "me asutaan = me asumme (spoken). Use asumme in writing.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me asutaan Kokkolassa.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Me asumme Kokkolassa.",
+        "He asuvat Kokkolassa.",
+        "Te asutte Kokkolassa."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l2-15",
+      "lessonId": "k2-l2",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Write three sentences with your Pencil: where you live, where Rahim lives, and where Laura lives.",
+      "hints": [],
+      "explanation": "Check: asun for minä, asuu for Rahim and Laura.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä asun Kokkolassa.\nRahim asuu Kokkolassa.\nLaura asuu Helsingissä.",
+      "rubric": [
+        "I used asun with minä and asuu with one other person.",
+        "I used a place word with -ssa/-ssä.",
+        "I wrote double letters correctly (asuu, Kokkolassa)."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k2-l2-16",
+      "lessonId": "k2-l2",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Listen to Sara. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Sara asuu Kokkolassa. Laura asuu Helsingissä. Rahim on kotoisin Bangladeshista.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei! Minä olen Sara. Asun Kokkolassa.",
+          "en": "Hi! I am Sara. I live in Kokkola.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Laura asuu Helsingissä.",
+          "en": "Laura lives in Helsinki.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Rahim on kotoisin Bangladeshista. Hän asuu Kokkolassa.",
+          "en": "Rahim is from Bangladesh. He lives in Kokkola.",
+          "speaker": "Sara"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Sara live?",
+          "options": [
+            "In Kokkola",
+            "In Helsinki",
+            "In Dhaka"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Where does Laura live?",
+          "options": [
+            "In Kokkola",
+            "In Helsinki",
+            "In Dhaka"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "Where is Rahim from?",
+          "options": [
+            "Finland",
+            "India",
+            "Bangladesh"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-17",
+      "lessonId": "k2-l2",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Listen. Then answer out loud about yourself.",
+      "hints": [],
+      "explanation": "Answer with Asun / Minä asun + a place.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Missä sinä asut?",
+      "questionEn": "Where do you live?",
+      "modelAnswers": [
+        "Asun Kokkolassa.",
+        "Minä asun Helsingissä.",
+        "Asun Suomessa."
+      ],
+      "rubric": [
+        "I used asun (with or without minä).",
+        "I used a place word.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l2-18",
+      "lessonId": "k2-l2",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "he → asuvat. Keep he.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "They live in Dhaka.",
+      "acceptedAnswers": [
+        "He asuvat Dhakassa."
+      ],
+      "mistakes": [
+        {
+          "match": "He asuu Dhakassa.",
+          "feedback": "asuu is for one person. he (they): asuvat."
+        },
+        {
+          "match": "Asuvat Dhakassa.",
+          "feedback": "With he, keep the pronoun: He asuvat Dhakassa."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l2-19",
+      "lessonId": "k2-l2",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k1-l3"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Laura asuu Helsingissä. Two u’s in asuu, two s’s in Helsingissä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Laura asuu Helsingissä.",
+      "acceptedAnswers": [
+        "Laura asuu Helsingissä."
+      ],
+      "translation": "Laura lives in Helsinki."
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l2-asua",
+      "lessonId": "k2-l2",
+      "title": "The verb asua (to live)",
+      "conceptIds": [
+        "c-asua",
+        "c-stem-ending"
+      ],
+      "meaning": "*asua* = to live (in a place). {asu|n} = I live, {asu|t} = you live, {asu|u} = he/she lives, {asu|mme} = we live, {asu|tte} = you (many) live, {asu|vat} = they live.",
+      "why": "The stem is *asu-*. The endings are the ones you know from olla: -n, -t, -mme, -tte. Two are new: for hän the last vowel doubles (asu → asuu), and for he the ending is -vat.",
+      "wordByWord": [
+        {
+          "fi": "asun",
+          "en": "I live",
+          "note": "asu + n"
+        },
+        {
+          "fi": "asut",
+          "en": "you live",
+          "note": "asu + t"
+        },
+        {
+          "fi": "asuu",
+          "en": "he / she lives",
+          "note": "asu + u (double vowel)"
+        },
+        {
+          "fi": "asumme",
+          "en": "we live",
+          "note": "asu + mme"
+        },
+        {
+          "fi": "asutte",
+          "en": "you (many) live",
+          "note": "asu + tte"
+        },
+        {
+          "fi": "asuvat",
+          "en": "they live",
+          "note": "asu + vat"
+        }
+      ],
+      "simpler": [
+        "Same endings as olla: ole-n → asu-n, ole-t → asu-t, ole-mme → asu-mme, ole-tte → asu-tte.",
+        "hän: just say the last sound longer: asu → asuu. he: add -vat: asuvat.",
+        "Look at the person first, then pick the ending. Person → ending, every time."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {asu|n} Kokkolassa.",
+          "en": "I live in Kokkola."
+        },
+        {
+          "fi": "Laura {asu|u} Helsingissä.",
+          "en": "Laura lives in Helsinki."
+        },
+        {
+          "fi": "He {asu|vat} Dhakassa.",
+          "en": "They live in Dhaka."
+        }
+      ],
+      "compare": "*asun* (I live) vs *asuu* (he/she lives): one u or two u’s changes the person. Length matters in Finnish!",
+      "practice": {
+        "question": "Write asua for me (we).",
+        "answer": "asumme"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l2-missa",
+      "lessonId": "k2-l2",
+      "title": "Missä? and Mistä?",
+      "conceptIds": [
+        "c-question-words",
+        "c-place-chunks"
+      ],
+      "meaning": "*Missä?* = where? (in which place). *Mistä?* = from where?",
+      "why": "They have the same endings as the place words: -ssä = in, -stä = from. *Missä sinä asut?* – *Kokkolassa.* *Mistä sinä olet kotoisin?* – *Bangladeshista.*",
+      "wordByWord": [
+        {
+          "fi": "Missä",
+          "en": "where (in)"
+        },
+        {
+          "fi": "Mistä",
+          "en": "from where"
+        },
+        {
+          "fi": "asut",
+          "en": "you live"
+        }
+      ],
+      "simpler": [
+        "Question and answer rhyme: Mi*ssä*? – Kokkola*ssa*. Mi*stä*? – Suome*sta*.",
+        "Missä = where you are or live now. Mistä = where you came from."
+      ],
+      "examples": [
+        {
+          "fi": "Missä sinä asut? – Asun Kokkolassa.",
+          "en": "Where do you live? – I live in Kokkola."
+        },
+        {
+          "fi": "Mistä sinä olet kotoisin? – Bangladeshista.",
+          "en": "Where are you from? – From Bangladesh."
+        }
+      ],
+      "compare": "*Missä Rahim asuu?* – Kokkolassa. *Mistä Rahim on kotoisin?* – Bangladeshista.",
+      "practice": {
+        "question": "Ask Sara where she lives.",
+        "answer": "Missä sinä asut?"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l2-cities",
+      "lessonId": "k2-l2",
+      "title": "Kokkolassa, Helsingissä, Dhakassa",
+      "conceptIds": [
+        "c-place-chunks"
+      ],
+      "meaning": "*Kokkolassa* = in Kokkola, *Helsingissä* = in Helsinki, *Dhakassa* = in Dhaka.",
+      "why": "These are place words with -ssa/-ssä (in), like *Suomessa* in K1. *Helsinki* changes a little: Helsingissä. Learn the three words whole.",
+      "wordByWord": [
+        {
+          "fi": "Kokkolassa",
+          "en": "in Kokkola",
+          "note": "Kokkola + ssa"
+        },
+        {
+          "fi": "Helsingissä",
+          "en": "in Helsinki",
+          "note": "the k becomes g: learn it whole"
+        },
+        {
+          "fi": "Dhakassa",
+          "en": "in Dhaka",
+          "note": "Dhaka + ssa"
+        }
+      ],
+      "simpler": [
+        "City + -ssa = in the city.",
+        "Helsingissä has ä because Helsinki has only e and i (front vowels)."
+      ],
+      "examples": [
+        {
+          "fi": "Asun Kokkolassa.",
+          "en": "I live in Kokkola."
+        },
+        {
+          "fi": "Laura asuu Helsingissä.",
+          "en": "Laura lives in Helsinki."
+        }
+      ],
+      "compare": "*Helsinki* (the name) vs *Helsingissä* (in Helsinki).",
+      "practice": {
+        "question": "How do you say “in Dhaka”?",
+        "answer": "Dhakassa"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say the six forms of asua out loud. Then say where you, Laura and Rahim live."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

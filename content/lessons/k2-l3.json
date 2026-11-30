@@ -1,0 +1,1487 @@
+{
+  "id": "k2-l3",
+  "unitId": "k2",
+  "order": 3,
+  "titleFi": "Puhutko suomea?",
+  "titleEn": "Do you speak Finnish?",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l2"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-languages",
+      "canDo": "I can say which languages I and others speak, and how well.",
+      "cefr": "A1 (aligned): Overall oral production, Overall spoken interaction"
+    }
+  ],
+  "authorNotes": [
+    "Language + -a/-ä after puhua is taught as a chunk (suomea, englantia, ruotsia, bengalia), not as the partitive rule.",
+    "bengali (the Bengali/Bangla language) is in fi.wiktionary as a type-6 noun (like paperi), so partitive = bengalia. “bangla” is not used as a Finnish word.",
+    "suomea is review from k0-l5, so it is not in this lesson’s vocab list. Puhutko? appears as a chunk in the title/dialogue; the question rule comes in k2-l6."
+  ],
+  "pages": [
+    {
+      "id": "k2-l3-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 1450,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b1",
+          "type": "heading",
+          "text": "Puhutko suomea? — Do you speak Finnish?",
+          "level": 1
+        },
+        {
+          "id": "k2-l3-b2",
+          "type": "goals",
+          "items": [
+            "Say which languages you speak.",
+            "Use all six forms of puhua, and say vähän (a little) or hyvin (well)."
+          ]
+        },
+        {
+          "id": "k2-l3-b3",
+          "type": "warmup",
+          "prompt": "Warm-up: say the Finnish out loud. Then check.",
+          "items": [
+            {
+              "fi": "Missä sinä asut?",
+              "en": "Where do you live?"
+            },
+            {
+              "fi": "Asun Kokkolassa.",
+              "en": "I live in Kokkola."
+            },
+            {
+              "fi": "Minä opiskelen suomea.",
+              "en": "I study Finnish."
+            }
+          ]
+        },
+        {
+          "id": "k2-l3-b4",
+          "type": "dialogue",
+          "title": "Languages at the café",
+          "situation": "Sara and Rahim have coffee after class and talk about languages.",
+          "illustrationId": "il-k2-talking",
+          "helpIds": [
+            "h-k2-l3-puhua",
+            "h-k2-l3-languages",
+            "h-k2-l3-vahan-hyvin"
+          ],
+          "lines": [
+            {
+              "speaker": "Sara",
+              "fi": "Puhutko suomea, Rahim?",
+              "en": "Do you speak Finnish, Rahim?",
+              "spoken": "Puhutsä suomee, Rahim?",
+              "gloss": [
+                {
+                  "fi": "Puhutko",
+                  "en": "do you speak"
+                },
+                {
+                  "fi": "suomea",
+                  "en": "Finnish"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Puhun vähän suomea. Puhun bengalia ja englantia.",
+              "en": "I speak a little Finnish. I speak Bengali and English.",
+              "gloss": [
+                {
+                  "fi": "Puhun",
+                  "en": "I speak"
+                },
+                {
+                  "fi": "vähän",
+                  "en": "a little"
+                },
+                {
+                  "fi": "bengalia",
+                  "en": "Bengali"
+                },
+                {
+                  "fi": "ja",
+                  "en": "and"
+                },
+                {
+                  "fi": "englantia",
+                  "en": "English"
+                }
+              ]
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Minä puhun ruotsia ja englantia.",
+              "en": "I speak Swedish and English.",
+              "gloss": [
+                {
+                  "fi": "ruotsia",
+                  "en": "Swedish"
+                }
+              ]
+            },
+            {
+              "speaker": "Rahim",
+              "fi": "Laura puhuu suomea hyvin.",
+              "en": "Laura speaks Finnish well.",
+              "gloss": [
+                {
+                  "fi": "puhuu",
+                  "en": "speaks"
+                },
+                {
+                  "fi": "hyvin",
+                  "en": "well"
+                }
+              ]
+            },
+            {
+              "speaker": "Sara",
+              "fi": "Hän on suomalainen ja opettaja!",
+              "en": "She is Finnish and a teacher!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 1300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b5",
+          "type": "heading",
+          "text": "New words",
+          "level": 2
+        },
+        {
+          "id": "k2-l3-b6",
+          "type": "vocab",
+          "title": "Languages (7)",
+          "vocabIds": [
+            "v-k2-puhua",
+            "v-k2-englantia",
+            "v-k2-bengalia",
+            "v-k2-ruotsia",
+            "v-k2-vahan",
+            "v-k2-hyvin",
+            "v-k2-ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2300,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b7",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l3-puhua",
+            "h-k2-l3-vahan-hyvin"
+          ],
+          "sentence": {
+            "fi": "{Puhu|n} vähän suomea.",
+            "en": "I speak a little Finnish."
+          },
+          "parts": [
+            {
+              "fi": "{Puhu|n}",
+              "en": "I speak",
+              "role": "verb: puhu + -n (= I)"
+            },
+            {
+              "fi": "vähän",
+              "en": "a little",
+              "role": "how much"
+            },
+            {
+              "fi": "suomea",
+              "en": "Finnish",
+              "role": "language (form after puhun)"
+            }
+          ],
+          "explanation": "Finnish order: I-speak a-little Finnish. English puts “a little” before Finnish too."
+        },
+        {
+          "id": "k2-l3-b8",
+          "type": "breakdown",
+          "helpIds": [
+            "h-k2-l3-languages"
+          ],
+          "sentence": {
+            "fi": "Sara {puhu|u} ruotsia.",
+            "en": "Sara speaks Swedish."
+          },
+          "parts": [
+            {
+              "fi": "Sara",
+              "en": "Sara",
+              "role": "person (= hän)"
+            },
+            {
+              "fi": "{puhu|u}",
+              "en": "speaks",
+              "role": "verb: puhu + u (hän)"
+            },
+            {
+              "fi": "ruotsia",
+              "en": "Swedish",
+              "role": "ruotsi + a"
+            }
+          ],
+          "explanation": "English adds -s for he/she (speaks). Finnish doubles the vowel (puhuu)."
+        },
+        {
+          "id": "k2-l3-b9",
+          "type": "rule",
+          "title": "The verb puhua (to speak)",
+          "helpIds": [
+            "h-k2-l3-puhua",
+            "h-k2-l3-languages"
+          ],
+          "conceptIds": [
+            "c-puhua",
+            "c-stem-ending"
+          ],
+          "explanation": "*puhua* works like *asua*: stem *puhu-* + {|n}, {|t}, double vowel, {|mme}, {|tte}, {|vat}. After *puhua*, the language takes -a/-ä: *suomea, englantia, ruotsia, bengalia*. Learn these as chunks for now. Languages start with a small letter.",
+          "table": {
+            "headers": [
+              "Person",
+              "puhua",
+              "English"
+            ],
+            "rows": [
+              [
+                "minä",
+                "{puhu|n}",
+                "I speak"
+              ],
+              [
+                "sinä",
+                "{puhu|t}",
+                "you speak"
+              ],
+              [
+                "hän",
+                "{puhu|u}",
+                "he / she speaks"
+              ],
+              [
+                "me",
+                "{puhu|mme}",
+                "we speak"
+              ],
+              [
+                "te",
+                "{puhu|tte}",
+                "you speak (many / polite)"
+              ],
+              [
+                "he",
+                "{puhu|vat}",
+                "they speak"
+              ]
+            ]
+          },
+          "examples": [
+            {
+              "fi": "Minä {puhu|n} bengalia.",
+              "en": "I speak Bengali."
+            },
+            {
+              "fi": "Laura {puhu|u} suomea hyvin.",
+              "en": "Laura speaks Finnish well."
+            },
+            {
+              "fi": "Me {puhu|mme} vähän suomea.",
+              "en": "We speak a little Finnish."
+            },
+            {
+              "fi": "He {puhu|vat} englantia.",
+              "en": "They speak English."
+            }
+          ]
+        },
+        {
+          "id": "k2-l3-b10",
+          "type": "callout",
+          "variant": "remember",
+          "title": "Country, person, language",
+          "text": "*Suomi* (Finland) · *suomalainen* (a Finn) · *Puhun suomea* (I speak Finnish). Only the country has a capital letter.",
+          "helpIds": [
+            "h-k2-l3-languages"
+          ]
+        },
+        {
+          "id": "k2-l3-b11",
+          "type": "example",
+          "title": "Spoken forms (for listening; common in everyday speech, varies by region)",
+          "items": [
+            {
+              "fi": "minä puhun",
+              "en": "I speak",
+              "spoken": "mä puhun"
+            },
+            {
+              "fi": "sinä puhut",
+              "en": "you speak",
+              "spoken": "sä puhut"
+            },
+            {
+              "fi": "hän puhuu",
+              "en": "he / she speaks",
+              "spoken": "se puhuu"
+            },
+            {
+              "fi": "me puhumme",
+              "en": "we speak",
+              "spoken": "me puhutaan"
+            },
+            {
+              "fi": "he puhuvat",
+              "en": "they speak",
+              "spoken": "ne puhuu"
+            },
+            {
+              "fi": "suomea",
+              "en": "Finnish",
+              "spoken": "suomee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 2350,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b12",
+          "type": "heading",
+          "text": "Practice",
+          "level": 2
+        },
+        {
+          "id": "k2-l3-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-1"
+        },
+        {
+          "id": "k2-l3-b14",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-2"
+        },
+        {
+          "id": "k2-l3-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-3"
+        },
+        {
+          "id": "k2-l3-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-4"
+        },
+        {
+          "id": "k2-l3-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-5"
+        },
+        {
+          "id": "k2-l3-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-6"
+        },
+        {
+          "id": "k2-l3-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-7"
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-8"
+        },
+        {
+          "id": "k2-l3-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-9"
+        },
+        {
+          "id": "k2-l3-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-10"
+        },
+        {
+          "id": "k2-l3-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-11"
+        },
+        {
+          "id": "k2-l3-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-12"
+        },
+        {
+          "id": "k2-l3-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-13"
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b26",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-14"
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p6",
+      "revision": 2,
+      "width": 768,
+      "height": 2250,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-15"
+        },
+        {
+          "id": "k2-l3-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-16"
+        },
+        {
+          "id": "k2-l3-b29",
+          "type": "heading",
+          "text": "Use it",
+          "level": 2
+        },
+        {
+          "id": "k2-l3-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-17"
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-18"
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1000,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-l3-b32",
+          "type": "heading",
+          "text": "Check",
+          "level": 2
+        },
+        {
+          "id": "k2-l3-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-19"
+        },
+        {
+          "id": "k2-l3-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k2-l3-20"
+        },
+        {
+          "id": "k2-l3-b35",
+          "type": "summary",
+          "title": "What you learned",
+          "items": [
+            "{puhu|n} · {puhu|t} · {puhu|u} · {puhu|mme} · {puhu|tte} · {puhu|vat}",
+            "After puhua: *suomea, englantia, ruotsia, bengalia* (small letter).",
+            "*vähän* = a little · *hyvin* = well"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "id": "v-k2-puhua",
+      "fi": "puhua",
+      "en": "to speak",
+      "pos": "verb",
+      "syllables": "pu-hu-a",
+      "illustrationId": "il-k2-talking",
+      "example": {
+        "fi": "Minä puhun englantia.",
+        "en": "I speak English."
+      },
+      "spoken": "mä puhun",
+      "note": "Stem puhu- + ending: puhun, puhut, puhuu …",
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-englantia",
+      "fi": "englantia",
+      "en": "English (after puhua: puhun englantia)",
+      "pos": "phrase",
+      "syllables": "eng-lan-ti-a",
+      "chunk": true,
+      "example": {
+        "fi": "Rahim puhuu englantia.",
+        "en": "Rahim speaks English."
+      },
+      "note": "englanti = English (language). Small letter.",
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-bengalia",
+      "fi": "bengalia",
+      "en": "Bengali / Bangla (after puhua)",
+      "pos": "phrase",
+      "syllables": "ben-ga-li-a",
+      "chunk": true,
+      "example": {
+        "fi": "Puhun bengalia.",
+        "en": "I speak Bengali."
+      },
+      "note": "bengali = Bengali (Bangla), the language of Bangladesh. Small letter.",
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-ruotsia",
+      "fi": "ruotsia",
+      "en": "Swedish (after puhua)",
+      "pos": "phrase",
+      "syllables": "ruot-si-a",
+      "chunk": true,
+      "example": {
+        "fi": "Sara puhuu ruotsia.",
+        "en": "Sara speaks Swedish."
+      },
+      "note": "ruotsi = Swedish. Swedish is also an official language in Finland.",
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-vahan",
+      "fi": "vähän",
+      "en": "a little",
+      "pos": "adverb",
+      "syllables": "vä-hän",
+      "illustrationId": "il-k2-speak-little",
+      "example": {
+        "fi": "Puhun vähän suomea.",
+        "en": "I speak a little Finnish."
+      },
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-hyvin",
+      "fi": "hyvin",
+      "en": "well",
+      "pos": "adverb",
+      "syllables": "hy-vin",
+      "illustrationId": "il-k2-speak-well",
+      "example": {
+        "fi": "Laura puhuu suomea hyvin.",
+        "en": "Laura speaks Finnish well."
+      },
+      "lessonId": "k2-l3"
+    },
+    {
+      "id": "v-k2-ja",
+      "fi": "ja",
+      "en": "and",
+      "pos": "particle",
+      "syllables": "ja",
+      "example": {
+        "fi": "Puhun bengalia ja englantia.",
+        "en": "I speak Bengali and English."
+      },
+      "lessonId": "k2-l3"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "ex-k2-l3-1",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Worked example: the verb puhua for minä.",
+      "hints": [
+        "stem puhu- + I-ending -n"
+      ],
+      "explanation": "Step 1: stem puhu-. Step 2: minä → -n. Step 3: puhu + n = puhun.",
+      "difficulty": 1,
+      "stage": "worked",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "minä",
+      "sentence": "Minä ___ suomea.",
+      "acceptedAnswers": [
+        "puhun"
+      ]
+    },
+    {
+      "id": "ex-k2-l3-2",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write puhua for hän (Laura).",
+      "hints": [
+        "Like asua: asuu.",
+        "puhu + u"
+      ],
+      "explanation": "hän → double the vowel: puhuu.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "hän (Laura)",
+      "sentence": "Laura ___ suomea hyvin.",
+      "acceptedAnswers": [
+        "puhuu"
+      ],
+      "mistakes": [
+        {
+          "match": "puhu",
+          "feedback": "puhu is only the stem. For hän: puhuu."
+        },
+        {
+          "match": "puhun",
+          "feedback": "puhun is for minä. Laura is hän: puhuu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-3",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the whole verb for me. (Hints are hidden; open one only if you need it.)",
+      "hints": [
+        "me = we",
+        "puhu + mme"
+      ],
+      "explanation": "me → -mme: puhumme.",
+      "difficulty": 1,
+      "stage": "guided",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "me",
+      "sentence": "Me ___ englantia.",
+      "acceptedAnswers": [
+        "puhumme"
+      ],
+      "mistakes": [
+        {
+          "match": "puhume",
+          "feedback": "The we-ending has double m: puhumme."
+        },
+        {
+          "match": "puhutaan",
+          "feedback": "puhutaan is spoken Finnish (me puhutaan). For writing, use puhumme."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-4",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "he → -vat: puhuvat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "base": "puhua",
+      "cue": "he",
+      "sentence": "He ___ ruotsia.",
+      "acceptedAnswers": [
+        "puhuvat"
+      ],
+      "mistakes": [
+        {
+          "match": "puhuu",
+          "feedback": "puhuu is for one person. he (they): puhuvat."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-5",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "sinä → -t: puhut.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "sinä",
+      "sentence": "Sinä ___ bengalia.",
+      "acceptedAnswers": [
+        "puhut"
+      ]
+    },
+    {
+      "id": "ex-k2-l3-6",
+      "lessonId": "k2-l3",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "te → -tte: puhutte.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "te",
+      "sentence": "Te ___ vähän suomea.",
+      "acceptedAnswers": [
+        "puhutte"
+      ],
+      "mistakes": [
+        {
+          "match": "puhut",
+          "feedback": "puhut is for sinä (one person). te: puhutte."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-7",
+      "lessonId": "k2-l3",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-language-chunks"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the language. (Rahim speaks Bengali.)",
+      "hints": [
+        "bengali + a"
+      ],
+      "explanation": "After puhuu the language takes -a: bengalia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Rahim puhuu ___.",
+      "translation": "Rahim speaks Bengali.",
+      "acceptedAnswers": [
+        "bengalia"
+      ],
+      "mistakes": [
+        {
+          "match": "bengali",
+          "feedback": "Good word! After puhuu add -a: bengalia."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-8",
+      "lessonId": "k2-l3",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-language-chunks"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write the language. (Sara speaks Swedish.)",
+      "hints": [],
+      "explanation": "ruotsi + a = ruotsia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "sentence": "Sara puhuu ___.",
+      "translation": "Sara speaks Swedish.",
+      "acceptedAnswers": [
+        "ruotsia"
+      ],
+      "mistakes": [
+        {
+          "match": "ruotsi",
+          "feedback": "After puhuu add -a: ruotsia."
+        },
+        {
+          "match": "ruotsalainen",
+          "feedback": "ruotsalainen is a Swedish person. The language after puhuu is ruotsia."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-9",
+      "lessonId": "k2-l3",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua",
+        "sk-vahan-hyvin"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Choose the sentence.",
+      "hints": [],
+      "explanation": "vähän = a little. hyvin = well. Olen suomalainen = I am Finnish.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Which sentence means “I speak a little Finnish”?",
+      "options": [
+        "Puhun vähän suomea.",
+        "Puhun suomea hyvin.",
+        "Olen suomalainen."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l3-10",
+      "lessonId": "k2-l3",
+      "kind": "image-match",
+      "grading": "objective",
+      "skillIds": [
+        "sk-vahan-hyvin"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "How does each person speak? Write vähän or hyvin.",
+      "hints": [
+        "Small bubble or big bubble?"
+      ],
+      "explanation": "Small bubble = vähän (a little). Big full bubble = hyvin (well).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "items": [
+        {
+          "illustrationId": "il-k2-speak-little",
+          "answer": "vähän"
+        },
+        {
+          "illustrationId": "il-k2-speak-well",
+          "answer": "hyvin"
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-11",
+      "lessonId": "k2-l3",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua",
+        "sk-vahan-hyvin"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Put the words in order.",
+      "hints": [
+        "Person + verb + language + how well."
+      ],
+      "explanation": "Laura puhuu suomea hyvin. (Laura puhuu hyvin suomea is also correct.)",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Laura",
+        "puhuu",
+        "suomea",
+        "hyvin"
+      ],
+      "translation": "Laura speaks Finnish well.",
+      "acceptedAnswers": [
+        "Laura puhuu suomea hyvin.",
+        "Laura puhuu hyvin suomea."
+      ]
+    },
+    {
+      "id": "ex-k2-l3-12",
+      "lessonId": "k2-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "minä → puhun + englantia. You can leave out minä.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "I speak English.",
+      "acceptedAnswers": [
+        "Minä puhun englantia.",
+        "Puhun englantia."
+      ],
+      "mistakes": [
+        {
+          "match": "Minä puhun englanti.",
+          "feedback": "After puhun the language takes -a: englantia."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-13",
+      "lessonId": "k2-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua",
+        "sk-vahan-hyvin"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "me → puhumme. vähän can go before or after suomea.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "We speak a little Finnish.",
+      "acceptedAnswers": [
+        "Me puhumme vähän suomea.",
+        "Puhumme vähän suomea.",
+        "Me puhumme suomea vähän.",
+        "Puhumme suomea vähän."
+      ]
+    },
+    {
+      "id": "ex-k2-l3-14",
+      "lessonId": "k2-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "hän = he or she. puhuu = speaks. hyvin = well.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Hän puhuu ruotsia hyvin.",
+      "acceptedAnswers": [
+        "He speaks Swedish well.",
+        "She speaks Swedish well.",
+        "He/she speaks Swedish well.",
+        "He or she speaks Swedish well.",
+        "He speaks good Swedish.",
+        "She speaks good Swedish."
+      ]
+    },
+    {
+      "id": "ex-k2-l3-15",
+      "lessonId": "k2-l3",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-spoken-recognition",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen to the spoken sentence. Choose the standard Finnish.",
+      "hints": [],
+      "explanation": "mä puhun = minä puhun (spoken).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mä puhun vähän suomea.",
+      "question": "You hear spoken Finnish. What is the standard form?",
+      "options": [
+        "Minä puhun vähän suomea.",
+        "Me puhumme vähän suomea.",
+        "Hän puhuu vähän suomea."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-l3-16",
+      "lessonId": "k2-l3",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Write three sentences with your Pencil: which languages you speak, which language you speak a little, and how Laura speaks Finnish.",
+      "hints": [],
+      "explanation": "Check -a on each language and the verb ending.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Minä puhun bengalia ja englantia.\nPuhun vähän suomea.\nLaura puhuu suomea hyvin.",
+      "rubric": [
+        "I used puhun with minä and puhuu with Laura.",
+        "Each language ends in -a (bengalia, suomea …).",
+        "Languages start with a small letter."
+      ],
+      "height": 220
+    },
+    {
+      "id": "ex-k2-l3-17",
+      "lessonId": "k2-l3",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen to Jussi. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Jussi: suomea ja englantia. Rahim: vähän suomea. Sara: ruotsia.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hei! Olen Jussi. Puhun suomea ja englantia.",
+          "en": "Hi! I am Jussi. I speak Finnish and English.",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Rahim puhuu bengalia ja englantia. Hän puhuu vähän suomea.",
+          "en": "Rahim speaks Bengali and English. He speaks a little Finnish.",
+          "speaker": "Jussi"
+        },
+        {
+          "fi": "Sara puhuu ruotsia.",
+          "en": "Sara speaks Swedish.",
+          "speaker": "Jussi"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which languages does Jussi speak?",
+          "options": [
+            "Finnish and English",
+            "Finnish and Swedish",
+            "Bengali and English"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "How much Finnish does Rahim speak?",
+          "options": [
+            "A little",
+            "He speaks it well",
+            "None"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Who speaks Swedish?",
+          "options": [
+            "Jussi",
+            "Rahim",
+            "Sara"
+          ],
+          "correctIndex": 2
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-18",
+      "lessonId": "k2-l3",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Listen. Then answer out loud about yourself.",
+      "hints": [],
+      "explanation": "Answer with Puhun + language (-a), and vähän or hyvin if you like.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Puhutko suomea?",
+      "questionEn": "Do you speak Finnish?",
+      "modelAnswers": [
+        "Puhun vähän suomea.",
+        "Puhun vähän. Puhun bengalia ja englantia.",
+        "Minä puhun suomea vähän."
+      ],
+      "rubric": [
+        "I used puhun.",
+        "I said the language with -a.",
+        "I spoke without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-l3-19",
+      "lessonId": "k2-l3",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Check: write it in Finnish.",
+      "hints": [],
+      "explanation": "he → puhuvat + bengalia. Keep he.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "direction": "en-fi",
+      "source": "They speak Bengali.",
+      "acceptedAnswers": [
+        "He puhuvat bengalia."
+      ],
+      "mistakes": [
+        {
+          "match": "He puhuu bengalia.",
+          "feedback": "puhuu is for one person. he (they): puhuvat."
+        },
+        {
+          "match": "He puhuvat bengali.",
+          "feedback": "After puhuvat, add -a: bengalia."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-l3-20",
+      "lessonId": "k2-l3",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l2",
+        "k0-l5"
+      ],
+      "prompt": "Check: listen and write the sentence.",
+      "hints": [],
+      "explanation": "Me puhumme vähän suomea. Double m in puhumme, ä in vähän.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": true,
+      "audioFi": "Me puhumme vähän suomea.",
+      "acceptedAnswers": [
+        "Me puhumme vähän suomea."
+      ],
+      "translation": "We speak a little Finnish."
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-l3-puhua",
+      "lessonId": "k2-l3",
+      "title": "The verb puhua (to speak)",
+      "conceptIds": [
+        "c-puhua",
+        "c-stem-ending"
+      ],
+      "meaning": "*puhua* = to speak. {puhu|n} = I speak, {puhu|t} = you speak, {puhu|u} = he/she speaks, {puhu|mme} = we speak, {puhu|tte} = you (many) speak, {puhu|vat} = they speak.",
+      "why": "*puhua* works exactly like *asua*. Stem *puhu-* + the same endings. For hän the vowel doubles: puhuu.",
+      "wordByWord": [
+        {
+          "fi": "puhun",
+          "en": "I speak",
+          "note": "puhu + n"
+        },
+        {
+          "fi": "puhut",
+          "en": "you speak",
+          "note": "puhu + t"
+        },
+        {
+          "fi": "puhuu",
+          "en": "he / she speaks",
+          "note": "puhu + u"
+        },
+        {
+          "fi": "puhumme",
+          "en": "we speak",
+          "note": "puhu + mme"
+        },
+        {
+          "fi": "puhutte",
+          "en": "you (many) speak",
+          "note": "puhu + tte"
+        },
+        {
+          "fi": "puhuvat",
+          "en": "they speak",
+          "note": "puhu + vat"
+        }
+      ],
+      "simpler": [
+        "Copy asua: asun → puhun, asuu → puhuu, asuvat → puhuvat.",
+        "Two verbs, one pattern: change *asu-* to *puhu-* and keep the end.",
+        "Say the six forms like a song: puhun, puhut, puhuu — puhumme, puhutte, puhuvat."
+      ],
+      "examples": [
+        {
+          "fi": "Minä {puhu|n} englantia.",
+          "en": "I speak English."
+        },
+        {
+          "fi": "Laura {puhu|u} suomea.",
+          "en": "Laura speaks Finnish."
+        },
+        {
+          "fi": "He {puhu|vat} bengalia.",
+          "en": "They speak Bengali."
+        }
+      ],
+      "compare": "*Asun Kokkolassa* (I live in Kokkola) vs *Puhun suomea* (I speak Finnish): same ending -n, different verb.",
+      "practice": {
+        "question": "Write puhua for he (they).",
+        "answer": "puhuvat"
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l3-languages",
+      "lessonId": "k2-l3",
+      "title": "suomea, englantia, ruotsia, bengalia",
+      "conceptIds": [
+        "c-language-chunk"
+      ],
+      "meaning": "After *puhua* the language name gets -a or -ä: suomi → *suomea*, englanti → *englantia*, ruotsi → *ruotsia*, bengali → *bengalia*.",
+      "why": "Finnish uses a special form after “speak” and “study”. You will learn the rule later. For now, learn *puhun suomea* as one piece. Language names start with a small letter.",
+      "wordByWord": [
+        {
+          "fi": "suomea",
+          "en": "Finnish (after puhun)",
+          "note": "suomi → suomea"
+        },
+        {
+          "fi": "englantia",
+          "en": "English (after puhun)",
+          "note": "englanti + a"
+        },
+        {
+          "fi": "ruotsia",
+          "en": "Swedish (after puhun)",
+          "note": "ruotsi + a"
+        },
+        {
+          "fi": "bengalia",
+          "en": "Bengali / Bangla (after puhun)",
+          "note": "bengali + a"
+        }
+      ],
+      "simpler": [
+        "Puhun + language + a. Most language names here just add -a.",
+        "suomi is special: suomi → suomea (the i changes to e)."
+      ],
+      "examples": [
+        {
+          "fi": "Puhun bengalia ja englantia.",
+          "en": "I speak Bengali and English."
+        },
+        {
+          "fi": "Sara puhuu ruotsia.",
+          "en": "Sara speaks Swedish."
+        }
+      ],
+      "compare": "*Suomi* (Finland, capital S) — *suomi* (the Finnish language) — *Puhun suomea* (I speak Finnish).",
+      "practice": {
+        "question": "How do you say “I speak Swedish”?",
+        "answer": "Puhun ruotsia. / Minä puhun ruotsia."
+      },
+      "reviewStatus": "ai-reviewed"
+    },
+    {
+      "id": "h-k2-l3-vahan-hyvin",
+      "lessonId": "k2-l3",
+      "title": "vähän and hyvin",
+      "conceptIds": [
+        "c-vahan-hyvin"
+      ],
+      "meaning": "*vähän* = a little. *hyvin* = well.",
+      "why": "They say how much or how well you speak. They can go before or after the language: *Puhun vähän suomea* or *Puhun suomea vähän*.",
+      "wordByWord": [
+        {
+          "fi": "vähän",
+          "en": "a little"
+        },
+        {
+          "fi": "hyvin",
+          "en": "well"
+        }
+      ],
+      "simpler": [
+        "vähän = small amount. hyvin = good quality.",
+        "Learner: *Puhun vähän suomea.* Teacher: *Laura puhuu suomea hyvin.*"
+      ],
+      "examples": [
+        {
+          "fi": "Puhun vähän suomea.",
+          "en": "I speak a little Finnish."
+        },
+        {
+          "fi": "Laura puhuu suomea hyvin.",
+          "en": "Laura speaks Finnish well."
+        }
+      ],
+      "compare": "*hyvin* (well) is not *hyvää* (good, as in Kiitos, hyvää). Puhun suomea *hyvin*.",
+      "practice": {
+        "question": "Say: I speak English well.",
+        "answer": "Puhun englantia hyvin."
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Say which languages you speak, which you speak a little, and which you speak well."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "lesson"
+}

@@ -1,0 +1,1410 @@
+{
+  "id": "k2-rev",
+  "unitId": "k2",
+  "order": 7,
+  "titleFi": "Kertaus",
+  "titleEn": "Review K0–K2",
+  "revision": 1,
+  "minutes": 20,
+  "prerequisiteIds": [
+    "k2-l6"
+  ],
+  "objectives": [
+    {
+      "id": "obj-k2-rev-fluency",
+      "canDo": "I can answer personal questions (from, live, languages, study) at normal speed without a model.",
+      "cefr": "A1 (aligned): Overall spoken interaction"
+    },
+    {
+      "id": "obj-k2-rev-mixed",
+      "canDo": "I can use asua, puhua, opiskella and olla in statements, negatives and questions."
+    }
+  ],
+  "authorNotes": [
+    "Cumulative: K0 sound length (tuli/tuuli) and hän/he items kept in circulation as suggested in the K0–K1 review.",
+    "Ruotsista / ruotsalainen in the listening passage were taught in the k2-l1 rule table and are in the glossary."
+  ],
+  "pages": [
+    {
+      "id": "k2-rev-p1",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b1",
+          "type": "heading",
+          "text": "Kertaus — Review K0–K2",
+          "level": 1
+        },
+        {
+          "id": "k2-rev-b2",
+          "type": "goals",
+          "items": [
+            "Answer personal questions at normal speed.",
+            "Mix K0–K2: olla, asua, puhua, opiskella — yes, no and questions."
+          ]
+        },
+        {
+          "id": "k2-rev-b3",
+          "type": "paragraph",
+          "text": "First a fast fluency round. Then mixed practice, listening, dictation, speaking and writing. Try every item before you look at any help.",
+          "helpIds": [
+            "h-k2-rev-three-verbs"
+          ]
+        },
+        {
+          "id": "k2-rev-b4",
+          "type": "warmup",
+          "prompt": "Warm-up both ways: say the Finnish for the English, then the English for the Finnish.",
+          "items": [
+            {
+              "fi": "Olen kotoisin Bangladeshista.",
+              "en": "I am from Bangladesh."
+            },
+            {
+              "fi": "Asun Kokkolassa.",
+              "en": "I live in Kokkola."
+            },
+            {
+              "fi": "Puhun vähän suomea.",
+              "en": "I speak a little Finnish."
+            },
+            {
+              "fi": "En puhu ruotsia.",
+              "en": "I don’t speak Swedish."
+            }
+          ]
+        },
+        {
+          "id": "k2-rev-b5",
+          "type": "callout",
+          "variant": "tip",
+          "title": "Fluency round",
+          "text": "Say your answer in your head before you tap. Go fast; these are all questions you know."
+        },
+        {
+          "id": "k2-rev-b6",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-1"
+        },
+        {
+          "id": "k2-rev-b7",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-2"
+        },
+        {
+          "id": "k2-rev-b8",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-3"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p2",
+      "revision": 1,
+      "width": 768,
+      "height": 2400,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b9",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-4"
+        },
+        {
+          "id": "k2-rev-b10",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-5"
+        },
+        {
+          "id": "k2-rev-b11",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-6"
+        },
+        {
+          "id": "k2-rev-b12",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-7"
+        },
+        {
+          "id": "k2-rev-b13",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-8"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p3",
+      "revision": 1,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b14",
+          "type": "heading",
+          "text": "Mixed practice",
+          "level": 2
+        },
+        {
+          "id": "k2-rev-b15",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-9"
+        },
+        {
+          "id": "k2-rev-b16",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-10"
+        },
+        {
+          "id": "k2-rev-b17",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-11"
+        },
+        {
+          "id": "k2-rev-b18",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-12"
+        },
+        {
+          "id": "k2-rev-b19",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-13"
+        },
+        {
+          "id": "k2-rev-b20",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-14"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p4",
+      "revision": 1,
+      "width": 768,
+      "height": 1900,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b21",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-15"
+        },
+        {
+          "id": "k2-rev-b22",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-16"
+        },
+        {
+          "id": "k2-rev-b23",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-17"
+        },
+        {
+          "id": "k2-rev-b24",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-18"
+        },
+        {
+          "id": "k2-rev-b25",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-19"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p5",
+      "revision": 2,
+      "width": 768,
+      "height": 2150,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b26",
+          "type": "heading",
+          "text": "Listening and dictation",
+          "level": 2
+        },
+        {
+          "id": "k2-rev-b27",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-20"
+        },
+        {
+          "id": "k2-rev-b28",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-21"
+        },
+        {
+          "id": "k2-rev-b29",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-22"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 600,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b30",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-23"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p6",
+      "revision": 2,
+      "width": 768,
+      "height": 2050,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b31",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-24"
+        },
+        {
+          "id": "k2-rev-b32",
+          "type": "heading",
+          "text": "Speaking (no model first)",
+          "level": 2
+        },
+        {
+          "id": "k2-rev-b33",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-25"
+        },
+        {
+          "id": "k2-rev-b34",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-26"
+        },
+        {
+          "id": "k2-rev-b35",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-27"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 750,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b36",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-28"
+        }
+      ]
+    },
+    {
+      "id": "k2-rev-p7",
+      "revision": 1,
+      "width": 768,
+      "height": 1200,
+      "layout": "standard",
+      "blocks": [
+        {
+          "id": "k2-rev-b37",
+          "type": "heading",
+          "text": "Personal writing",
+          "level": 2
+        },
+        {
+          "id": "k2-rev-b38",
+          "type": "exercise",
+          "exerciseId": "ex-k2-rev-29"
+        },
+        {
+          "id": "k2-rev-b39",
+          "type": "summary",
+          "title": "Before the test",
+          "items": [
+            "Mistä? – {Suome|sta}, {Bangladesh|ista} · *suomalainen, bangladeshilainen*",
+            "{asu|n} {puhu|n} {opiskele|n} … {asu|vat} {puhu|vat} {opiskele|vat}",
+            "{!En} puhu · {Puhu|t}{?ko}? · Missä / Mistä / Mitä / Kuka"
+          ]
+        }
+      ]
+    }
+  ],
+  "vocab": [],
+  "exercises": [
+    {
+      "id": "ex-k2-rev-1",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mistä … kotoisin? asks where you are from.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mistä sinä olet kotoisin?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Olen kotoisin Bangladeshista.",
+        "Asun Kokkolassa.",
+        "Puhun englantia."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-rev-2",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Missä … asut? asks where you live.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Missä sinä asut?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Bangladeshista.",
+        "Asun Kokkolassa.",
+        "Opiskelen suomea."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-3",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Puhutko? – Puhun (vähän).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Puhutko suomea?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Asun Suomessa.",
+        "Puhun vähän.",
+        "Kiitos, hyvää."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-4",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mitä opiskelet? – Opiskelen + subject.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mitä sinä opiskelet?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Opiskelija.",
+        "Opiskelen tietotekniikkaa.",
+        "Yliopisto."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-5",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-yes-no-answers"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Oletko? – Olen. Repeat the verb.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Oletko sinä opiskelija?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Olen.",
+        "Asun.",
+        "Puhun."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-rev-6",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-how-are-you"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mitä kuuluu? – Kiitos, hyvää.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mitä kuuluu?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Kiitos, hyvää.",
+        "Kokkolassa.",
+        "Suomesta."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-rev-7",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-names"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mikä sinun nimesi on? asks your name.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mikä sinun nimesi on?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Minun nimeni on Rahim.",
+        "Olen Bangladeshista.",
+        "Asun täällä."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-rev-8",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-fluency",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Fluency round: listen at normal speed and tap the best answer quickly.",
+      "hints": [],
+      "explanation": "Mitä kieltä? asks which language.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mitä kieltä sinä puhut?",
+      "question": "Choose the best answer.",
+      "options": [
+        "Puhun bengalia.",
+        "Olen bangladeshilainen.",
+        "Asun Dhakassa."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "ex-k2-rev-9",
+      "lessonId": "k2-rev",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "he → puhuvat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "puhua",
+      "cue": "he",
+      "sentence": "He ___ englantia.",
+      "acceptedAnswers": [
+        "puhuvat"
+      ]
+    },
+    {
+      "id": "ex-k2-rev-10",
+      "lessonId": "k2-rev",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "hän → asuu.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "asua",
+      "cue": "hän (Jussi)",
+      "sentence": "Jussi ___ Kokkolassa.",
+      "acceptedAnswers": [
+        "asuu"
+      ],
+      "mistakes": [
+        {
+          "match": "asu",
+          "feedback": "For hän double the vowel: asuu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-rev-11",
+      "lessonId": "k2-rev",
+      "kind": "ending",
+      "grading": "objective",
+      "skillIds": [
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write the verb.",
+      "hints": [],
+      "explanation": "me → opiskelemme.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "base": "opiskella",
+      "cue": "me",
+      "sentence": "Me ___ suomea.",
+      "acceptedAnswers": [
+        "opiskelemme"
+      ]
+    },
+    {
+      "id": "ex-k2-rev-12",
+      "lessonId": "k2-rev",
+      "kind": "fill-blank",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write the verb after ei.",
+      "hints": [],
+      "explanation": "ei + stem: ei puhu.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "sentence": "Rahim ei ___ ruotsia.",
+      "translation": "Rahim doesn’t speak Swedish.",
+      "acceptedAnswers": [
+        "puhu"
+      ],
+      "mistakes": [
+        {
+          "match": "puhuu",
+          "feedback": "After ei, drop the double vowel: ei puhu."
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-rev-13",
+      "lessonId": "k2-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-olla-present",
+        "sk-place-chunks"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write it in Finnish.",
+      "hints": [],
+      "explanation": "me → olemme. You can leave out me.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "We are at home.",
+      "acceptedAnswers": [
+        "Me olemme kotona.",
+        "Olemme kotona."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-14",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-sound-length",
+        "sk-listening"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Listen. Which word do you hear?",
+      "hints": [],
+      "explanation": "tuuli (wind) has a long uu. tuli (fire) has a short u. tulli (customs) has a long ll.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "tuuli",
+      "question": "Which word do you hear?",
+      "options": [
+        "tuli",
+        "tuuli",
+        "tulli"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-15",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-pronouns",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Two people = he. Choose the verb.",
+      "hints": [],
+      "explanation": "Rahim ja Sara = he (they) → asuvat.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Rahim ja Sara ___ Kokkolassa.",
+      "options": [
+        "asuu",
+        "asuvat",
+        "asumme"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-16",
+      "lessonId": "k2-rev",
+      "kind": "choice",
+      "grading": "objective",
+      "skillIds": [
+        "sk-noun-verb"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Noun or verb? Choose the word that fits.",
+      "hints": [],
+      "explanation": "Sara = hän; the verb is opiskelee.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "question": "Sara ___ suomea.",
+      "options": [
+        "opiskelija",
+        "opiskelee"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "ex-k2-rev-17",
+      "lessonId": "k2-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "What does it mean in English?",
+      "hints": [],
+      "explanation": "ei puhu = doesn’t speak.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "fi-en",
+      "source": "Laura ei puhu bengalia.",
+      "acceptedAnswers": [
+        "Laura doesn't speak Bengali.",
+        "Laura does not speak Bengali.",
+        "Laura doesn't speak Bangla.",
+        "Laura does not speak Bangla."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-18",
+      "lessonId": "k2-rev",
+      "kind": "translate",
+      "grading": "objective",
+      "skillIds": [
+        "sk-ko-question",
+        "sk-nationality"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Write the question in Finnish.",
+      "hints": [],
+      "explanation": "Oletko (sinä) suomalainen?",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "direction": "en-fi",
+      "source": "Are you Finnish?",
+      "acceptedAnswers": [
+        "Oletko sinä suomalainen?",
+        "Oletko suomalainen?",
+        "Oletteko te suomalainen?",
+        "Oletteko suomalainen?"
+      ]
+    },
+    {
+      "id": "ex-k2-rev-19",
+      "lessonId": "k2-rev",
+      "kind": "word-order",
+      "grading": "objective",
+      "skillIds": [
+        "sk-question-words",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Put the words in order to make the question.",
+      "hints": [],
+      "explanation": "Mistä + Sara + on + kotoisin.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "words": [
+        "Mistä",
+        "Sara",
+        "on",
+        "kotoisin"
+      ],
+      "translation": "Where is Sara from?",
+      "acceptedAnswers": [
+        "Mistä Sara on kotoisin?"
+      ]
+    },
+    {
+      "id": "ex-k2-rev-20",
+      "lessonId": "k2-rev",
+      "kind": "comprehension",
+      "grading": "objective",
+      "skillIds": [
+        "sk-listening"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "At the international office. Listen to the interview. Then answer. (The text appears after you answer.)",
+      "hints": [],
+      "explanation": "Ruotsista = from Sweden. Asun Kokkolassa. Puhun vähän. Opiskelen suomea.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "mode": "listen",
+      "passage": [
+        {
+          "fi": "Hyvää päivää! Mikä sinun nimesi on?",
+          "en": "Good day! What is your name?",
+          "speaker": "Office worker"
+        },
+        {
+          "fi": "Minun nimeni on Sara.",
+          "en": "My name is Sara.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Mistä sinä olet kotoisin?",
+          "en": "Where are you from?",
+          "speaker": "Office worker"
+        },
+        {
+          "fi": "Olen kotoisin Ruotsista. Olen ruotsalainen.",
+          "en": "I am from Sweden. I am Swedish.",
+          "speaker": "Sara"
+        },
+        {
+          "fi": "Missä sinä asut? Puhutko suomea?",
+          "en": "Where do you live? Do you speak Finnish?",
+          "speaker": "Office worker"
+        },
+        {
+          "fi": "Asun Kokkolassa. Puhun vähän. Opiskelen suomea yliopistossa.",
+          "en": "I live in Kokkola. A little. I study Finnish at the university.",
+          "speaker": "Sara"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Sara from?",
+          "options": [
+            "Sweden",
+            "Finland",
+            "Bangladesh"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "Where does she live?",
+          "options": [
+            "In Helsinki",
+            "In Kokkola",
+            "In Dhaka"
+          ],
+          "correctIndex": 1
+        },
+        {
+          "q": "How much Finnish does she speak?",
+          "options": [
+            "A little",
+            "Well",
+            "None"
+          ],
+          "correctIndex": 0
+        },
+        {
+          "q": "What does she study?",
+          "options": [
+            "Finnish",
+            "Information technology",
+            "Swedish"
+          ],
+          "correctIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "ex-k2-rev-21",
+      "lessonId": "k2-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Dictation: listen and write.",
+      "hints": [],
+      "explanation": "Mistä with ä; kotoisin with one t.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Mistä sinä olet kotoisin?",
+      "acceptedAnswers": [
+        "Mistä sinä olet kotoisin?"
+      ],
+      "translation": "Where are you from?"
+    },
+    {
+      "id": "ex-k2-rev-22",
+      "lessonId": "k2-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Dictation: listen and write.",
+      "hints": [],
+      "explanation": "Double m in asumme; kk and ss in Kokkolassa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Me asumme Kokkolassa.",
+      "acceptedAnswers": [
+        "Me asumme Kokkolassa."
+      ],
+      "translation": "We live in Kokkola."
+    },
+    {
+      "id": "ex-k2-rev-23",
+      "lessonId": "k2-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-verb-negative"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Dictation: listen and write.",
+      "hints": [],
+      "explanation": "ei + puhu (stem).",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Hän ei puhu ruotsia.",
+      "acceptedAnswers": [
+        "Hän ei puhu ruotsia."
+      ],
+      "translation": "She doesn’t speak Swedish."
+    },
+    {
+      "id": "ex-k2-rev-24",
+      "lessonId": "k2-rev",
+      "kind": "dictation",
+      "grading": "objective",
+      "skillIds": [
+        "sk-dictation",
+        "sk-verb-question"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Dictation: listen and write.",
+      "hints": [],
+      "explanation": "opiskelet + ko.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "audioFi": "Opiskeletko sinä suomea?",
+      "acceptedAnswers": [
+        "Opiskeletko sinä suomea?"
+      ],
+      "translation": "Do you study Finnish?"
+    },
+    {
+      "id": "ex-k2-rev-25",
+      "lessonId": "k2-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-origin-sta"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Olen kotoisin Bangladeshista.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mistä sinä olet kotoisin?",
+      "questionEn": "Where are you from?",
+      "modelAnswers": [
+        "Olen kotoisin Bangladeshista.",
+        "Olen bangladeshilainen."
+      ],
+      "rubric": [
+        "Understandable.",
+        "Correct verb ending.",
+        "A full sentence, spoken without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-26",
+      "lessonId": "k2-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-asua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Asun Kokkolassa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Missä sinä asut?",
+      "questionEn": "Where do you live?",
+      "modelAnswers": [
+        "Asun Kokkolassa.",
+        "Minä asun Suomessa."
+      ],
+      "rubric": [
+        "Understandable.",
+        "Correct verb ending.",
+        "A full sentence, spoken without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-27",
+      "lessonId": "k2-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-puhua"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Puhun vähän suomea.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Puhutko suomea?",
+      "questionEn": "Do you speak Finnish?",
+      "modelAnswers": [
+        "Puhun vähän suomea.",
+        "Puhun vähän. Puhun bengalia ja englantia."
+      ],
+      "rubric": [
+        "Understandable.",
+        "Correct verb ending.",
+        "A full sentence, spoken without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-28",
+      "lessonId": "k2-rev",
+      "kind": "oral",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-speaking",
+        "sk-opiskella"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Answer out loud without looking at a model. Then check.",
+      "hints": [],
+      "explanation": "Opiskelen tietotekniikkaa.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "questionFi": "Mitä sinä opiskelet?",
+      "questionEn": "What do you study?",
+      "modelAnswers": [
+        "Opiskelen tietotekniikkaa.",
+        "Opiskelen suomea yliopistossa."
+      ],
+      "rubric": [
+        "Understandable.",
+        "Correct verb ending.",
+        "A full sentence, spoken without reading."
+      ]
+    },
+    {
+      "id": "ex-k2-rev-29",
+      "lessonId": "k2-rev",
+      "kind": "handwritten",
+      "grading": "self-assessed",
+      "skillIds": [
+        "sk-handwriting"
+      ],
+      "prerequisiteIds": [
+        "k2-l1",
+        "k2-l2",
+        "k2-l3",
+        "k2-l4",
+        "k2-l5",
+        "k2-l6"
+      ],
+      "prompt": "Personal writing: write 5 sentences about you. Where you are from, where you live, which languages you speak (and don’t speak), and what you study.",
+      "hints": [],
+      "explanation": "Check each verb ending, -sta in the country word and -a after puhun/opiskelen.",
+      "difficulty": 1,
+      "stage": "independent",
+      "review": true,
+      "examEligible": false,
+      "modelAnswer": "Olen kotoisin Bangladeshista.\nAsun Kokkolassa.\nPuhun bengalia ja englantia.\nEn puhu ruotsia, mutta puhun vähän suomea.\nOpiskelen tietotekniikkaa yliopistossa.",
+      "rubric": [
+        "Correct verb endings (asun, puhun, opiskelen).",
+        "en + stem in the negative sentence.",
+        "Small letter for languages and nationality."
+      ],
+      "height": 320
+    }
+  ],
+  "help": [
+    {
+      "id": "h-k2-rev-three-verbs",
+      "lessonId": "k2-rev",
+      "title": "Three verbs, one pattern",
+      "conceptIds": [
+        "c-asua",
+        "c-puhua",
+        "c-opiskella",
+        "c-verb-negative",
+        "c-verb-question"
+      ],
+      "meaning": "*asua* (live), *puhua* (speak), *opiskella* (study) all take the same endings: -n, -t, double vowel, -mme, -tte, -vat.",
+      "why": "Find the stem (asu-, puhu-, opiskele-) and add the ending for the person. Negative: no-word + stem. Question: verb + -ko, first.",
+      "wordByWord": [
+        {
+          "fi": "asun",
+          "en": "I live"
+        },
+        {
+          "fi": "en asu",
+          "en": "I don’t live"
+        },
+        {
+          "fi": "Asutko",
+          "en": "do you live"
+        }
+      ],
+      "simpler": [
+        "Statement: asun. Not: en asu. Question: Asutko? Three shapes of one verb.",
+        "Stem first, then think: who? yes, no or question?"
+      ],
+      "examples": [
+        {
+          "fi": "Puhun suomea. – {!En} puhu ruotsia. – {Puhu|t}{?ko} englantia?",
+          "en": "I speak Finnish. – I don’t speak Swedish. – Do you speak English?"
+        },
+        {
+          "fi": "Sara {opiskele|e} suomea.",
+          "en": "Sara studies Finnish."
+        }
+      ],
+      "compare": "*opiskelee* (verb) vs *opiskelija* (noun); *Missä* (where) vs *Mistä* (from where).",
+      "practice": {
+        "question": "Write all three: puhua for minä — statement, negative, question (sinä).",
+        "answer": "puhun · en puhu · Puhutko?"
+      },
+      "reviewStatus": "ai-reviewed"
+    }
+  ],
+  "practiseNext": [
+    "Redo the items you missed tomorrow. Then take the K2 test."
+  ],
+  "reviewStatus": "ai-reviewed",
+  "kind": "review"
+}
