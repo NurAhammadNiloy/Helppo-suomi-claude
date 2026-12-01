@@ -224,12 +224,12 @@ textarea { min-height: 88px; width: 100%; }
 .mask-slot > .mask-content[data-hidden='true'] { visibility: hidden; user-select: none; -webkit-user-select: none; }
 .mask-cover {
   position: absolute; inset: 0; min-height: 0; padding: 0; margin: 0; border: 1px dashed #b9b2a2; border-radius: 5px;
-  background: var(--mask-bg); color: var(--mask-text); font-size: 11px; line-height: 1; overflow: hidden; cursor: pointer;
+  background: var(--mask-bg); color: var(--mask-text); font-size: 11px; line-height: 1; overflow: visible; white-space: nowrap; cursor: pointer;
   display: flex; align-items: center; justify-content: center; user-select: none; -webkit-user-select: none;
 }
 .mask-cover:hover { filter: brightness(0.97); }
 /* Enlarge hit area to 44px without changing layout. */
-.mask-cover::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+.mask-cover::after { content: ''; position: absolute; left: -8px; right: -8px; top: 50%; min-height: 44px; height: 44px; transform: translateY(-50%); }
 
 .goals { list-style: none; padding: 10px 14px; margin: 0; border-left: 4px solid var(--accent); background: var(--page-surface-2); border-radius: 0 8px 8px 0; }
 .goals li::before { content: '✓  '; color: var(--accent); font-weight: 700; }
@@ -253,6 +253,7 @@ textarea { min-height: 88px; width: 100%; }
 table.tb { border-collapse: collapse; width: 100%; font-size: 16px; }
 table.tb th, table.tb td { border-bottom: 1px solid var(--page-border); padding: 5px 8px; text-align: left; vertical-align: middle; }
 table.tb th { font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--page-muted); font-weight: 600; }
+table.tb img.vocab-img { width: 96px; max-height: 96px; object-fit: contain; }
 table.tb img { width: 52px; height: auto; border-radius: 4px; display: block; }
 .cell-fi { display: flex; align-items: center; gap: 4px; }
 
@@ -369,3 +370,11 @@ pre.payload { background: var(--surface-2); padding: 10px; border-radius: 8px; f
   .block-ask, .speak-group, .mask-cover::after { display: none !important; }
   .lesson-page[data-overflow='true'] { outline: none; }
 }
+
+/* UX-10: slow audio shows a small text badge */
+.speak-group .btn.has-slow { width: auto; padding: 0 8px; border-radius: 18px; gap: 3px; }
+.slow-badge { font-size: 11px; font-weight: 600; line-height: 1; }
+/* UX-04: Write mode state */
+.write-mode-wrap { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.mode-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 14px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 600; }
+.voice-steps { margin: 6px 0; padding-left: 20px; }

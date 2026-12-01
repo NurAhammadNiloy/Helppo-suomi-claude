@@ -105,6 +105,7 @@ function TutorSection() {
           <option value="en+bn">Simple English + Bengali (AI Bengali is not reviewed)</option>
         </select>
       </label>
+      <label className="row"><input type="checkbox" checked={!!s.showBengali} onChange={(e) => void saveSettings({ showBengali: e.target.checked })} /> Show Bengali translations (not yet checked by a person)</label>
       <div className="row"><button type="button" className="btn btn-primary" onClick={() => void saveConn()}>Save connection</button>{msg && <span role="status">{msg}</span>}</div>
       {consent && (
         <ConsentDialog

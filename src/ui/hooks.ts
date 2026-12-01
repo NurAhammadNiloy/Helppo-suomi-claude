@@ -61,3 +61,8 @@ export function useKeyboardInset(): number {
   }, []);
   return inset;
 }
+
+/** Bengali translations are hidden unless the learner turns them on in Settings. */
+export function useShowBengali(): boolean {
+  return !!useSettings().showBengali;
+}

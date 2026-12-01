@@ -7,7 +7,7 @@ import { Masked, useVisibility } from './visibility';
 import { SpeakButtons } from '@/ui/audio/SpeakButtons';
 import { IconAsk } from '@/ui/icons';
 import { ExerciseView } from '@/learning/exercises/ExerciseView';
-import { useExamActive } from '@/ui/hooks';
+import { useExamActive, useShowBengali } from '@/ui/hooks';
 
 export const BLOCK_LABEL: Record<Block['type'], string> = {
   heading: 'heading', goals: 'list of goals', warmup: 'warm-up', paragraph: 'paragraph', callout: 'note', dialogue: 'dialogue',
@@ -70,13 +70,15 @@ function HideToggles({ blockId }: { blockId: string }) {
   );
 }
 
+const NO_ASK = new Set<Block['type']>(['heading', 'goals', 'summary']);
+
 function BlockFrame({ block, ctx, children, toggles }: { block: Block; ctx: BlockCtx; children: ReactNode; toggles?: boolean }) {
   const ref = useRef<HTMLElement>(null);
   const exam = useExamActive();
   const title = blockTitle(block);
   return (
     <section ref={ref} className="block" data-block-id={block.id} data-block-type={block.type}>
-      {ctx.interactive && (
+      {ctx.interactive && !NO_ASK.has(block.type) && (
         <div className="block-ask" data-noexcerpt="true">
           <button
             type="button" className="btn" disabled={!!exam}
@@ -102,7 +104,8 @@ function VocabTable({ block, ctx }: { block: Extract<Block, { type: 'vocab' }>; 
   const items = block.vocabIds.map((id) => ctx.lesson.vocab.find((v) => v.id === id) ?? idx.vocab.get(id)).filter((v): v is VocabItem => !!v);
   const missing = block.vocabIds.filter((id) => !ctx.lesson.vocab.some((v) => v.id === id) && !idx.vocab.has(id));
   const anyImg = items.some((v) => v.illustrationId);
-  const anyBn = items.some((v) => v.bn);
+  const showBn = useShowBengali();
+  const anyBn = showBn && items.some((v) => v.bn);
   const chips = CHIP_UNITS.has(ctx.lesson.unitId);
   return (
     <>
@@ -113,7 +116,7 @@ function VocabTable({ block, ctx }: { block: Extract<Block, { type: 'vocab' }>; 
             {anyImg && <th scope="col"><span className="visually-hidden">Picture</span></th>}
             <th scope="col">Finnish</th>
             <th scope="col">English</th>
-            {anyBn && <th scope="col">বাংলা</th>}
+            {anyBn && <th scope="col">Bengali (unreviewed)</th>}
           </tr>
         </thead>
         <tbody>
@@ -122,8 +125,8 @@ function VocabTable({ block, ctx }: { block: Extract<Block, { type: 'vocab' }>; 
             const id = `${block.id}:${v.id}`;
             return (
               <tr key={v.id}>
-                {anyImg && <td style={{ width: 60 }}>{il?.url ? <img src={il.url} alt={il.alt} /> : null}</td>}
-                <td>
+                {anyImg && <td style={{ width: 108 }}>{il?.url ? <img className="vocab-img" src={il.url} alt={il.alt} /> : null}</td>}
+                <td style={plainText(v.fi).length <= 24 ? { whiteSpace: 'nowrap' } : undefined}>
                   <div className="cell-fi">
                     {ctx.interactive && <SpeakButtons text={v.fi} />}
                     {chips && POS_CHIP[v.pos] && (
@@ -351,7 +354,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
       return (
         <BlockFrame block={b} ctx={ctx}>
           <p style={{ fontWeight: 600 }}>{b.prompt}</p>
-          <div className="writing-lines" style={{ height: b.height }} role="img" aria-label="Handwriting area — write with Apple Pencil" data-writing-area={b.id} />
+          <div className="writing-lines" style={{ height: Math.max(b.height ?? 0, 160) }} role="img" aria-label="Handwriting area — write with Apple Pencil" data-writing-area={b.id} />
           {b.modelAnswer && (
             <div style={{ marginTop: 4 }} data-noexcerpt="true">
               <span className="muted">Model answer: </span>

@@ -40,11 +40,11 @@ export function SpeakButtons({ text, label, slow = true, repeat = false }: Props
       </button>
       {slow && (
         <button
-          type="button" className="btn btn-quiet" disabled={!ok} title={ok ? 'Listen slowly' : why}
+          type="button" className="btn btn-quiet has-slow" disabled={!ok} title={ok ? 'Listen slowly' : why}
           aria-label={ok ? `Listen slowly${suffix}` : `Listen slowly${suffix} — unavailable: ${why}`}
           onClick={() => speakFi(text, RATE_SLOW)}
         >
-          <IconSlow />
+          <IconSlow /><span className="slow-badge" aria-hidden="true">Slow</span>
         </button>
       )}
       {repeat && (

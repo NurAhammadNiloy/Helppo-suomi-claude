@@ -16,6 +16,8 @@ export type AppSettings = {
   /** Explanation language for the online teacher. */
   tutorLanguage: 'en' | 'en+bn';
   lastBackupAt?: number;
+  /** Show Bengali vocabulary translations (not yet checked by a person). Default off. */
+  showBengali?: boolean;
 };
 
 export const DEFAULT_SETTINGS: AppSettings = {

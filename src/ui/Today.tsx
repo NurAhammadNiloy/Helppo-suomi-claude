@@ -6,6 +6,28 @@ import { cardsRepo, mistakesRepo, positionRepo } from '@/storage/repos';
 import { dueCards } from '@/learning/scheduler';
 import { href } from './router';
 import { RecentNotesSlot } from './slots';
+import { useSpeechStatus } from './audio/SpeakButtons';
+import { RATE_SLOW, speakFi } from './audio/speech';
+
+function FinnishVoiceCard() {
+  const st = useSpeechStatus();
+  return (
+    <section className="card" aria-label="Finnish voice">
+      <h2 style={{ marginTop: 0, fontSize: 19 }}>Finnish voice</h2>
+      {st.voice ? (
+        <div className="row">
+          <span className="ok-text">Finnish voice ready</span>
+          <button type="button" className="btn" onClick={() => speakFi('Hei! Minä olen opiskelija.', RATE_SLOW)}>Test voice</button>
+        </div>
+      ) : st.loading ? <p className="muted" style={{ margin: 0 }}>Looking for a Finnish voice…</p> : (
+        <>
+          <p style={{ margin: '0 0 4px' }}>No Finnish voice found on this device. Listening tasks need it. To add one:</p>
+          <ol className="voice-steps"><li>iPad Settings → Accessibility → Spoken Content → Voices → Finnish (Satu)</li><li>Download the voice, then reopen this app.</li></ol>
+        </>
+      )}
+    </section>
+  );
+}
 
 export function Today() {
   const idx = getCourse();
@@ -57,6 +79,7 @@ export function Today() {
         )}
         {mistakes.length > 0 && <p style={{ marginBottom: 0 }}><a href={href({ name: 'review', tab: 'mistakes' })}>All mistakes</a></p>}
       </section>
+      <FinnishVoiceCard />
       <RecentNotesSlot />
     </div>
   );

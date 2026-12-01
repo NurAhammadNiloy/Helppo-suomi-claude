@@ -1,9 +1,15 @@
 /** Chapter / lesson navigation + bookmarks (A5). Used in the landscape sidebar and the portrait drawer. */
 import { useEffect, useState } from 'react';
 import type { Bookmark } from '@/contracts/learning';
-import { getCourse } from '@/content';
+import { getCourse, plainText } from '@/content';
 import { bookmarksRepo } from '@/storage/repos';
 import { href, type Route } from './router';
+
+function pageLabel(p: { blocks: { type: string; text?: string }[] }, i: number): string {
+  const h = p.blocks.find((b) => b.type === 'heading');
+  const t = h?.text ? plainText(h.text).trim() : '';
+  return t || `Page ${i + 1}`;
+}
 
 export function BookNav({ route, refreshKey, onNavigate }: { route: Route; refreshKey?: number; onNavigate?: () => void }) {
   const idx = getCourse();
@@ -32,7 +38,7 @@ export function BookNav({ route, refreshKey, onNavigate }: { route: Route; refre
                     {cur && (
                       <ul className="nav-list" style={{ paddingLeft: 14 }}>
                         {l.pages.map((p, i) => (
-                          <li key={p.id}><a href={href({ name: 'book', lessonId: l.id, pageId: p.id })} aria-current={route.name === 'book' && route.pageId === p.id ? 'page' : undefined}>Page {i + 1}</a></li>
+                          <li key={p.id}><a href={href({ name: 'book', lessonId: l.id, pageId: p.id })} aria-current={route.name === 'book' && route.pageId === p.id ? 'page' : undefined}>{pageLabel(p, i)}</a></li>
                         ))}
                       </ul>
                     )}

@@ -375,7 +375,7 @@ function HandwrittenExercise({ exercise: ex, mode, fixedPanel, onOutcome, maskPr
   const [modelShown, setModelShown] = useState(false);
   return (
     <ExerciseFrame ex={ex} p={p} fixedPanel={fixedPanel}>
-      <div className="writing-lines" style={{ height: ex.height }} aria-label="Handwriting area — write with Apple Pencil" role="img" data-writing-area={ex.id} />
+      <div className="writing-lines" style={{ height: Math.max(ex.height ?? 0, 160) }} aria-label="Handwriting area — write with Apple Pencil" role="img" data-writing-area={ex.id} />
       {mode === 'review' && <div className="muted" style={{ fontSize: 14 }}>Write on paper or in your Notebook, then compare.</div>}
       <div style={{ margin: '6px 0' }}>
         <strong>Model answer: </strong>

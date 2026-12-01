@@ -26,6 +26,7 @@ function isInsideSkipped(node: Node, root: Node): boolean {
   return false;
 }
 
+const NL = String.fromCharCode(1);
 const BLOCKISH = /^(div|p|li|tr|h[1-6]|section|figure|figcaption|table|ul|ol|dt|dd)$/;
 
 /** Visible text of an element (hidden masks and controls excluded), whitespace-collapsed. */
@@ -41,12 +42,16 @@ export function visibleText(root: Element): string {
     if (el !== root && skipEl(el)) return;
     const tag = el.tagName.toLowerCase();
     const blockish = BLOCKISH.test(tag) || tag === 'td' || tag === 'th';
+    const isLine = el.classList.contains('dialogue-line');
     if (blockish) out.push(' ');
+    if (isLine) out.push(NL);
     el.childNodes.forEach(walk);
+    if (el.classList.contains('speaker')) out.push(':');
+    if (isLine) out.push(NL);
     if (blockish) out.push(' ');
   };
   walk(root);
-  return out.join('').replace(/\s+/g, ' ').trim();
+  return out.join('').replace(/\s+/g, ' ').replace(new RegExp(' ?'+NL+'[ '+NL+']*', 'g'), '\n').trim();
 }
 
 /** Visible part of a selection range inside `root` (text inside masks is dropped even if selected). */

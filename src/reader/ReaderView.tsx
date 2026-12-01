@@ -8,7 +8,8 @@ import { PageHost } from './PageHost';
 import { SelectionAsk } from './SelectionAsk';
 import { VisibilityProvider, useVisibilityStore } from './visibility';
 import { bookmarksRepo, completedLessonsRepo, positionRepo } from '@/storage/repos';
-import { newId } from '@/storage/db';
+import { newId, kvGet, kvSet } from '@/storage/db';
+import { useToolSettings } from '@/ink/store/toolSettings';
 import { completeLesson } from '@/learning/record';
 import { href } from '@/ui/router';
 import { IconBookmark } from '@/ui/icons';
@@ -49,6 +50,16 @@ export function ReaderView({ lessonId, pageId, toolbar, onNewNote, Host = PageHo
   const [completedAt, setCompletedAt] = useState<number | undefined>();
   const [msg, setMsg] = useState<string | null>(null);
   const saveTimer = useRef<ReturnType<typeof setTimeout>>();
+  const [{ mode: toolMode }] = useToolSettings();
+  const [tipSeen, setTipSeen] = useState(true);
+  useEffect(() => {
+    void kvGet<boolean>('writeModeTipDismissed').then((v) => setTipSeen(!!v)).catch(() => undefined);
+  }, []);
+  const dismissTip = () => {
+    setTipSeen(true);
+    void kvSet('writeModeTipDismissed', true).catch(() => undefined);
+  };
+  const writing = toolMode === 'ink';
 
   useEffect(() => {
     void bookmarksRepo.all().then(setBookmarks).catch(() => undefined);
@@ -106,6 +117,7 @@ export function ReaderView({ lessonId, pageId, toolbar, onNewNote, Host = PageHo
     <VisibilityProvider api={vis}>
       <div className="reader-strip" role="toolbar" aria-label="Reading tools">
         {toolbar && <><div className="group" data-slot="ink-toolbar">{toolbar}</div><span className="sep" /></>}
+        {writing && <span className="mode-chip" role="status">Writing mode — Pencil writes on the page</span>}
         <div className="group" role="group" aria-label="Hide and reveal">
           <button type="button" className="btn btn-small" aria-pressed={m === 'hide-fi'} onClick={() => vis.setMode(m === 'hide-fi' ? 'both' : 'hide-fi')}>Hide Finnish</button>
           <button type="button" className="btn btn-small" aria-pressed={m === 'hide-en'} onClick={() => vis.setMode(m === 'hide-en' ? 'both' : 'hide-en')}>Hide English</button>
@@ -123,7 +135,10 @@ export function ReaderView({ lessonId, pageId, toolbar, onNewNote, Host = PageHo
         </div>
       </div>
       {msg && <div className="notice" role="status" style={{ marginBottom: 10 }}>{msg} <button type="button" className="link-btn" onClick={() => setMsg(null)}>Dismiss</button></div>}
-      <Host documentId={lesson.id} pages={pages} onVisiblePageChange={onVisible} />
+      {writing && !tipSeen && <div className="notice" role="status" style={{ marginBottom: 10 }}>Tip: in Writing mode your Apple Pencil writes on the page. Switch back to Reading mode to tap words or use Ask. <button type="button" className="link-btn" onClick={dismissTip}>Got it</button></div>}
+      <div className={writing ? 'write-mode-wrap' : undefined} data-write-mode={writing ? 'true' : 'false'}>
+        <Host documentId={lesson.id} pages={pages} onVisiblePageChange={onVisible} />
+      </div>
       <SelectionAsk lesson={lesson} />
       <section className="card" style={{ maxWidth: 768, margin: '24px auto 0' }} aria-label="End of lesson">
         <h2 style={{ marginTop: 0, fontSize: 20 }}>End of lesson</h2>

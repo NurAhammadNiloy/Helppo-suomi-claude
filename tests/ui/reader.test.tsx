@@ -35,8 +35,8 @@ describe('block rendering', () => {
     for (const t of ALL_TYPES) expect(types.has(t)).toBe(true);
     const kinds = new Set([...document.querySelectorAll('[data-kind]')].map((e) => e.getAttribute('data-kind')));
     expect(kinds.size).toBe(10);
-    // every block has an accessible Ask my teacher button
-    expect(screen.getAllByRole('button', { name: /^Ask my teacher about this/ }).length).toBe(document.querySelectorAll('[data-block-id]').length);
+    // every teaching block (not heading/goals/summary) has an accessible Ask my teacher button
+    expect(screen.getAllByRole('button', { name: /^Ask my teacher about this/ }).length).toBe(document.querySelectorAll('[data-block-id]:not([data-block-type="heading"]):not([data-block-type="goals"]):not([data-block-type="summary"])').length);
   });
 
   it('renders every page of every lesson in the real course without crashing', () => {
