@@ -289,6 +289,7 @@ figure.fig figcaption { font-size: 15px; color: var(--page-muted); margin-top: 4
 .ex-prompt { font-weight: 600; }
 .ex-body { margin: 6px 0; }
 .ex-controls { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.ex-panel:empty { background: transparent; } /* UX: empty boxes invisible; height kept so ink never moves */
 .ex-panel { height: 76px; overflow-y: auto; margin-top: 8px; padding: 6px 10px; border-radius: 8px; background: var(--surface-2); font-size: 15px; }
 .ex-panel[data-fixed='false'] { height: auto; min-height: 40px; }
 .ex-panel .fb-correct { color: var(--ok); font-weight: 650; }

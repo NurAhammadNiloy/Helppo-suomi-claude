@@ -45,7 +45,8 @@ export async function recordAttempt(i: RecordInput): Promise<Recorded> {
   let mistake: Mistake | undefined;
   if (shouldLogMistake(i.result)) {
     mistake = {
-      id: newId('mis'), exerciseId: ex.id, lessonId: ex.lessonId, prompt: i.promptText, learnerAnswer: i.answer,
+      // One open mistake per exercise (part): a repeat wrong answer updates it instead of duplicating.
+      id: `mis-${ex.id}${i.part !== undefined ? `-p${i.part}` : ''}`, exerciseId: ex.id, lessonId: ex.lessonId, prompt: i.promptText, learnerAnswer: i.answer,
       modelAnswer: i.modelAnswer, explanation: ex.explanation, category: ex.skillIds[0] ?? 'general', at: now, grading: ex.grading,
     };
     await mistakesRepo.add(mistake);

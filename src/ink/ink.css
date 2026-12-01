@@ -65,7 +65,10 @@
   gap: 6px;
   padding: 4px 8px;
   min-height: calc(var(--touch, 44px) + 8px);
-  overflow-x: auto;
+  /* UX-02: wrap to a second row instead of overflowing the iPad width (no sideways page scroll). */
+  flex-wrap: wrap;
+  max-width: 100%;
+  overflow-x: visible;
   scrollbar-width: none;
   background: var(--surface, #fbfaf7);
   border-bottom: 1px solid var(--border, #dedad2);

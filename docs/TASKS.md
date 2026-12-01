@@ -40,3 +40,10 @@ Development method: lead agent (A0) + specialist subagents with exclusive write 
 5. P1: selection resize/rotate, side-by-side book+note in wide landscape, drag-to-reorder note pages, dictation P1 kinds.
 6. Then K4–K9 in reviewed batches.
 - Generators used by authors lived in the session scratchpad (temporary); the JSON in content/ is now the source of truth.
+
+## K3 plan (agreed direction, 2026-12-01) — aligned to the learner's Suomen mestari 1 contents page (topics only, nothing copied)
+SM1 ch1–2 gaps to catch up in K3: weekdays; letter names/spelling (aakkoset); numbers > 10 + asking prices (hinnan kysyminen) + spoken numbers; consonant + intonation + diphthong pronunciation; **k-p-t gradation** (gentle rule intro, then verbtype-1 practice: type-1 examples: ymmärtää→ymmärrän, nukkua→nukun, lukea→luen, kirjoittaa→kirjoitan, ottaa→otan).
+SM1 ch3 topics: weather, seasons, months, times of day, adjectives, asking for help, personal details; t-plural.
+Genitive: K4 as planned unless the learner asks for K3 (decision pending).
+Size: ~8–9 lessons + rev + test; one author agent (Opus) + one reviewer-fixer (Opus); lead fits pages + deploys.
+UX review of k0-l1 in progress → apply its quick wins before/alongside K3.

@@ -33,6 +33,7 @@ export function usePractice(ex: Exercise, mode: PracticeMode, onOutcome?: (o: Pr
   const [overridden, setOverridden] = useState(false);
   const last = useRef<{ rec: Recorded; answer: string; part?: number } | null>(null);
   const done = useRef(false);
+  const wrongRef = useRef(0); // current wrong-try count for memoized callbacks
 
   const hints = ex.hints ?? [];
   const canHint = hints.length > 0 && hintsShown < hints.length && !solved && !revealed
@@ -74,9 +75,16 @@ export function usePractice(ex: Exercise, mode: PracticeMode, onOutcome?: (o: Pr
       finish({ result: 'correct', hinted: hintsShown > 0 });
     } else {
       setWrong((w) => w + 1);
+      // UX-01: the first wrong try gets a hint only (no answer); authored feedback (which may contain the
+      // answer) appears from the second try, so the learner retrieves before being told.
+      const firstTry = wrongRef.current === 0;
+      wrongRef.current += 1;
+      const firstHint = ex.hints[0];
       setFeedback({
         tone: 'wrong',
-        node: <><span className="fb-wrong">Not yet.</span> {g.feedback ?? g.diagnostic ?? 'Compare carefully: every letter and ending matters.'} {extra}</>,
+        node: firstTry
+          ? <><span className="fb-wrong">Not yet. Try once more.</span> {g.diagnostic ?? (firstHint ? `Hint: ${firstHint}` : 'Look at every letter and ending.')}</>
+          : <><span className="fb-wrong">Not yet.</span> {g.feedback ?? g.diagnostic ?? 'Compare carefully: every letter and ending matters.'} {extra}</>,
       });
     }
   }, [ex, save, finish, hintsShown]);
@@ -147,8 +155,7 @@ export function ExerciseFrame({ ex, p, fixedPanel = true, children, controls, wo
           </ol>
         )}
         {p.feedback && <div>{p.feedback.node}</div>}
-        {showWorked && (workedNote ?? <div><strong>Worked example:</strong> <span lang="fi">{modelAnswer(ex)}</span>. <RichText text={ex.explanation} /> Now type it yourself.</div>)}
-        {!p.feedback && !showWorked && p.hintsShown === 0 && !p.saveError && <span className="muted">Your feedback appears here.</span>}
+        {showWorked && (workedNote ?? <div><strong>Worked example:</strong> <span lang="fi">{modelAnswer(ex)}</span>{/[.!?]$/.test(modelAnswer(ex)) ? '' : '.'} <RichText text={ex.explanation} /> Now type it yourself.</div>)}
       </div>
     </div>
   );

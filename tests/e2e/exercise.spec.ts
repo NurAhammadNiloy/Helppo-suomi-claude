@@ -18,6 +18,10 @@ test.describe('Exercises + mistake log', () => {
     await bad.scrollIntoViewIfNeeded();
     await bad.getByRole('textbox', { name: 'Missing word' }).fill('opiskelija');
     await bad.getByRole('button', { name: 'Check', exact: true }).click();
+    // UX-01: first wrong try gives a hint only — the authored feedback (which can contain the answer) waits.
+    await expect(bad.locator('.ex-panel')).toContainText('Try once more');
+    await expect(bad.locator('.ex-panel')).not.toContainText('opiskelija is a person');
+    await bad.getByRole('button', { name: 'Check', exact: true }).click();
     await expect(bad.locator('.ex-panel')).toContainText('opiskelija is a person');
 
     // Reveal without answering: must NOT create a mistake.
