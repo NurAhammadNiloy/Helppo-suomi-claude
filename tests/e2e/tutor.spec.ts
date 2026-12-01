@@ -1,6 +1,6 @@
 /** Ask my teacher — offline/authored path (HELP-01, 02, 04 geometry, 05). No online tutor is configured. */
 import { expect, test } from '@playwright/test';
-import { boxes, gotoApp, readStore } from './helpers';
+import { boxes, gotoApp, pageMenu, readStore, turnToPageWith } from './helpers';
 
 test.describe('Ask my teacher (offline)', () => {
   test('block Ask on k0-l5 dialogue: excerpt + authored help; simpler ×2 differ; honest free-text; no geometry change', async ({ page }) => {
@@ -11,6 +11,7 @@ test.describe('Ask my teacher (offline)', () => {
     await gotoApp(page, '#/book/k0-l5');
     const pages = page.locator('.lesson-page');
     await expect(pages.first()).toBeVisible();
+    await turnToPageWith(page, '[data-block-id="k0-l5-b4"]');
     const before = await boxes(page.locator('[data-ink-page-id]'));
     const scrollBefore = await page.evaluate(() => {
       const el = document.querySelector('.ink-doc') as HTMLElement | null;
@@ -65,8 +66,9 @@ test.describe('Ask my teacher (offline)', () => {
 
   test('HELP-07: hidden translation is not leaked into the Ask excerpt', async ({ page }) => {
     await gotoApp(page, '#/book/k0-l5');
-    await page.getByRole('button', { name: 'Hide English', exact: true }).click();
-    const block = page.locator('[data-block-id="k0-l5-b4"]');
+    await (await pageMenu(page)).getByRole('button', { name: 'Hide English', exact: true }).click();
+    await page.keyboard.press('Escape');
+    const block = await turnToPageWith(page, '[data-block-id="k0-l5-b4"]');
     const hiddenEn = (await block.locator('[data-hidden="true"]').allTextContents()).map((s) => s.trim()).filter((s) => s.length > 4);
     expect(hiddenEn.length).toBeGreaterThan(0);
     await block.locator('.block-ask button').first().click();
@@ -76,13 +78,14 @@ test.describe('Ask my teacher (offline)', () => {
 
   test('HELP-09: save an explanation locally, reload, it persists with its anchor; clear history', async ({ page }) => {
     await gotoApp(page, '#/book/k0-l5');
+    await turnToPageWith(page, '[data-block-id="k0-l5-b4"]');
     await page.locator('[data-block-id="k0-l5-b4"] .block-ask button').first().click();
     const sheet = page.getByTestId('tutor-sheet');
     await sheet.getByRole('button', { name: 'Why is this ending used?' }).click();
     await sheet.getByRole('button', { name: 'Save explanation' }).first().click();
     await expect(sheet.getByText('Saved on this iPad')).toBeVisible();
     await page.reload();
-    await expect(page.locator('.lesson-page').first()).toBeVisible();
+    await expect(page.locator('[data-block-id="k0-l5-b4"]')).toBeVisible();
     const saved = await readStore(page, 'explanations');
     expect(saved).toHaveLength(1);
     const rec = JSON.stringify(saved[0]);

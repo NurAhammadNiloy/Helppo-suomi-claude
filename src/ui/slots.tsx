@@ -50,7 +50,7 @@ export function NotebookSlot(): ReactNode {
 }
 
 export function ReaderToolbarSlot({ documentId }: { documentId: string }): ReactNode {
-  return <InkToolbar target={inkHandleFor(documentId)} />;
+  return <InkToolbar target={inkHandleFor(documentId)} floating />;
 }
 
 export function RecentNotesSlot(): ReactNode {

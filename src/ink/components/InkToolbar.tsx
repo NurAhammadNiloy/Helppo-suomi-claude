@@ -68,6 +68,11 @@ export type InkToolbarProps = {
   className?: string;
   /** Extra controls appended at the end of the strip (e.g. page options). */
   children?: ReactNode;
+  /**
+   * Floating variant (textbook reader): only a prominent Write toggle (+ save status) sits in place; the
+   * tools appear as a floating palette while Write is on. Requires showModeToggle.
+   */
+  floating?: boolean;
 };
 
 function ToolButton(props: { label: string; icon: string; active?: boolean; disabled?: boolean; onClick(): void; children?: ReactNode }) {
@@ -87,11 +92,12 @@ function ToolButton(props: { label: string; icon: string; active?: boolean; disa
   );
 }
 
-export function InkToolbar({ target, showModeToggle = true, className, children }: InkToolbarProps) {
+export function InkToolbar({ target, showModeToggle = true, className, children, floating = false }: InkToolbarProps) {
   const [settings, set] = useToolSettings();
   const view = useInkViewState(target);
   const [popover, setPopover] = useState<Popover>(null);
   const rootRef = useRef<HTMLDivElement>(null);
+  const paletteRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!popover) return;
@@ -125,7 +131,8 @@ export function InkToolbar({ target, showModeToggle = true, className, children 
   const colors = styleTool === 'highlighter' ? HIGHLIGHTER_COLORS : PEN_COLORS;
   const widths = styleTool === 'highlighter' ? HIGHLIGHTER_WIDTHS : styleTool === 'pencil' ? PENCIL_WIDTHS : PEN_WIDTHS;
   const h = () => target.current;
-  const rootRect = popover ? rootRef.current?.getBoundingClientRect() : undefined;
+  const anchorEl = floating ? paletteRef.current ?? rootRef.current : rootRef.current;
+  const rootRect = popover ? anchorEl?.getBoundingClientRect() : undefined;
   const popStyle = rootRect ? { top: rootRect.bottom + 4, left: Math.max(8, rootRect.left + 8) } : undefined;
   const setStyle = (t: InkTool, v: { color: string; width: number }) => {
     const patch: Partial<ToolSettings> = {};
@@ -133,19 +140,8 @@ export function InkToolbar({ target, showModeToggle = true, className, children 
     set(patch);
   };
 
-  return (
-    <div ref={rootRef} className={`ink-toolbar${className ? ` ${className}` : ''}`} role="toolbar" aria-label="Writing tools">
-      {showModeToggle && (
-        <div className="ink-segment" role="group" aria-label="Mode">
-          <button type="button" className={`ink-seg${settings.mode === 'read' ? ' ink-seg--on' : ''}`} aria-pressed={settings.mode === 'read'} onClick={() => set({ mode: 'read' })}>
-            <Icon name="read" size={20} /> Read
-          </button>
-          <button type="button" className={`ink-seg${settings.mode === 'ink' ? ' ink-seg--on' : ''}`} aria-pressed={settings.mode === 'ink'} onClick={() => set({ mode: 'ink' })}>
-            <Icon name="write" size={20} /> Write
-          </button>
-        </div>
-      )}
-
+  const tools = (
+    <>
       <div className={`ink-group${inkMode ? '' : ' ink-group--dim'}`} role="group" aria-label="Tools">
         <ToolButton label="Pen" icon="pen" active={inkMode && tool === 'pen'} onClick={() => pickTool('pen')} />
         <ToolButton label="Pencil" icon="pencil" active={inkMode && tool === 'pencil'} onClick={() => pickTool('pencil')} />
@@ -225,9 +221,48 @@ export function InkToolbar({ target, showModeToggle = true, className, children 
         </button>
       </div>
 
+    </>
+  );
+
+  return (
+    <div ref={rootRef} className={`ink-toolbar${floating ? ' ink-toolbar--floating' : ''}${className ? ` ${className}` : ''}`} role="toolbar" aria-label="Writing tools">
+      {showModeToggle && floating && (
+        <button
+          type="button"
+          className="ink-write-toggle"
+          aria-pressed={settings.mode === 'ink'}
+          title={settings.mode === 'ink' ? 'Writing: Apple Pencil writes on the page. Tap to go back to reading.' : 'Write on the page with Apple Pencil'}
+          onClick={() => set({ mode: settings.mode === 'ink' ? 'read' : 'ink' })}
+        >
+          <Icon name="write" size={20} /> Write
+        </button>
+      )}
+      {showModeToggle && !floating && (
+        <div className="ink-segment" role="group" aria-label="Mode">
+          <button type="button" className={`ink-seg${settings.mode === 'read' ? ' ink-seg--on' : ''}`} aria-pressed={settings.mode === 'read'} onClick={() => set({ mode: 'read' })}>
+            <Icon name="read" size={20} /> Read
+          </button>
+          <button type="button" className={`ink-seg${settings.mode === 'ink' ? ' ink-seg--on' : ''}`} aria-pressed={settings.mode === 'ink'} onClick={() => set({ mode: 'ink' })}>
+            <Icon name="write" size={20} /> Write
+          </button>
+        </div>
+      )}
+
+      {floating ? (
+        <>
+          <SaveStatusIndicator compact />
+          {inkMode && (
+            <div ref={paletteRef} className="ink-palette" role="group" aria-label="Pen tools">
+              {tools}
+            </div>
+          )}
+        </>
+      ) : (
+        tools
+      )}
       {children}
-      <div className="ink-toolbar-spacer" />
-      <SaveStatusIndicator compact />
+      {!floating && <div className="ink-toolbar-spacer" />}
+      {!floating && <SaveStatusIndicator compact />}
 
       {popover === 'style' && (
         <div className="ink-popover" style={popStyle} role="dialog" aria-label={`${styleTool} colour and width`}>

@@ -21,9 +21,9 @@
   "pages": [
     {
       "id": "k1-l3-p1",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -58,7 +58,16 @@
               "en": "Laura is a teacher."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b4",
           "type": "dialogue",
@@ -93,7 +102,16 @@
               "speaker": "Sara"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b5",
           "type": "heading",
@@ -117,9 +135,9 @@
     },
     {
       "id": "k1-l3-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -175,7 +193,16 @@
             }
           ],
           "explanation": "No minä! The ending -n shows the person, so minä can be left out. This works with minä, sinä, me and te, but not with hän or he."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b9",
           "type": "rule",
@@ -261,9 +288,9 @@
     },
     {
       "id": "k1-l3-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2000,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -312,7 +339,16 @@
           "variant": "warning",
           "title": "Not yet",
           "text": "For now, use *olla* with one person + a noun (*Minä olen opiskelija.*) or with places (*Me olemme kotona.*). “We are students” needs a new ending, which comes later."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b13",
           "type": "heading",
@@ -328,7 +364,16 @@
           "id": "k1-l3-b15",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b16",
           "type": "exercise",
@@ -343,9 +388,9 @@
     },
     {
       "id": "k1-l3-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -357,7 +402,16 @@
           "id": "k1-l3-b19",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b20",
           "type": "exercise",
@@ -367,7 +421,16 @@
           "id": "k1-l3-b21",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-8"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b22",
           "type": "exercise",
@@ -377,9 +440,9 @@
     },
     {
       "id": "k1-l3-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -391,7 +454,16 @@
           "id": "k1-l3-b24",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b25",
           "type": "exercise",
@@ -401,7 +473,16 @@
           "id": "k1-l3-b26",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-13"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b27",
           "type": "exercise",
@@ -411,9 +492,9 @@
     },
     {
       "id": "k1-l3-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -426,12 +507,30 @@
           "id": "k1-l3-b29",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b30",
           "type": "exercise",
           "exerciseId": "ex-k1-l3-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l3-p6-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l3-b31",
           "type": "heading",

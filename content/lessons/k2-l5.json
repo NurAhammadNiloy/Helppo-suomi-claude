@@ -25,9 +25,9 @@
   "pages": [
     {
       "id": "k2-l5-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -62,7 +62,16 @@
               "en": "I study IT."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b4",
           "type": "dialogue",
@@ -143,7 +152,16 @@
               ]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b5",
           "type": "heading",
@@ -170,9 +188,9 @@
     },
     {
       "id": "k2-l5-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1950,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -237,7 +255,16 @@
             }
           ],
           "explanation": "The second part is positive again, so opiskelen keeps its ending."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b10",
           "type": "rule",
@@ -333,9 +360,9 @@
     },
     {
       "id": "k2-l5-p3",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -353,7 +380,16 @@
           "id": "k2-l5-b15",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b16",
           "type": "exercise",
@@ -363,7 +399,16 @@
           "id": "k2-l5-b17",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p3-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b18",
           "type": "exercise",
@@ -380,7 +425,7 @@
       "id": "k2-l5-p3-b",
       "revision": 1,
       "width": 768,
-      "height": 650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -392,9 +437,9 @@
     },
     {
       "id": "k2-l5-p4",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -406,7 +451,16 @@
           "id": "k2-l5-b22",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b23",
           "type": "exercise",
@@ -416,7 +470,16 @@
           "id": "k2-l5-b24",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p4-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b25",
           "type": "exercise",
@@ -433,7 +496,7 @@
       "id": "k2-l5-p4-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -445,9 +508,9 @@
     },
     {
       "id": "k2-l5-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -459,7 +522,16 @@
           "id": "k2-l5-b29",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b30",
           "type": "exercise",
@@ -477,7 +549,7 @@
       "id": "k2-l5-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 1150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -489,16 +561,25 @@
     },
     {
       "id": "k2-l5-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1550,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k2-l5-b33",
           "type": "exercise",
           "exerciseId": "ex-k2-l5-19"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l5-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l5-b34",
           "type": "heading",

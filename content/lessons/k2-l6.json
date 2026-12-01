@@ -25,9 +25,9 @@
   "pages": [
     {
       "id": "k2-l6-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1700,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -62,7 +62,16 @@
               "en": "Where are you from?"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b4",
           "type": "dialogue",
@@ -148,7 +157,7 @@
       "id": "k2-l6-p2",
       "revision": 1,
       "width": 768,
-      "height": 1200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -179,9 +188,9 @@
     },
     {
       "id": "k2-l6-p3",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -241,7 +250,16 @@
             }
           ],
           "explanation": "A question word at the start already makes a question, so no -ko."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b10",
           "type": "rule",
@@ -308,7 +326,16 @@
               "en": "Do you live in Helsinki? – No, I don’t."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b11",
           "type": "table",
@@ -374,9 +401,9 @@
     },
     {
       "id": "k2-l6-p4",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -394,7 +421,16 @@
           "id": "k2-l6-b15",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b16",
           "type": "exercise",
@@ -404,7 +440,16 @@
           "id": "k2-l6-b17",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p4-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b18",
           "type": "exercise",
@@ -421,7 +466,7 @@
       "id": "k2-l6-p4-b",
       "revision": 1,
       "width": 768,
-      "height": 650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -433,9 +478,9 @@
     },
     {
       "id": "k2-l6-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2350,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -447,7 +492,16 @@
           "id": "k2-l6-b22",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b23",
           "type": "exercise",
@@ -457,7 +511,16 @@
           "id": "k2-l6-b24",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p5-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b25",
           "type": "exercise",
@@ -474,7 +537,7 @@
       "id": "k2-l6-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -486,9 +549,9 @@
     },
     {
       "id": "k2-l6-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -500,7 +563,16 @@
           "id": "k2-l6-b29",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b30",
           "type": "exercise",
@@ -510,9 +582,9 @@
     },
     {
       "id": "k2-l6-p7",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -525,12 +597,30 @@
           "id": "k2-l6-b32",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-18"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p7-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b33",
           "type": "exercise",
           "exerciseId": "ex-k2-l6-19"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l6-p7-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l6-b34",
           "type": "exercise",
@@ -542,7 +632,7 @@
       "id": "k2-l6-p8",
       "revision": 1,
       "width": 768,
-      "height": 1000,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {

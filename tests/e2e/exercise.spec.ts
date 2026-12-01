@@ -1,21 +1,19 @@
 import { expect, test } from '@playwright/test';
-import { gotoApp, readStore } from './helpers';
+import { gotoApp, readStore, turnToPageWith } from './helpers';
 
 test.describe('Exercises + mistake log', () => {
   test('fill-blank correct and incorrect give feedback; wrong one is logged; Show answer logs nothing', async ({ page }) => {
     await gotoApp(page, '#/book/k0-l5');
 
     // Correct: "Minä olen ___." → opiskelija
-    const ok = page.locator('[data-exercise-id="ex-k0-l5-3"]');
-    await ok.scrollIntoViewIfNeeded();
+    const ok = await turnToPageWith(page, '[data-exercise-id="ex-k0-l5-3"]');
     await ok.getByRole('textbox', { name: 'Missing word' }).fill('opiskelija');
     await ok.getByRole('button', { name: 'Check', exact: true }).click();
     await expect(ok.locator('.ex-panel')).toContainText(/correct|right|well done|yes/i);
     await expect(ok.getByRole('textbox', { name: 'Missing word' })).toBeDisabled();
 
     // Incorrect with a known common mistake: "Minä ___ suomea." → opiskelija (should be opiskelen)
-    const bad = page.locator('[data-exercise-id="ex-k0-l5-15"]');
-    await bad.scrollIntoViewIfNeeded();
+    const bad = await turnToPageWith(page, '[data-exercise-id="ex-k0-l5-15"]');
     await bad.getByRole('textbox', { name: 'Missing word' }).fill('opiskelija');
     await bad.getByRole('button', { name: 'Check', exact: true }).click();
     // UX-01: first wrong try gives a hint only — the authored feedback (which can contain the answer) waits.
@@ -25,8 +23,7 @@ test.describe('Exercises + mistake log', () => {
     await expect(bad.locator('.ex-panel')).toContainText('opiskelija is a person');
 
     // Reveal without answering: must NOT create a mistake.
-    const rev = page.locator('[data-exercise-id="ex-k0-l5-15"]').page().locator('[data-kind="translate"]').first();
-    await rev.scrollIntoViewIfNeeded();
+    const rev = await turnToPageWith(page, '[data-kind="translate"]');
     const revId = await rev.getAttribute('data-exercise-id');
     await rev.getByRole('button', { name: 'Show answer', exact: true }).click();
     await expect(rev.locator('.ex-panel')).not.toContainText('Your feedback appears here.');

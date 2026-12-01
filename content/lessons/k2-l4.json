@@ -25,9 +25,9 @@
   "pages": [
     {
       "id": "k2-l4-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2350,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -62,7 +62,16 @@
               "en": "I am a student."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b4",
           "type": "dialogue",
@@ -156,7 +165,16 @@
               ]
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b5",
           "type": "heading",
@@ -179,9 +197,9 @@
     },
     {
       "id": "k2-l4-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -241,7 +259,16 @@
             }
           ],
           "explanation": "One sentence with the noun, one with the verb. Both are correct and both are useful."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b9",
           "type": "rule",
@@ -313,7 +340,16 @@
               "en": "Rahim is a student."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p2-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b10",
           "type": "callout",
@@ -355,9 +391,9 @@
     },
     {
       "id": "k2-l4-p3",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -375,7 +411,16 @@
           "id": "k2-l4-b14",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b15",
           "type": "exercise",
@@ -385,7 +430,16 @@
           "id": "k2-l4-b16",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p3-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b17",
           "type": "exercise",
@@ -402,7 +456,7 @@
       "id": "k2-l4-p3-b",
       "revision": 1,
       "width": 768,
-      "height": 650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -414,9 +468,9 @@
     },
     {
       "id": "k2-l4-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -428,7 +482,16 @@
           "id": "k2-l4-b21",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b22",
           "type": "exercise",
@@ -438,7 +501,16 @@
           "id": "k2-l4-b23",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b24",
           "type": "exercise",
@@ -453,21 +525,39 @@
     },
     {
       "id": "k2-l4-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k2-l4-b26",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-14"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b27",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p5-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b28",
           "type": "heading",
@@ -485,7 +575,7 @@
       "id": "k2-l4-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -497,9 +587,9 @@
     },
     {
       "id": "k2-l4-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1000,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -512,7 +602,16 @@
           "id": "k2-l4-b32",
           "type": "exercise",
           "exerciseId": "ex-k2-l4-18"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l4-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l4-b33",
           "type": "exercise",

@@ -20,9 +20,9 @@
   "pages": [
     {
       "id": "k0-l3-p1",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -57,7 +57,16 @@
               "en": "pen"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b4",
           "type": "dialogue",
@@ -125,9 +134,9 @@
     },
     {
       "id": "k0-l3-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -149,7 +158,16 @@
             "v-k0-mato",
             "v-k0-matto"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b8",
           "type": "rule",
@@ -217,9 +235,9 @@
     },
     {
       "id": "k0-l3-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -287,7 +305,16 @@
           "id": "k0-l3-b13",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b14",
           "type": "exercise",
@@ -302,9 +329,9 @@
     },
     {
       "id": "k0-l3-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -317,7 +344,16 @@
           "id": "k0-l3-b17",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b18",
           "type": "exercise",
@@ -327,7 +363,16 @@
           "id": "k0-l3-b19",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b20",
           "type": "exercise",
@@ -337,16 +382,25 @@
     },
     {
       "id": "k0-l3-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k0-l3-b21",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-8"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b22",
           "type": "heading",
@@ -357,7 +411,16 @@
           "id": "k0-l3-b23",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b24",
           "type": "exercise",
@@ -372,9 +435,9 @@
     },
     {
       "id": "k0-l3-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -392,7 +455,16 @@
           "id": "k0-l3-b28",
           "type": "exercise",
           "exerciseId": "ex-k0-l3-13"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l3-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l3-b29",
           "type": "exercise",

@@ -20,9 +20,9 @@
   "pages": [
     {
       "id": "k0-rev-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -56,7 +56,16 @@
           "id": "k0-rev-b5",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b6",
           "type": "exercise",
@@ -66,7 +75,16 @@
           "id": "k0-rev-b7",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-3"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b8",
           "type": "exercise",
@@ -76,9 +94,9 @@
     },
     {
       "id": "k0-rev-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -90,7 +108,16 @@
           "id": "k0-rev-b10",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b11",
           "type": "heading",
@@ -131,9 +158,9 @@
     },
     {
       "id": "k0-rev-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -145,12 +172,30 @@
           "id": "k0-rev-b16",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-10"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b17",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-18"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b18",
           "type": "exercise",
@@ -160,9 +205,9 @@
     },
     {
       "id": "k0-rev-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1800,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -175,7 +220,16 @@
           "id": "k0-rev-b20",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-12"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b21",
           "type": "exercise",
@@ -190,9 +244,9 @@
     },
     {
       "id": "k0-rev-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -223,12 +277,30 @@
           "id": "k0-rev-b25",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b26",
           "type": "exercise",
           "exerciseId": "ex-k0-rev-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-rev-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-rev-b27",
           "type": "exercise",

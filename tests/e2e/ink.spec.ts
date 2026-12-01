@@ -3,7 +3,7 @@
  * Covers INK-05 (undo/redo), INK-06 (hide/reveal geometry), INK-07 (Saved → reload).
  */
 import { expect, test } from '@playwright/test';
-import { boxes, canvasInk, drawStroke, gotoApp, inkStrokeCounts, total, waitSaved, watchErrors } from './helpers';
+import { boxes, canvasInk, drawStroke, gotoApp, inkStrokeCounts, pageMenu, total, waitSaved, watchErrors } from './helpers';
 
 const PAGE1 = 'lesson:k1-l3-p1';
 
@@ -49,14 +49,15 @@ test.describe('Ink on lesson pages (synthetic mouse)', () => {
     const pageBoxes = page.locator('[data-ink-page-id]');
     const before = await boxes(pageBoxes);
     const inkBefore = await canvasInk(p1);
-    // Hide/reveal controls must work while in Write mode.
-    await page.getByRole('button', { name: 'Hide English', exact: true }).click();
+    // Hide/reveal controls (page menu) must work while in Write mode.
+    const menu = await pageMenu(page);
+    await menu.getByRole('button', { name: 'Hide English', exact: true }).click();
     expect(await boxes(pageBoxes)).toEqual(before);
-    await page.getByRole('button', { name: 'Reveal all', exact: true }).click();
+    await menu.getByRole('button', { name: 'Reveal all', exact: true }).click();
     expect(await boxes(pageBoxes)).toEqual(before);
-    await page.getByRole('button', { name: 'Hide Finnish', exact: true }).click();
+    await menu.getByRole('button', { name: 'Hide Finnish', exact: true }).click();
     expect(await boxes(pageBoxes)).toEqual(before);
-    await page.getByRole('button', { name: 'Show both', exact: true }).click();
+    await menu.getByRole('button', { name: 'Show both', exact: true }).click();
     expect(await boxes(pageBoxes)).toEqual(before);
     expect(await canvasInk(p1)).toBe(inkBefore);
     expect((await inkStrokeCounts(page))[PAGE1]).toBe(1);

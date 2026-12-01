@@ -3,7 +3,7 @@
  */
 // React components
 export { InkDocumentView } from './components/InkDocumentView';
-export type { InkDocumentHandle, InkDocumentViewProps, InkDocumentViewState } from './components/InkDocumentView';
+export type { BookState, InkDocumentHandle, InkDocumentViewProps, InkDocumentViewState } from './components/InkDocumentView';
 export { InkToolbar, useInkViewState } from './components/InkToolbar';
 export type { InkToolbarProps } from './components/InkToolbar';
 export { SaveStatusIndicator } from './components/SaveStatusIndicator';

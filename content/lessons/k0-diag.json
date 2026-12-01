@@ -17,9 +17,9 @@
   "pages": [
     {
       "id": "k0-diag-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -47,7 +47,16 @@
           "id": "k0-diag-b4",
           "type": "exercise",
           "exerciseId": "ex-k0-diag-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-diag-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-diag-b5",
           "type": "exercise",
@@ -57,7 +66,16 @@
           "id": "k0-diag-b6",
           "type": "exercise",
           "exerciseId": "ex-k0-diag-3"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-diag-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-diag-b7",
           "type": "exercise",
@@ -67,9 +85,9 @@
     },
     {
       "id": "k0-diag-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1900,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -81,7 +99,16 @@
           "id": "k0-diag-b9",
           "type": "exercise",
           "exerciseId": "ex-k0-diag-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-diag-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-diag-b10",
           "type": "exercise",
@@ -98,7 +125,7 @@
       "id": "k0-diag-p3",
       "revision": 1,
       "width": 768,
-      "height": 1200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {

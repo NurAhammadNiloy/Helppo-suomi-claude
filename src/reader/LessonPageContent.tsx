@@ -7,6 +7,7 @@ import { useCallback, useLayoutEffect, useRef, useState, type ReactNode } from '
 import { createPortal } from 'react-dom';
 import type { Block, Lesson, PageDefinition } from '@/contracts/content';
 import { BlockView, type BlockCtx } from './blocks';
+import { getCourse } from '@/content';
 import { measurePage } from './overflow';
 import { buildAnchor, visibleText } from '@/tutor/anchor';
 import { useTutor } from '@/tutor/TutorContext';
@@ -68,12 +69,13 @@ export function LessonPageContent({ lesson, page, interactive = true, extraLayer
   };
 
   const ctx: BlockCtx = { lesson, page, interactive, onAsk };
+  const folio = pageFolio(lesson, page.id);
   const showDevFlag = import.meta.env.DEV && overflow.overflow && !printMode;
   return (
     <div
       ref={pageRef} className={`lesson-page${import.meta.env.DEV && !printMode ? ' dev-check' : ''}${printMode ? ' print-mode' : ''}`}
       style={{ width: page.width, height: page.height }}
-      data-page-id={page.id} data-page-height={page.height} data-overflow={overflow.overflow ? 'true' : 'false'}
+      data-page-id={page.id} data-unit={lesson.unitId} data-page-height={page.height} data-overflow={overflow.overflow ? 'true' : 'false'}
       data-content-height={overflow.contentHeight} lang="en"
       onClick={onClick}
     >
@@ -81,9 +83,16 @@ export function LessonPageContent({ lesson, page, interactive = true, extraLayer
       <div ref={innerRef} className="page-inner">
         {page.blocks.map((b) => <BlockView key={b.id} block={b} ctx={ctx} />)}
       </div>
+      <div className="page-head" aria-hidden="true">
+        <span className="page-head-unit">{folio.unitLabel}</span>
+        <span className="page-head-lesson">{lesson.titleFi}</span>
+      </div>
+      <div className="page-tab" aria-hidden="true" style={{ top: 132 + folio.unitOrder * 86 }}>
+        <span>{folio.unitShort}</span>
+      </div>
       <div className="page-footer" aria-hidden="true">
-        <span>{lesson.titleFi}</span>
-        <span>{lesson.pages.findIndex((p) => p.id === page.id) + 1} / {lesson.pages.length}</span>
+        <span className="page-footer-lesson">{lesson.titleEn}</span>
+        <span className="page-folio">{folio.bookPage}</span>
       </div>
       {extraLayer && <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>{extraLayer}</div>}
       {tap && typeof document !== 'undefined' && createPortal(
@@ -92,4 +101,37 @@ export function LessonPageContent({ lesson, page, interactive = true, extraLayer
       )}
     </div>
   );
+}
+
+type Folio = { unitLabel: string; unitShort: string; unitOrder: number; bookPage: number };
+const folioCache = new Map<string, Folio>();
+/** Running-header data: unit name, thumb-tab position and the page number counted through the whole book. */
+export function pageFolio(lesson: Lesson, pageId: string): Folio {
+  const key = `${lesson.id}/${pageId}`;
+  const hit = folioCache.get(key);
+  if (hit) return hit;
+  let unitLabel = '';
+  let unitOrder = 0;
+  let bookPage = lesson.pages.findIndex((p) => p.id === pageId) + 1;
+  try {
+    const c = getCourse();
+    const unit = c.course.units.find((u) => u.id === lesson.unitId);
+    if (unit) {
+      unitLabel = `Kappale ${unit.order} \u2002${unit.titleFi}`;
+      unitOrder = unit.order;
+    }
+    let n = 0;
+    for (const l of c.orderedLessons) {
+      if (l.id === lesson.id) {
+        bookPage = n + l.pages.findIndex((p) => p.id === pageId) + 1;
+        break;
+      }
+      n += l.pages.length;
+    }
+  } catch {
+    /* fixture lessons outside the course */
+  }
+  const f = { unitLabel, unitShort: String(unitOrder), unitOrder: Math.min(9, Math.max(0, unitOrder)), bookPage };
+  folioCache.set(key, f);
+  return f;
 }

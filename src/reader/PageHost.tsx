@@ -5,13 +5,16 @@
  */
 import { createRef, type RefObject } from 'react';
 import type { InkPageSpec } from '@/contracts/ink';
-import { InkDocumentView, type InkDocumentHandle } from '@/ink';
+import { InkDocumentView, type BookState, type InkDocumentHandle } from '@/ink';
 
 export type PageHostProps = {
   documentId: string;
   pages: InkPageSpec[];
   onVisiblePageChange?: (inkPageId: string) => void;
   initialInkPageId?: string;
+  /** 'book' = page / spread view with page turns (textbook reader); default 'scroll'. */
+  layout?: 'scroll' | 'book';
+  onBookStateChange?: (s: BookState) => void;
 };
 
 const handles = new Map<string, RefObject<InkDocumentHandle | null>>();
@@ -25,7 +28,7 @@ export function inkHandleFor(documentId: string): RefObject<InkDocumentHandle | 
   return r;
 }
 
-export function PageHost({ documentId, pages, onVisiblePageChange, initialInkPageId }: PageHostProps) {
+export function PageHost({ documentId, pages, onVisiblePageChange, initialInkPageId, layout, onBookStateChange }: PageHostProps) {
   return (
     <InkDocumentView
       key={documentId}
@@ -34,6 +37,8 @@ export function PageHost({ documentId, pages, onVisiblePageChange, initialInkPag
       pages={pages}
       initialInkPageId={initialInkPageId}
       onVisiblePageChange={onVisiblePageChange}
+      layout={layout}
+      onBookStateChange={onBookStateChange}
       ariaLabel="Textbook pages"
       className="page-host"
     />

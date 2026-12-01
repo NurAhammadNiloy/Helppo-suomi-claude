@@ -24,9 +24,9 @@
   "pages": [
     {
       "id": "k1-l1-p1",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 1950,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -61,7 +61,16 @@
               "en": "Sorry. / Excuse me."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b4",
           "type": "dialogue",
@@ -106,7 +115,16 @@
               "speaker": "Laura"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b5",
           "type": "dialogue",
@@ -144,9 +162,9 @@
     },
     {
       "id": "k1-l1-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -169,7 +187,16 @@
             "v-k1-kiitos-hyvaa",
             "v-k1-enta-sinulle"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b8",
           "type": "breakdown",
@@ -230,9 +257,9 @@
     },
     {
       "id": "k1-l1-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -295,7 +322,16 @@
               "en": "Bye! (everyday)"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b12",
           "type": "image",
@@ -323,7 +359,16 @@
           "id": "k1-l1-b15",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b16",
           "type": "exercise",
@@ -338,9 +383,9 @@
     },
     {
       "id": "k1-l1-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2350,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -352,7 +397,16 @@
           "id": "k1-l1-b19",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-5"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b20",
           "type": "exercise",
@@ -362,7 +416,16 @@
           "id": "k1-l1-b21",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-7"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b22",
           "type": "exercise",
@@ -372,9 +435,9 @@
     },
     {
       "id": "k1-l1-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -387,12 +450,30 @@
           "id": "k1-l1-b24",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b25",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-10"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b26",
           "type": "exercise",
@@ -402,9 +483,9 @@
     },
     {
       "id": "k1-l1-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -422,7 +503,16 @@
           "id": "k1-l1-b29",
           "type": "exercise",
           "exerciseId": "ex-k1-l1-13"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l1-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l1-b30",
           "type": "exercise",

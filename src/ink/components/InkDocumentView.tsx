@@ -1,5 +1,10 @@
 /**
- * InkDocumentView — vertical continuous scroll of fixed LOGICAL pages with an ink layer.
+ * InkDocumentView — fixed LOGICAL pages with an ink layer, in one of two layouts:
+ *  - 'scroll' (default, notebook): vertical continuous scroll.
+ *  - 'book' (textbook reader): one page (portrait) or a two-page spread (landscape) fitted to the view,
+ *    turned with a finger swipe, the keyboard (left/right) or the handle (nextPage/prevPage). Pages that are not
+ *    on the current spread stay mounted but hidden off-screen (layout checks and ink handles keep working).
+ *    Zoom (pinch, double-tap, toolbar) scales the spread; above zoom 1 the view pans natively.
  *
  * Layout: everything (pages, gaps, padding) is in logical units × scale, scale = fitWidth × zoom
  * (zoom 0.5–3). Page content is rendered at logical size inside a wrapper scaled with a CSS
@@ -42,6 +47,12 @@ export const DOC_SIDE_PAD = 12;
 export const DOC_TOP_PAD = 16;
 export const DOC_PAGE_GAP = 24;
 export const DOC_BOTTOM_PAD = 48;
+/** Book layout margins in CSS px (room for the turn arrows and the page indicator). */
+export const BOOK_PAD_X = 58;
+export const BOOK_PAD_TOP = 14;
+export const BOOK_PAD_BOTTOM = 60;
+
+export type BookState = { pageIndex: number; spreadStart: number; perSpread: 1 | 2; pageCount: number };
 
 export type InkDocumentViewState = InkViewState & { zoom: number };
 
@@ -52,6 +63,9 @@ export type InkDocumentHandle = {
   setZoom(z: number): void;
   getZoom(): number;
   scrollToPage(inkPageId: string): void;
+  /** Book layout: turn to the next / previous page or spread (no-op in scroll layout). */
+  nextPage(): void;
+  prevPage(): void;
   undo(): void;
   redo(): void;
   readonly canUndo: boolean;
@@ -77,6 +91,9 @@ export type InkDocumentViewProps = {
   forceMode?: InkMode;
   /** Accessible name of the scroll region. */
   ariaLabel?: string;
+  layout?: 'scroll' | 'book';
+  /** Book layout: current page / spread changed. */
+  onBookStateChange?(s: BookState): void;
 };
 
 type PinchState = {
@@ -91,6 +108,7 @@ type PinchState = {
 
 type PageBoxProps = {
   spec: InkPageSpec;
+  side?: 'left' | 'right' | 'single' | 'hidden';
   top: number;
   left: number;
   scale: number;
@@ -99,21 +117,29 @@ type PageBoxProps = {
   notice: boolean;
 };
 
-const PageBox = memo(function PageBox({ spec, top, left, scale, mounted, controller, notice }: PageBoxProps) {
+const PageBox = memo(function PageBox({ spec, side, top, left, scale, mounted, controller, notice }: PageBoxProps) {
+  const hidden = side === 'hidden';
   const style: CSSProperties = {
-    left: left * scale,
-    top: top * scale,
+    left: hidden ? -100000 : left * scale,
+    top: hidden ? 0 : top * scale,
     width: spec.width * scale,
     height: spec.height * scale,
     background: paperCssBackground(spec.paper),
   };
   return (
-    <div className="ink-page" data-ink-page-id={spec.inkPageId} style={style} aria-label={spec.label}>
+    <div
+      className={`ink-page${side ? ` ink-page--${side}` : ''}`}
+      data-ink-page-id={spec.inkPageId}
+      style={style}
+      aria-label={spec.label}
+      aria-hidden={hidden || undefined}
+    >
       {spec.renderContent && (
         <div className="ink-page-content" style={{ width: spec.width, height: spec.height, transform: `scale(${scale})` }}>
           {spec.renderContent()}
         </div>
       )}
+      {(side === 'left' || side === 'right') && <div className="ink-gutter" aria-hidden="true" />}
       {mounted && <InkPageLayer controller={controller} spec={spec} scale={scale} />}
       {notice && (
         <div className="ink-revision-notice" role="note">
@@ -131,7 +157,8 @@ function isEditableTarget(t: EventTarget | null): boolean {
 }
 
 export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProps>(function InkDocumentView(props, ref) {
-  const { documentId, pages, initialInkPageId, onVisiblePageChange, className, forceMode, ariaLabel } = props;
+  const { documentId, pages, initialInkPageId, onVisiblePageChange, className, forceMode, ariaLabel, onBookStateChange } = props;
+  const book = props.layout === 'book';
   const scrollerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
 
@@ -189,14 +216,43 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
     return { tops: out, total: y - DOC_PAGE_GAP + DOC_BOTTOM_PAD };
   }, [pages]);
 
-  const fit = fitWidthScale(viewport.width || 768, logicalWidth);
-  const scale = fit * zoom;
+  // ---- book layout: current page and spread
+  const [pageIndex, setPageIndex] = useState(() => Math.max(0, pages.findIndex((p) => p.inkPageId === initialInkPageId)));
+  const [turn, setTurn] = useState<'next' | 'prev' | null>(null);
+  const perSpread: 1 | 2 = book && pages.length > 1 && viewport.width > viewport.height * 1.05 ? 2 : 1;
+  const safeIndex = Math.min(pageIndex, Math.max(0, pages.length - 1));
+  const spreadStart = perSpread === 2 ? safeIndex - (safeIndex % 2) : safeIndex;
+  const spreadEnd = Math.min(pages.length - 1, spreadStart + perSpread - 1);
+  const pageW = Math.max(1, ...pages.map((p) => p.width));
+  const spreadW = perSpread * pageW;
+  const spreadH = Math.max(1, ...pages.slice(spreadStart, spreadEnd + 1).map((p) => p.height));
+
+  let scale: number;
+  let contentW: number;
+  let contentH = 0;
+  let contentLeft: number;
+  let contentTop = 0;
+  let sizer = { width: 0, height: 0 };
+  if (book) {
+    const availW = Math.max(100, (viewport.width || 768) - 2 * BOOK_PAD_X);
+    const availH = Math.max(100, (viewport.height || 1024) - BOOK_PAD_TOP - BOOK_PAD_BOTTOM);
+    scale = Math.min(availW / spreadW, availH / spreadH) * zoom;
+    contentW = spreadW * scale;
+    contentH = spreadH * scale;
+    contentLeft = Math.max(BOOK_PAD_X, ((viewport.width || 768) - contentW) / 2);
+    contentTop = BOOK_PAD_TOP + Math.max(0, (availH - contentH) / 2);
+    sizer = { width: Math.max(viewport.width, contentW + 2 * contentLeft), height: Math.max(viewport.height, contentTop + contentH + BOOK_PAD_BOTTOM) };
+  } else {
+    scale = fitWidthScale(viewport.width || 768, logicalWidth) * zoom;
+    contentW = logicalWidth * scale;
+    contentLeft = centeringMargin(viewport.width, contentW);
+  }
   const scaleRef = useRef(scale);
   scaleRef.current = scale;
-  const contentW = logicalWidth * scale;
-  const contentLeft = centeringMargin(viewport.width, contentW);
   const contentLeftRef = useRef(contentLeft);
   contentLeftRef.current = contentLeft;
+  const contentTopRef = useRef(contentTop);
+  contentTopRef.current = contentTop;
 
   // persisted zoom preference per document
   useEffect(() => {
@@ -247,6 +303,7 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
           scrollerOrigin: { x: r.left, y: r.top },
           scroll: { left: el.scrollLeft, top: el.scrollTop },
           contentLeft: contentLeftRef.current,
+          contentTop: contentTopRef.current,
           scale: scaleRef.current,
         });
         pendingAnchor.current = { doc, client };
@@ -263,10 +320,10 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
     if (!el || !a) return;
     pendingAnchor.current = null;
     const r = el.getBoundingClientRect();
-    const s = anchoredScroll({ doc: a.doc, client: a.client, scrollerOrigin: { x: r.left, y: r.top }, contentLeft, scale });
+    const s = anchoredScroll({ doc: a.doc, client: a.client, scrollerOrigin: { x: r.left, y: r.top }, contentLeft, contentTop, scale });
     el.scrollLeft = s.scrollLeft;
     el.scrollTop = s.scrollTop;
-  }, [scale, contentLeft]);
+  }, [scale, contentLeft, contentTop]);
 
   // ---------------------------------------------------------------- visibility / virtualization
   const [range, setRange] = useState({ first: 0, last: Math.min(pages.length - 1, 1) });
@@ -274,6 +331,16 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
   const computeRange = useCallback(() => {
     const el = scrollerRef.current;
     if (!el || !pages.length) return;
+    if (book) {
+      setRange((r) => (r.first === spreadStart && r.last === spreadEnd ? r : { first: spreadStart, last: spreadEnd }));
+      const id = pages[perSpread === 2 ? spreadStart : safeIndex]!.inkPageId;
+      controller.currentPageId = id;
+      if (id !== lastVisible.current) {
+        lastVisible.current = id;
+        onVisibleRef.current?.(id);
+      }
+      return;
+    }
     const s = scaleRef.current;
     const top = el.scrollTop / s;
     const bottom = (el.scrollTop + (el.clientHeight || 800)) / s;
@@ -305,7 +372,13 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
       lastVisible.current = visibleId;
       onVisibleRef.current?.(visibleId);
     }
-  }, [pages, tops, controller]);
+  }, [pages, tops, controller, book, spreadStart, spreadEnd, perSpread, safeIndex]);
+
+  const onBookRef = useRef(onBookStateChange);
+  onBookRef.current = onBookStateChange;
+  useEffect(() => {
+    if (book) onBookRef.current?.({ pageIndex: safeIndex, spreadStart, perSpread, pageCount: pages.length });
+  }, [book, safeIndex, spreadStart, perSpread, pages.length]);
 
   useLayoutEffect(() => {
     computeRange();
@@ -359,18 +432,141 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
     (id: string) => {
       const el = scrollerRef.current;
       const i = pages.findIndex((p) => p.inkPageId === id);
-      if (!el || i < 0) return;
+      if (i < 0) return;
+      if (book) {
+        setPageIndex((cur) => {
+          if (cur !== i) setTurn(i > cur ? 'next' : 'prev');
+          return i;
+        });
+        return;
+      }
+      if (!el) return;
       el.scrollTop = Math.max(0, (tops.tops[i]! - DOC_TOP_PAD) * scaleRef.current);
       computeRange();
     },
-    [pages, tops, computeRange],
+    [pages, tops, computeRange, book],
   );
+
+  const perSpreadRef = useRef(perSpread);
+  perSpreadRef.current = perSpread;
+  const turnBy = useCallback(
+    (dir: 1 | -1) => {
+      if (!book) return;
+      setPageIndex((cur) => {
+        const step = perSpreadRef.current;
+        const start = step === 2 ? cur - (cur % 2) : cur;
+        const next = Math.min(pages.length - 1, Math.max(0, start + dir * step));
+        if (next === start) return cur;
+        setTurn(dir > 0 ? 'next' : 'prev');
+        return next;
+      });
+    },
+    [book, pages.length],
+  );
+  const turnRef = useRef(turnBy);
+  turnRef.current = turnBy;
+  // A turned page always starts at its top-left corner.
+  useLayoutEffect(() => {
+    if (!book) return;
+    const el = scrollerRef.current;
+    if (el) {
+      el.scrollTop = 0;
+      el.scrollLeft = 0;
+    }
+  }, [book, spreadStart]);
+  useEffect(() => {
+    if (!turn) return;
+    const t = setTimeout(() => setTurn(null), 400);
+    return () => clearTimeout(t);
+  }, [turn, spreadStart]);
+
+  // Book: keyboard left/right (and PageUp/PageDown) turn pages when focus is not in a text field.
+  useEffect(() => {
+    if (!book) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey || isEditableTarget(e.target)) return;
+      const el = scrollerRef.current;
+      if (!el || !el.isConnected) return;
+      if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+        e.preventDefault();
+        turnBy(1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+        e.preventDefault();
+        turnBy(-1);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [book, turnBy]);
+
+  // Book: one-finger horizontal swipe turns the page; double-tap toggles zoom. Touch events are used (not
+  // pointer events) because Safari may cancel pointer streams it pans. The ink router never captures
+  // finger touches in pen-only mode, so this works in Read mode and in Pencil-only Write mode.
+  useEffect(() => {
+    const el = scrollerRef.current;
+    if (!book || !el) return;
+    let start: { x: number; y: number; t: number } | null = null;
+    let lastTap: { x: number; y: number; t: number } | null = null;
+    const isStylus = (t: Touch) => (t as Touch & { touchType?: string }).touchType === 'stylus';
+    const onStart = (e: TouchEvent) => {
+      if (e.touches.length !== 1 || isStylus(e.touches[0]!)) {
+        start = null;
+        return;
+      }
+      const s = controller.getSettings();
+      if (s.mode === 'ink' && s.fingerDrawing) {
+        start = null;
+        return;
+      }
+      const t = e.touches[0]!;
+      start = { x: t.clientX, y: t.clientY, t: Date.now() };
+    };
+    const onEnd = (e: TouchEvent) => {
+      const st = start;
+      start = null;
+      if (!st || e.touches.length > 0) return;
+      const t = e.changedTouches[0];
+      if (!t) return;
+      const dx = t.clientX - st.x;
+      const dy = t.clientY - st.y;
+      const dt = Date.now() - st.t;
+      if (zoomRef.current <= 1.01 && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4 && dt < 900) {
+        turnRef.current(dx < 0 ? 1 : -1);
+        lastTap = null;
+        return;
+      }
+      if (Math.abs(dx) < 12 && Math.abs(dy) < 12 && dt < 300) {
+        const target = e.target as HTMLElement | null;
+        if (target?.closest?.('button, a, input, select, textarea, label, [data-fi-word], .mask-cover')) {
+          lastTap = null;
+          return;
+        }
+        const now = Date.now();
+        if (lastTap && now - lastTap.t < 320 && Math.hypot(t.clientX - lastTap.x, t.clientY - lastTap.y) < 40) {
+          lastTap = null;
+          e.preventDefault();
+          applyZoomRef.current(zoomRef.current > 1.05 ? 1 : 2, { x: t.clientX, y: t.clientY });
+          return;
+        }
+        lastTap = { x: t.clientX, y: t.clientY, t: now };
+      }
+    };
+    el.addEventListener('touchstart', onStart, { passive: true });
+    el.addEventListener('touchend', onEnd, { passive: false });
+    return () => {
+      el.removeEventListener('touchstart', onStart);
+      el.removeEventListener('touchend', onEnd);
+    };
+  }, [book, controller]);
   const initialDone = useRef(false);
   useLayoutEffect(() => {
     if (initialDone.current || !viewport.width) return;
     initialDone.current = true;
     if (initialInkPageId) scrollToPage(initialInkPageId);
   }, [viewport.width, initialInkPageId, scrollToPage]);
+
+  const applyZoomRef = useRef(applyZoom);
+  applyZoomRef.current = applyZoom;
 
   // ---------------------------------------------------------------- pointer routing + pinch
   const pinch = useRef<PinchState | null>(null);
@@ -449,6 +645,8 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
       setZoom: (z) => applyZoom(z),
       getZoom: () => zoomRef.current,
       scrollToPage,
+      nextPage: () => turnBy(1),
+      prevPage: () => turnBy(-1),
       undo: () => void controller.undo(),
       redo: () => void controller.redo(),
       get canUndo() {
@@ -468,8 +666,50 @@ export const InkDocumentView = forwardRef<InkDocumentHandle, InkDocumentViewProp
         return () => viewListeners.current.delete(fn);
       },
     }),
-    [applyZoom, scrollToPage, controller],
+    [applyZoom, scrollToPage, controller, turnBy],
   );
+
+  if (book) {
+    const sideOf = (i: number): PageBoxProps['side'] => {
+      if (i < spreadStart || i > spreadEnd) return 'hidden';
+      if (perSpread === 1) return 'single';
+      return i === spreadStart ? 'left' : 'right';
+    };
+    return (
+      <div
+        ref={scrollerRef}
+        className={`ink-doc ink-doc--book ink-doc--${mode}${className ? ` ${className}` : ''}`}
+        role="region"
+        aria-label={ariaLabel ?? (mode === 'ink' ? 'Pages, writing mode' : 'Pages, reading mode')}
+        data-ink-mode={mode}
+        data-spread={perSpread}
+        style={{ overflow: zoom > 1.01 ? 'auto' : 'hidden' }}
+      >
+        <div className="ink-book-sizer" style={{ width: sizer.width, height: sizer.height }}>
+          <div
+            ref={contentRef}
+            className="ink-doc-content ink-book-spread"
+            data-turn={turn ?? undefined}
+            style={{ position: 'absolute', left: contentLeft, top: contentTop, width: contentW, height: contentH }}
+          >
+            {pages.map((spec, i) => (
+              <PageBox
+                key={spec.inkPageId}
+                spec={spec}
+                side={sideOf(i)}
+                top={0}
+                left={i === spreadEnd && perSpread === 2 && i !== spreadStart ? pageW : 0}
+                scale={scale}
+                mounted={i >= mountedFrom && i <= mountedTo}
+                controller={controller}
+                notice={!!controller.getHandle(spec.inkPageId)?.revisionMismatch}
+              />
+            ))}
+          </div>
+        </div>
+      </div>
+    );
+  }
 
   const contentStyle: CSSProperties = {
     width: contentW,

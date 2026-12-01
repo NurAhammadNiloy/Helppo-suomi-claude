@@ -97,7 +97,7 @@ test.describe('Data safety', () => {
     test.skip(/internal error|Load failed/i.test(navError), `Cannot verify offline navigation in Playwright ${browserName}: ${navError}`);
     expect(navError).toBe('');
     await expect(page.locator('header.topbar')).toBeVisible();
-    await expect(page.locator('.lesson-page').first()).toBeVisible();
+    await expect(page.locator('.ink-page:not(.ink-page--hidden) .lesson-page').first()).toBeVisible();
     await context.setOffline(false);
   });
 });

@@ -21,7 +21,8 @@ Static TypeScript + React 18 app built with Vite 5, installed as a PWA (vite-plu
 | `tests/` | per role | Vitest unit/integration; `tests/e2e` Playwright (A6) |
 
 ## Page model
-- Every page (textbook or notebook) has fixed LOGICAL dimensions: width **768**, height per page (notebook 1024; textbook pages declare `height` in content, 600–2400).
+- Every page (textbook or notebook) has fixed LOGICAL dimensions: width **768**, height per page (notebook 1024; textbook pages are a uniform **768 × 1086** book page, A4 proportion — repaginated by `scripts/repaginate.py` from a `scripts/measure-pages.mjs` WebKit measurement; the contract still allows 600–2400 for exception pages).
+- The textbook reader uses `InkDocumentView layout="book"`: one page (portrait) or a two-page spread (landscape) fitted to the view, turned by finger swipe (touch events; finger touches are never captured for ink in pen-only mode), edge arrows or ←/→. Off-spread pages stay mounted, hidden off-screen (`.ink-page--hidden`). The notebook keeps the vertical `scroll` layout.
 - The page is rendered at logical size and scaled for presentation (`scale = viewportWidth / 768 × zoom`). Ink is stored in logical units; pointer client coords are mapped through the inverse page transform (`getBoundingClientRect` of the page box ÷ scale).
 - Textbook content is immutable; ink lives in `InkPage` records with id `lesson:<pageId>` and stores `contentRevision`. If a page's content revision changes, the old ink is kept and pinned to its revision (shown with a notice) — never silently moved.
 - Hide/reveal masks content inside fixed slots (no reflow); hidden text is `aria-hidden` and not selectable.

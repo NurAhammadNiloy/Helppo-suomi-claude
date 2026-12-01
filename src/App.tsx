@@ -87,10 +87,12 @@ export function App() {
   }, [drawer]);
 
   const printing = route.name === 'print';
-  const showSidebar = wide && !printing;
+  // The open book uses the whole width (two-page spread in landscape); chapters stay in the drawer.
+  const reading = route.name === 'book' && !!route.lessonId;
+  const showSidebar = wide && !printing && !reading;
   return (
     <TutorProviderUI>
-      <div className="shell">
+      <div className={`shell${reading ? ' shell--reading' : ''}`}>
         <header className="topbar no-print">
           {!showSidebar && !printing && (
             <button type="button" className="btn btn-quiet icon-btn" aria-label="Open chapters and lessons" aria-expanded={drawer} onClick={() => setDrawer(true)}><IconMenu /></button>
@@ -101,12 +103,13 @@ export function App() {
               <a key={d.name} href={href(d.to)} aria-current={route.name === d.name || (d.name === 'book' && route.name === 'print') ? 'page' : undefined}>{d.label}</a>
             ))}
           </nav>
+          {reading && <div id="topbar-reader-slot" className="topbar-reader" />}
           <OfflineBadge />
           <a className="btn btn-quiet icon-btn" href={href({ name: 'settings' })} aria-label="Settings" aria-current={route.name === 'settings' ? 'page' : undefined}><IconSettings /></a>
         </header>
         <div className="shell-body">
           {showSidebar && <aside className="sidebar no-print"><BookNav route={route} refreshKey={bmKey} /></aside>}
-          <main className="main" id="main">
+          <main className={`main${reading ? ' main--book' : ''}`} id="main">
             <ExamInProgressBanner route={route} />
             <Main route={route} bumpBookmarks={() => setBmKey((k) => k + 1)} />
           </main>

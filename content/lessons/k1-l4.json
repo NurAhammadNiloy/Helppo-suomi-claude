@@ -21,9 +21,9 @@
   "pages": [
     {
       "id": "k1-l4-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -58,7 +58,16 @@
               "en": "Once more, please."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b4",
           "type": "dialogue",
@@ -90,7 +99,16 @@
               "speaker": "Rahim"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b5",
           "type": "heading",
@@ -121,9 +139,9 @@
     },
     {
       "id": "k1-l4-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -142,7 +160,16 @@
           "id": "k1-l4-b10",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b11",
           "type": "exercise",
@@ -152,7 +179,16 @@
           "id": "k1-l4-b12",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p2-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b13",
           "type": "heading",
@@ -176,9 +212,9 @@
     },
     {
       "id": "k1-l4-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -214,7 +250,16 @@
               "speaker": "Rahim"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b16",
           "type": "breakdown",
@@ -290,9 +335,9 @@
     },
     {
       "id": "k1-l4-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -355,7 +400,16 @@
           "enColumns": [
             0
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b19",
           "type": "example",
@@ -412,9 +466,9 @@
     },
     {
       "id": "k1-l4-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -427,7 +481,16 @@
           "id": "k1-l4-b22",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-5"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b23",
           "type": "exercise",
@@ -437,7 +500,16 @@
           "id": "k1-l4-b24",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-7"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p5-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b25",
           "type": "exercise",
@@ -454,7 +526,7 @@
       "id": "k1-l4-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -466,9 +538,9 @@
     },
     {
       "id": "k1-l4-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -481,12 +553,30 @@
           "id": "k1-l4-b29",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b30",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-12"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p6-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b31",
           "type": "exercise",
@@ -496,21 +586,39 @@
     },
     {
       "id": "k1-l4-p7",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k1-l4-b32",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-14"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p7-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b33",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p7-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b34",
           "type": "heading",
@@ -521,7 +629,16 @@
           "id": "k1-l4-b35",
           "type": "exercise",
           "exerciseId": "ex-k1-l4-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l4-p7-e",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l4-b36",
           "type": "exercise",
@@ -538,7 +655,7 @@
       "id": "k1-l4-p7-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {

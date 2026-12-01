@@ -25,9 +25,9 @@
   "pages": [
     {
       "id": "k1-l2-p1",
-      "revision": 3,
+      "revision": 4,
       "width": 768,
-      "height": 1900,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -62,7 +62,16 @@
               "en": "I am …"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b4",
           "type": "dialogue",
@@ -98,7 +107,16 @@
               "speaker": "Rahim"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b5",
           "type": "dialogue",
@@ -131,9 +149,9 @@
     },
     {
       "id": "k1-l2-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1900,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -155,7 +173,16 @@
             "v-k1-kuka-han-on",
             "v-k1-han-on"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b8",
           "type": "breakdown",
@@ -259,9 +286,9 @@
     },
     {
       "id": "k1-l2-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -315,7 +342,16 @@
           "helpIds": [
             "h-k1-l2-nimeni-chunk"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b13",
           "type": "callout",
@@ -329,7 +365,16 @@
           "illustrationId": "il-k1-name-tag",
           "caption": "nimi — name. Minun nimeni on Sara.",
           "width": 360
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b15",
           "type": "heading",
@@ -350,9 +395,9 @@
     },
     {
       "id": "k1-l2-p4",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 1950,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -364,7 +409,16 @@
           "id": "k1-l2-b19",
           "type": "exercise",
           "exerciseId": "ex-k1-l2-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b20",
           "type": "exercise",
@@ -374,7 +428,16 @@
           "id": "k1-l2-b21",
           "type": "exercise",
           "exerciseId": "ex-k1-l2-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p4-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b22",
           "type": "exercise",
@@ -386,7 +449,7 @@
       "id": "k1-l2-p4-b",
       "revision": 1,
       "width": 768,
-      "height": 800,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -398,9 +461,9 @@
     },
     {
       "id": "k1-l2-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1950,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -418,7 +481,16 @@
           "id": "k1-l2-b26",
           "type": "exercise",
           "exerciseId": "ex-k1-l2-10"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b27",
           "type": "exercise",
@@ -428,9 +500,9 @@
     },
     {
       "id": "k1-l2-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -448,7 +520,16 @@
           "id": "k1-l2-b30",
           "type": "exercise",
           "exerciseId": "ex-k1-l2-13"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l2-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l2-b31",
           "type": "exercise",

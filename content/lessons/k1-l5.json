@@ -25,9 +25,9 @@
   "pages": [
     {
       "id": "k1-l5-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1700,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -62,7 +62,16 @@
               "en": "I don’t understand."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b4",
           "type": "dialogue",
@@ -102,7 +111,16 @@
               "speaker": "Sara"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b5",
           "type": "dialogue",
@@ -138,9 +156,9 @@
     },
     {
       "id": "k1-l5-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1700,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -190,7 +208,16 @@
             }
           ],
           "explanation": "English puts “are” first. Finnish puts the verb first too, and adds -ko to it. There is no word for “a”."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b9",
           "type": "breakdown",
@@ -239,9 +266,9 @@
     },
     {
       "id": "k1-l5-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -315,7 +342,16 @@
           "helpIds": [
             "h-k1-l5-short-answers"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b13",
           "type": "callout",
@@ -343,9 +379,9 @@
     },
     {
       "id": "k1-l5-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -357,7 +393,16 @@
           "id": "k1-l5-b18",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b19",
           "type": "exercise",
@@ -367,7 +412,16 @@
           "id": "k1-l5-b20",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b21",
           "type": "exercise",
@@ -382,16 +436,25 @@
     },
     {
       "id": "k1-l5-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k1-l5-b23",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b24",
           "type": "heading",
@@ -402,7 +465,16 @@
           "id": "k1-l5-b25",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-10"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b26",
           "type": "exercise",
@@ -417,21 +489,39 @@
     },
     {
       "id": "k1-l5-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k1-l5-b28",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-13"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b29",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-14"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p6-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b30",
           "type": "exercise",
@@ -441,9 +531,9 @@
     },
     {
       "id": "k1-l5-p7",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1350,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -461,7 +551,16 @@
           "id": "k1-l5-b33",
           "type": "exercise",
           "exerciseId": "ex-k1-l5-17"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-l5-p7-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-l5-b34",
           "type": "exercise",

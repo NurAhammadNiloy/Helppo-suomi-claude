@@ -60,7 +60,15 @@ export function FiEnView({ item, id, blockId, interactive, big, audioLabel }: {
 
 function HideToggles({ blockId }: { blockId: string }) {
   const vis = useVisibility();
-  if (!vis) return null;
+  if (!vis) {
+    // Print/export has no visibility store: keep the identical slot so the page layout (and ink) matches the reader.
+    return (
+      <div className="block-tools" data-noexcerpt="true" aria-hidden="true" style={{ visibility: 'hidden' }}>
+        <button type="button" className="btn btn-small" tabIndex={-1} disabled>Hide Finnish here</button>
+        <button type="button" className="btn btn-small" tabIndex={-1} disabled>Hide English here</button>
+      </div>
+    );
+  }
   const b = vis.state.blockHidden[blockId] ?? {};
   return (
     <div className="block-tools" data-noexcerpt="true">
@@ -96,6 +104,19 @@ function BlockFrame({ block, ctx, children, toggles }: { block: Block; ctx: Bloc
   );
 }
 
+const taskCache = new WeakMap<Lesson, Map<string, number>>();
+/** Exercises and writing tasks are numbered through the lesson like a printed book ("Harjoitus 3"). */
+export function taskNumber(lesson: Lesson, blockId: string): number {
+  let m = taskCache.get(lesson);
+  if (!m) {
+    m = new Map();
+    let n = 0;
+    for (const p of lesson.pages) for (const blk of p.blocks) if (blk.type === 'exercise' || blk.type === 'writing') m.set(blk.id, ++n);
+    taskCache.set(lesson, m);
+  }
+  return m.get(blockId) ?? 0;
+}
+
 const POS_CHIP: Partial<Record<VocabItem['pos'], string>> = { noun: 'N', verb: 'V', pronoun: 'P' };
 const CHIP_UNITS = new Set(['k0', 'k1', 'k2']);
 
@@ -110,57 +131,47 @@ function VocabTable({ block, ctx }: { block: Extract<Block, { type: 'vocab' }>; 
   return (
     <>
       {block.title && <h3 className="block-title">{block.title}</h3>}
-      <table className="tb">
-        <thead>
-          <tr>
-            {anyImg && <th scope="col"><span className="visually-hidden">Picture</span></th>}
-            <th scope="col">Finnish</th>
-            <th scope="col">English</th>
-            {anyBn && <th scope="col">Bengali (unreviewed)</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {items.map((v) => {
-            const il = v.illustrationId ? idx.illustrations.get(v.illustrationId) : undefined;
-            const id = `${block.id}:${v.id}`;
-            return (
-              <tr key={v.id}>
-                {anyImg && <td style={{ width: 108 }}>{il?.url ? <img className="vocab-img" src={il.url} alt={il.alt} /> : null}</td>}
-                <td style={plainText(v.fi).length <= 24 ? { whiteSpace: 'nowrap' } : undefined}>
-                  <div className="cell-fi">
-                    {ctx.interactive && <SpeakButtons text={v.fi} />}
-                    {chips && POS_CHIP[v.pos] && (
-                      <span className="pos-chip" data-pos={v.pos} title={v.pos} aria-label={v.pos}>{POS_CHIP[v.pos]}</span>
-                    )}
-                    <span lang="fi" className="fi" style={{ fontSize: 19 }}>
-                      <Masked kind="fi" id={`${id}:fi`} blockId={block.id}><RichText text={v.fi} words={ctx.interactive} /></Masked>
-                    </span>
+      <ul className="vocab-cards">
+        {items.map((v) => {
+          const il = v.illustrationId ? idx.illustrations.get(v.illustrationId) : undefined;
+          const id = `${block.id}:${v.id}`;
+          return (
+            <li key={v.id} className={`vocab-card${anyImg ? '' : ' no-img'}`}>
+              {anyImg && (il?.url ? <img className="vocab-img" src={il.url} alt={il.alt} /> : <span style={{ width: 60 }} />)}
+              <div className="vocab-main">
+                <div className="vocab-fi">
+                  {chips && POS_CHIP[v.pos] && (
+                    <span className="pos-chip" data-pos={v.pos} title={v.pos} aria-label={v.pos}>{POS_CHIP[v.pos]}</span>
+                  )}
+                  <span lang="fi" className="fi">
+                    <Masked kind="fi" id={`${id}:fi`} blockId={block.id}><RichText text={v.fi} words={ctx.interactive} /></Masked>
+                  </span>
+                </div>
+                <div className="vocab-en-row">
+                  <div className="vocab-en"><Masked kind="en" id={`${id}:en`} blockId={block.id}>{v.en}</Masked></div>
+                  {ctx.interactive && <SpeakButtons text={v.fi} />}
+                </div>
+                {v.chunk && <div className="vocab-extra">Learn as one piece for now</div>}
+                {(v.syllables || v.spoken) && (
+                  <div className="vocab-extra">
+                    <Masked kind="fi" id={`${id}:syl`} blockId={block.id}>
+                      <span lang="fi">{v.syllables ?? ''}</span>
+                      {v.spoken && <> <span className="spoken-label">Spoken</span><span lang="fi">{v.spoken}</span></>}
+                    </Masked>
                   </div>
-                  {v.chunk && <div style={{ fontSize: 12, paddingLeft: ctx.interactive ? 78 : 0 }} className="muted">Learn as one piece for now</div>}
-                  {(v.syllables || v.spoken) && (
-                    <div style={{ fontSize: 13, paddingLeft: ctx.interactive ? 78 : 0 }}>
-                      <Masked kind="fi" id={`${id}:syl`} blockId={block.id}>
-                        <span lang="fi" className="muted">{v.syllables ?? ''}</span>
-                        {v.spoken && <> <span className="spoken-label">Spoken</span><span lang="fi">{v.spoken}</span></>}
-                      </Masked>
-                    </div>
-                  )}
-                </td>
-                <td>
-                  <Masked kind="en" id={`${id}:en`} blockId={block.id}>{v.en}</Masked>
-                  {v.example && (
-                    <div style={{ fontSize: 13 }} className="muted">
-                      <Masked kind="fi" id={`${id}:exfi`} blockId={block.id}><span lang="fi">{plainText(v.example.fi)}</span></Masked>{' '}
-                      <Masked kind="en" id={`${id}:exen`} blockId={block.id}>{v.example.en}</Masked>
-                    </div>
-                  )}
-                </td>
-                {anyBn && <td lang="bn">{v.bn ? <Masked kind="en" id={`${id}:bn`} blockId={block.id}>{v.bn}</Masked> : null}</td>}
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
+                )}
+                {v.example && (
+                  <div className="vocab-extra">
+                    <Masked kind="fi" id={`${id}:exfi`} blockId={block.id}><span lang="fi">{plainText(v.example.fi)}</span></Masked>{' '}
+                    <Masked kind="en" id={`${id}:exen`} blockId={block.id}>{v.example.en}</Masked>
+                  </div>
+                )}
+                {anyBn && v.bn && <div className="vocab-extra" lang="bn"><Masked kind="en" id={`${id}:bn`} blockId={block.id}>{v.bn}</Masked></div>}
+              </div>
+            </li>
+          );
+        })}
+      </ul>
       {missing.length > 0 && <p className="error-text">Missing vocabulary: {missing.join(', ')}</p>}
     </>
   );
@@ -228,7 +239,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
     case 'goals':
       return (
         <BlockFrame block={b} ctx={ctx}>
-          <h3 className="block-title" style={{ fontSize: 15, textTransform: 'uppercase', letterSpacing: '0.05em' }}>Today you will</h3>
+          <h3 className="goals-title">Today you will</h3>
           <ul className="goals">{b.items.map((g, i) => <li key={i}>{g}</li>)}</ul>
         </BlockFrame>
       );
@@ -247,7 +258,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
         <BlockFrame block={b} ctx={ctx}>
           <div className="callout" data-variant={b.variant}>
             {(b.title || b.variant === 'spoken') && (
-              <div style={{ fontWeight: 650, marginBottom: 2 }}>
+              <div className="callout-title">
                 {b.variant === 'spoken' && <span className="spoken-label">Spoken</span>}{b.title}
               </div>
             )}
@@ -260,10 +271,10 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
         <BlockFrame block={b} ctx={ctx} toggles>
           <div className="dialogue">
             <div className="dialogue-head">
-              {b.illustrationId && <Illustration id={b.illustrationId} width={220} />}
+              {b.illustrationId && <Illustration id={b.illustrationId} width={190} />}
               <div>
                 <h3 className="block-title">{b.title}</h3>
-                <p className="muted" style={{ fontSize: 15 }}>{b.situation}</p>
+                <p className="dialogue-situation">{b.situation}</p>
                 {ctx.interactive && (
                   <div className="row" data-noexcerpt="true">
                     <span className="muted" style={{ fontSize: 14 }}>Whole dialogue:</span>
@@ -345,6 +356,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
       const ex = ctx.lesson.exercises.find((e) => e.id === b.exerciseId) ?? getCourse().exercises.get(b.exerciseId);
       return (
         <BlockFrame block={b} ctx={ctx}>
+          <div className="ex-number">Harjoitus {taskNumber(ctx.lesson, b.id)}</div>
           {ex ? (ctx.interactive ? <ExerciseView exercise={ex} mode="practice" maskPrefix={b.id} /> : <div className="ex"><div className="ex-prompt">{ex.prompt}</div></div>)
             : <p className="error-text">Missing exercise: {b.exerciseId}</p>}
         </BlockFrame>
@@ -353,6 +365,7 @@ export function BlockView({ block, ctx }: { block: Block; ctx: BlockCtx }) {
     case 'writing':
       return (
         <BlockFrame block={b} ctx={ctx}>
+          <div className="ex-number">Harjoitus {taskNumber(ctx.lesson, b.id)}</div>
           <p style={{ fontWeight: 600 }}>{b.prompt}</p>
           <div className="writing-lines" style={{ height: Math.max(b.height ?? 0, 160) }} role="img" aria-label="Handwriting area — write with Apple Pencil" data-writing-area={b.id} />
           {b.modelAnswer && (

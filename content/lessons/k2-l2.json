@@ -24,9 +24,9 @@
   "pages": [
     {
       "id": "k2-l2-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1450,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -61,7 +61,16 @@
               "en": "Laura is Finnish."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b4",
           "type": "dialogue",
@@ -163,7 +172,7 @@
       "id": "k2-l2-p2",
       "revision": 1,
       "width": 768,
-      "height": 1150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -189,9 +198,9 @@
     },
     {
       "id": "k2-l2-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -246,7 +255,16 @@
             }
           ],
           "explanation": "No “do” in Finnish: Where you live?"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b9",
           "type": "rule",
@@ -316,7 +334,16 @@
               "en": "They live in Dhaka."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b10",
           "type": "callout",
@@ -368,9 +395,9 @@
     },
     {
       "id": "k2-l2-p4",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -388,7 +415,16 @@
           "id": "k2-l2-b14",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-2"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b15",
           "type": "exercise",
@@ -398,7 +434,16 @@
           "id": "k2-l2-b16",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p4-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b17",
           "type": "exercise",
@@ -415,7 +460,7 @@
       "id": "k2-l2-p4-b",
       "revision": 1,
       "width": 768,
-      "height": 650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -427,9 +472,9 @@
     },
     {
       "id": "k2-l2-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -441,7 +486,16 @@
           "id": "k2-l2-b21",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b22",
           "type": "exercise",
@@ -451,7 +505,16 @@
           "id": "k2-l2-b23",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b24",
           "type": "exercise",
@@ -466,21 +529,39 @@
     },
     {
       "id": "k2-l2-p6",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k2-l2-b26",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-14"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p6-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b27",
           "type": "exercise",
           "exerciseId": "ex-k2-l2-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l2-p6-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l2-b28",
           "type": "heading",
@@ -498,7 +579,7 @@
       "id": "k2-l2-p6-b",
       "revision": 1,
       "width": 768,
-      "height": 750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -512,7 +593,7 @@
       "id": "k2-l2-p7",
       "revision": 1,
       "width": 768,
-      "height": 1000,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {

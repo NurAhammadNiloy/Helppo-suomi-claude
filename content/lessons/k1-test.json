@@ -18,9 +18,9 @@
   "pages": [
     {
       "id": "k1-test-p1",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -40,7 +40,16 @@
           "variant": "remember",
           "title": "Test rules",
           "text": "No hints, no reveal and no teacher help until you submit. Listening items: audio first; the text appears only after you answer. Writing and speaking are self-assessed and scored separately from the other items."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p1-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b4",
           "type": "heading",
@@ -51,7 +60,16 @@
           "id": "k1-test-b5",
           "type": "exercise",
           "exerciseId": "ex-k1-test-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p1-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b6",
           "type": "exercise",
@@ -63,7 +81,7 @@
       "id": "k1-test-p1-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -75,9 +93,9 @@
     },
     {
       "id": "k1-test-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -90,7 +108,16 @@
           "id": "k1-test-b9",
           "type": "exercise",
           "exerciseId": "ex-k1-test-4"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b10",
           "type": "heading",
@@ -106,7 +133,16 @@
           "id": "k1-test-b12",
           "type": "exercise",
           "exerciseId": "ex-k1-test-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p2-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b13",
           "type": "exercise",
@@ -121,9 +157,9 @@
     },
     {
       "id": "k1-test-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2050,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -135,7 +171,16 @@
           "id": "k1-test-b16",
           "type": "exercise",
           "exerciseId": "ex-k1-test-10"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b17",
           "type": "heading",
@@ -151,7 +196,16 @@
           "id": "k1-test-b19",
           "type": "exercise",
           "exerciseId": "ex-k1-test-12"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b20",
           "type": "exercise",
@@ -166,9 +220,9 @@
     },
     {
       "id": "k1-test-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -180,7 +234,16 @@
           "id": "k1-test-b23",
           "type": "exercise",
           "exerciseId": "ex-k1-test-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b24",
           "type": "exercise",
@@ -190,7 +253,16 @@
           "id": "k1-test-b25",
           "type": "exercise",
           "exerciseId": "ex-k1-test-18"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b26",
           "type": "heading",
@@ -211,9 +283,9 @@
     },
     {
       "id": "k1-test-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -226,12 +298,30 @@
           "id": "k1-test-b30",
           "type": "exercise",
           "exerciseId": "ex-k1-test-21"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b31",
           "type": "exercise",
           "exerciseId": "ex-k1-test-22"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k1-test-p5-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k1-test-b32",
           "type": "exercise",
@@ -248,7 +338,7 @@
       "id": "k1-test-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {

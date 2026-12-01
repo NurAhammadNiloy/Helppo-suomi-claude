@@ -19,9 +19,9 @@
   "pages": [
     {
       "id": "k0-test-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2150,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -57,7 +57,16 @@
           "id": "k0-test-b5",
           "type": "exercise",
           "exerciseId": "ex-k0-test-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b6",
           "type": "exercise",
@@ -72,9 +81,9 @@
     },
     {
       "id": "k0-test-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -86,7 +95,16 @@
           "id": "k0-test-b9",
           "type": "exercise",
           "exerciseId": "ex-k0-test-5"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b10",
           "type": "exercise",
@@ -107,16 +125,25 @@
     },
     {
       "id": "k0-test-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1650,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k0-test-b13",
           "type": "exercise",
           "exerciseId": "ex-k0-test-8"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b14",
           "type": "exercise",
@@ -131,9 +158,9 @@
     },
     {
       "id": "k0-test-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -151,7 +178,16 @@
           "id": "k0-test-b18",
           "type": "exercise",
           "exerciseId": "ex-k0-test-12"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b19",
           "type": "exercise",
@@ -166,9 +202,9 @@
     },
     {
       "id": "k0-test-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2100,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -181,7 +217,16 @@
           "id": "k0-test-b22",
           "type": "exercise",
           "exerciseId": "ex-k0-test-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b23",
           "type": "exercise",
@@ -191,7 +236,16 @@
           "id": "k0-test-b24",
           "type": "exercise",
           "exerciseId": "ex-k0-test-17"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b25",
           "type": "exercise",
@@ -206,9 +260,9 @@
     },
     {
       "id": "k0-test-p6",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1850,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -226,7 +280,16 @@
           "id": "k0-test-b29",
           "type": "exercise",
           "exerciseId": "ex-k0-test-21"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p6-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b30",
           "type": "exercise",
@@ -241,16 +304,25 @@
     },
     {
       "id": "k0-test-p7",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k0-test-b32",
           "type": "exercise",
           "exerciseId": "ex-k0-test-24"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p7-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b33",
           "type": "exercise",
@@ -260,7 +332,16 @@
           "id": "k0-test-b34",
           "type": "exercise",
           "exerciseId": "ex-k0-test-26"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p7-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b35",
           "type": "heading",
@@ -271,7 +352,16 @@
           "id": "k0-test-b36",
           "type": "exercise",
           "exerciseId": "ex-k0-test-27"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-test-p7-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-test-b37",
           "type": "exercise",

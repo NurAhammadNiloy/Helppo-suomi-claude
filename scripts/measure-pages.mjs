@@ -7,7 +7,10 @@ const ids = readdirSync(root + '/content/lessons').map((f) => f.replace('.json',
 const b = await webkit.launch(); const p = await b.newPage({ viewport: { width: 1180, height: 820 } });
 const res = {};
 for (const id of ids) {
-  await p.goto(`http://localhost:5199/#/print/${id}`); await p.waitForSelector('.lesson-page', { timeout: 15000 }); await p.waitForTimeout(400);
+  await p.goto(`http://localhost:5199/#/print/${id}`); await p.waitForSelector('.lesson-page', { timeout: 15000 });
+  // Measure only after fonts and every illustration have loaded (unloaded images measure 0 px tall).
+  await p.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.images].map((i) => (i.complete ? 0 : new Promise((r) => { i.onload = i.onerror = r; })))); });
+  await p.waitForTimeout(300);
   res[id] = await p.$$eval('.lesson-page', (pages) => pages.map((pg) => {
     const inner = pg.firstElementChild; const top = inner.getBoundingClientRect().top;
     return { pageId: pg.dataset.pageId, pageHeight: +pg.dataset.pageHeight, contentHeight: inner.offsetHeight,

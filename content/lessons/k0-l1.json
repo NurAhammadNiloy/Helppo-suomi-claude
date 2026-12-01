@@ -23,9 +23,9 @@
   "pages": [
     {
       "id": "k0-l1-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1800,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -41,7 +41,16 @@
             "You can say hello and thank you.",
             "You can say “I don't understand” and ask someone to repeat or slow down."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b3",
           "type": "dialogue",
@@ -104,9 +113,9 @@
     },
     {
       "id": "k0-l1-p2",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -132,7 +141,16 @@
             "v-k0-viela-kerran",
             "v-k0-hitaasti"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p2-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b8",
           "type": "breakdown",
@@ -234,9 +252,9 @@
     },
     {
       "id": "k0-l1-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2400,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -256,7 +274,16 @@
           "prompt": "Write it with your Pencil: Kiitos.",
           "height": 100,
           "modelAnswer": "Kiitos."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b14",
           "type": "exercise",
@@ -266,7 +293,16 @@
           "id": "k0-l1-b15",
           "type": "exercise",
           "exerciseId": "ex-k0-l1-3"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b16",
           "type": "heading",
@@ -287,21 +323,39 @@
     },
     {
       "id": "k0-l1-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k0-l1-b19",
           "type": "exercise",
           "exerciseId": "ex-k0-l1-6"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b20",
           "type": "exercise",
           "exerciseId": "ex-k0-l1-7"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b21",
           "type": "heading",
@@ -317,16 +371,25 @@
     },
     {
       "id": "k0-l1-p5",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2200,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k0-l1-b23",
           "type": "exercise",
           "exerciseId": "ex-k0-l1-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p5-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b24",
           "type": "heading",
@@ -342,7 +405,16 @@
           "id": "k0-l1-b26",
           "type": "exercise",
           "exerciseId": "ex-k0-l1-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k0-l1-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k0-l1-b27",
           "type": "exercise",

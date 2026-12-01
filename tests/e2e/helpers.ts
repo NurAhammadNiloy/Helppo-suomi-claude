@@ -131,3 +131,31 @@ export async function canvasInk(scope: Locator): Promise<number> {
     return sum;
   });
 }
+
+/**
+ * Book view: pages that are not on the open page/spread are hidden. Turn to the page that contains
+ * `selector` through a deep link (#/book/<lesson>/<page>), then wait until it is visible.
+ */
+export async function turnToPageWith(page: Page, selector: string): Promise<Locator> {
+  const loc = page.locator(selector).first();
+  const pid = await loc.evaluate((e) => e.closest('.lesson-page')?.getAttribute('data-page-id') ?? '');
+  const lesson = await page.evaluate(() => window.location.hash.split('/')[2] ?? '');
+  await page.evaluate(([l, p]) => {
+    window.location.hash = `#/book/${l}/${p}`;
+  }, [lesson, pid]);
+  await expect(loc).toBeVisible();
+  return loc;
+}
+
+/** The ⋯ page menu in the top bar (Hide Finnish/English, Reveal all, Reset, Bookmark, New note, Print). */
+export async function pageMenu(page: Page): Promise<Locator> {
+  const menu = page.getByRole('group', { name: 'Page options' });
+  if (!(await menu.isVisible())) await page.getByRole('button', { name: 'Page options' }).click();
+  await expect(menu).toBeVisible();
+  return menu;
+}
+
+/** Locator for the pages of the open page/spread only. */
+export function visiblePages(page: Page): Locator {
+  return page.locator('.ink-page:not(.ink-page--hidden) .lesson-page');
+}

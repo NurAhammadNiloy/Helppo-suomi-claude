@@ -24,9 +24,9 @@
   "pages": [
     {
       "id": "k2-l3-p1",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 1450,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -61,7 +61,16 @@
               "en": "I study Finnish."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p1-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b4",
           "type": "dialogue",
@@ -156,7 +165,7 @@
       "id": "k2-l3-p2",
       "revision": 1,
       "width": 768,
-      "height": 1300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -183,9 +192,9 @@
     },
     {
       "id": "k2-l3-p3",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2300,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -246,7 +255,16 @@
             }
           ],
           "explanation": "English adds -s for he/she (speaks). Finnish doubles the vowel (puhuu)."
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p3-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b9",
           "type": "rule",
@@ -317,7 +335,16 @@
               "en": "They speak English."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p3-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b10",
           "type": "callout",
@@ -369,9 +396,9 @@
     },
     {
       "id": "k2-l3-p4",
-      "revision": 1,
+      "revision": 2,
       "width": 768,
-      "height": 2350,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -384,7 +411,16 @@
           "id": "k2-l3-b13",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-1"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p4-b",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b14",
           "type": "exercise",
@@ -394,7 +430,16 @@
           "id": "k2-l3-b15",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-3"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p4-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b16",
           "type": "exercise",
@@ -404,7 +449,16 @@
           "id": "k2-l3-b17",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-5"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p4-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b18",
           "type": "exercise",
@@ -419,9 +473,9 @@
     },
     {
       "id": "k2-l3-p5",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -433,7 +487,16 @@
           "id": "k2-l3-b21",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-9"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p5-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b22",
           "type": "exercise",
@@ -443,7 +506,16 @@
           "id": "k2-l3-b23",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-11"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p5-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b24",
           "type": "exercise",
@@ -460,7 +532,7 @@
       "id": "k2-l3-p5-b",
       "revision": 1,
       "width": 768,
-      "height": 600,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -472,21 +544,39 @@
     },
     {
       "id": "k2-l3-p6",
-      "revision": 2,
+      "revision": 3,
       "width": 768,
-      "height": 2250,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
           "id": "k2-l3-b27",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-15"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p6-c",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b28",
           "type": "exercise",
           "exerciseId": "ex-k2-l3-16"
-        },
+        }
+      ]
+    },
+    {
+      "id": "k2-l3-p6-d",
+      "revision": 1,
+      "width": 768,
+      "height": 1086,
+      "layout": "standard",
+      "blocks": [
         {
           "id": "k2-l3-b29",
           "type": "heading",
@@ -504,7 +594,7 @@
       "id": "k2-l3-p6-b",
       "revision": 1,
       "width": 768,
-      "height": 750,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
@@ -518,7 +608,7 @@
       "id": "k2-l3-p7",
       "revision": 1,
       "width": 768,
-      "height": 1000,
+      "height": 1086,
       "layout": "standard",
       "blocks": [
         {
